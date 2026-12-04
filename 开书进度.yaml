@@ -19,5 +19,5 @@ steps:
   1b: {ws_repo: {status: done, on: 2026-12-04}, db_init: {status: done}, code_k1: {status: skipped, note: "先用组层，试跑后要改卷题锚再出"}, jobs_registry: {status: pending, note: "WS_REPOS 登记或每张单带 --ws-repo"}}
   1c: {commons_sha1: {status: done}, vol_split: {status: done, note: "先行册 01,02,11；整书册划分草案在 ai-team 全书整理/二十四史/文渊阁元数据/data/vols_plan_draft_*.json"}, source_register: {status: done, note: "先行册，页表 r001＋页面范围旁车"}, cos_tier: {status: pending, note: "1600 宽试压出图过闸（册 02 均 91KB），未上传，对外发布要另问"}}
   1d: {reference: {status: done}, corpus_pins: {status: done, note: "618/628 页钉位（98.4%）"}}
-  1e: {layout: {status: done, file: layout_profile.yaml}, page_kinds: {status: done, note: "pagekinds 无漏；职名/卷题短列页已声明 roster"}, row_layout: {status: done}, checkup: {status: waiting_user, file: 经验/实验记录/2026-12-04-开书体检单.md, note: "等用户定目标人审率、先行册、cv 钉"}}
+  1e: {layout: {status: done, file: layout_profile.yaml}, page_kinds: {status: done, note: "pagekinds 无漏；职名/卷题短列页已声明 roster"}, row_layout: {status: done}, checkup: {status: done, file: 经验/实验记录/2026-12-04-开书体检单.md, target_pending_rate: "0.3%（Sheldon 12-04 定）", note: "先行册、cv 钉仍待用户确认"}}
   1f: {borrow_run: {status: pending}, glyph_review: {status: pending}, book_text_entry: {status: pending}}
