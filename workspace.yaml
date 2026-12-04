@@ -1,0 +1,15 @@
+# 控制台 URL 上露出来的工作区 id（`/<ws>/<book>/step/...`）。工作区 id＝book ID（2026-10-30 规矩）。
+id: 988g44mdch
+
+# 字形库借用（新书字库为空时先猜同族；实测等 1c 首批人审后再做，见 wiki 借库写法）。
+# glyph_lib:
+#   borrow:
+#     - {from: <借库书 id>, scope: human+auto}
+
+# 字形库：文渊阁整套共用一个 group（用户 11-26 定）。借文渊阁组库 glyphlib-wyg-v1（借法同汉书：不写 pin、不写 scope）。
+# auto_backfill 开书体检阶段先关，首轮人审收口后再按汉书口径打开（用户 11-27 定的"放行格直接回库"）。
+glyph_lib:
+  auto_backfill: false
+  text_check: report
+  borrow:
+    - {from: glyphlib-wyg-v1}
