@@ -1,0 +1,23 @@
+# 开书进度：本书开书流程的唯一当前状态（小步号 1a–1f 见 guji-manager doc/1-新书启动）。会话换了读这份续上。
+book_id: 988g44mdch
+work_id: d59f282rkphc
+title: 三國志（欽定四庫全書文淵閣本）
+ws_repo: guji-workspace/988g44mdch-san-guo-zhi-wen-yuan-ge
+project: WYG 文渊阁
+goal: 体检（1a–1e）；用户 2026-12-04 定：二十四史除汉书外全开书，只做到体检
+vols: {total: 18, registered: "01,02,11", pages: 628}
+source:
+  root: commons
+  files: ["Commons 文淵閣四庫全書 0254冊.djvu"]
+  note: "cv 仓一次性 workflow 下载，sha1 核过；一页拆四个半叶；约 9–13% 页版框检小，用中位框替换（tools/fix_diag.py）"
+reference: {source: "殆知阁 daizhige", file: corpus/sgz_wyg_daizhige.txt, line_is_column: true, reference_trust: null, accuracy: "未测（没跑识别）", decided_by: WYG, on: 2026-12-04}
+pins: {cv: "0.10.31", groups: "wenyuange@7", corpus: "b37+书库v1", code: null}
+glyph_borrow: [glyphlib-wyg-v1]
+approvals: {开书: "Sheldon 2026-12-04 项目线程：全部开书，只做到体检（含建仓、db init、页表登记、db push 本书）", cos_上传: "未授权，没做"}
+steps:
+  1a: {book_index: {status: done, note: "Book/Work 已齐，Book 仍挂多个原图资源，是否清理等 A11/用户定"}}
+  1b: {ws_repo: {status: done, on: 2026-12-04}, db_init: {status: done}, code_k1: {status: skipped, note: "先用组层，试跑后要改卷题锚再出"}, jobs_registry: {status: pending, note: "WS_REPOS 登记或每张单带 --ws-repo"}}
+  1c: {commons_sha1: {status: done}, vol_split: {status: done, note: "先行册 01,02,11；整书册划分草案在 ai-team 全书整理/二十四史/文渊阁元数据/data/vols_plan_draft_*.json"}, source_register: {status: done, note: "先行册，页表 r001＋页面范围旁车"}, cos_tier: {status: pending, note: "1600 宽试压出图过闸（册 02 均 91KB），未上传，对外发布要另问"}}
+  1d: {reference: {status: done}, corpus_pins: {status: done, note: "618/628 页钉位（98.4%）"}}
+  1e: {layout: {status: done, file: layout_profile.yaml}, page_kinds: {status: done, note: "pagekinds 无漏；职名/卷题短列页已声明 roster"}, row_layout: {status: done}, checkup: {status: waiting_user, file: 经验/实验记录/2026-12-04-开书体检单.md, note: "等用户定目标人审率、先行册、cv 钉"}}
+  1f: {borrow_run: {status: pending}, glyph_review: {status: pending}, book_text_entry: {status: pending}}
