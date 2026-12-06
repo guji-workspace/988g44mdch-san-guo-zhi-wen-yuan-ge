@@ -1,0 +1,15 @@
+# 三國志文淵閣本第 11 册（卷一…卷五）：Commons 文淵閣四庫全書 0254冊.djvu 第 552–597 页，一页拆四个半叶（上下两开）。
+id: "11"
+title: 三國志 第11册
+raw_dir: data_full/11
+raw_pattern: "{page}.png"
+cv_version: "0.10.31"
+corpus: 1          # 总号 1 = 底库 b37 + 书库 v1（开书 12-04）
+dev_set: [18, 55, 92, 128, 156, 174]
+notes: "开书体检试跑册（WYG 12-04）；页数以登记页表为准。"
+# 校官职名页／卷端题署短列页（页闸探出列数<8，叠图确认；按职名页分支，不定字数）
+page_kinds:
+  roster: [1, 2, 87, 112]
+params:
+  row_segment:
+    layout_prior: corpus/daizhige/layout_slots.jsonl

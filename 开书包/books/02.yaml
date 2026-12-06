@@ -1,0 +1,15 @@
+# 三國志文淵閣本第 2 册（卷二考證…卷五）：Commons 文淵閣四庫全書 0254冊.djvu 第 68–117 页，一页拆四个半叶（上下两开）。
+id: "02"
+title: 三國志 第2册
+raw_dir: data_full/02
+raw_pattern: "{page}.png"
+cv_version: "0.10.31"
+corpus: 1          # 总号 1 = 底库 b37 + 书库 v1（开书 12-04）
+dev_set: [20, 60, 100, 140, 170, 190]
+notes: "开书体检试跑册（WYG 12-04）；页数以登记页表为准。"
+# 校官职名页／卷端题署短列页（页闸探出列数<8，叠图确认；按职名页分支，不定字数）
+page_kinds:
+  roster: [68, 158]   # p60 已摘（12-06：8 列裴注页，页闸只切出 7 列，见 经验/p60放行率低查因）；158 核原图=7 列正文+卷题列「魏志卷四」
+params:
+  row_segment:
+    layout_prior: corpus/daizhige/layout_slots.jsonl
