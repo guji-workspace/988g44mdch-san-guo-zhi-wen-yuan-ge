@@ -3,13 +3,15 @@ id: "02"
 title: 三國志 第2册
 raw_dir: data_full/02
 raw_pattern: "{page}.png"
-cv_version: "0.10.31"
-corpus: 1          # 总号 1 = 底库 b37 + 书库 v1（开书 12-04）
+cv_version: "0.10.36"
+corpus: 2          # 总号 2 = 底库 b38 + 书库 v1（12-07 统一钉）
 dev_set: [20, 60, 100, 140, 170, 190]
 notes: "开书体检试跑册（WYG 12-04）；页数以登记页表为准。"
 # 校官职名页／卷端题署短列页（页闸探出列数<8，叠图确认；按职名页分支，不定字数）
 page_kinds:
   roster: [68, 158]   # p60 已摘（12-06：8 列裴注页，页闸只切出 7 列，见 经验/p60放行率低查因）；158 核原图=7 列正文+卷题列「魏志卷四」
 params:
+  border_detect:
+    vline_overrides: {60: [59, 262, 463, 665, 865, 1064, 1263, 1466, 1676]}   # 12-07：页闸漏右缘一条界行（右上原点），叠图确认 8 列
   row_segment:
     layout_prior: corpus/daizhige/layout_slots.jsonl
