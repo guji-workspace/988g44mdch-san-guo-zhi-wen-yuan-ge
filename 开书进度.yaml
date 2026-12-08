@@ -4,16 +4,16 @@ work_id: d59f282rkphc
 title: 三國志（欽定四庫全書文淵閣本）
 ws_repo: guji-workspace/988g44mdch-san-guo-zhi-wen-yuan-ge
 project: WYG 文渊阁
-goal: 体检（1a–1e）；用户 2026-12-04 定：二十四史除汉书外全开书，只做到体检
+goal: v0.1（先行册 01/02/11）；用户 2026-12-07 定新书自动推进契约，12-08 G1 体检点头放行第二步
 vols: {total: 18, registered: "01,02,11", pages: 628}
 source:
   root: commons
   files: ["Commons 文淵閣四庫全書 0254冊.djvu"]
   note: "cv 仓一次性 workflow 下载，sha1 核过；一页拆四个半叶；约 9–13% 页版框检小，用中位框替换（tools/fix_diag.py）"
 reference: {source: "殆知阁 daizhige", file: corpus/sgz_wyg_daizhige.txt, line_is_column: true, reference_trust: null, accuracy: "未测（没跑识别）", decided_by: WYG, on: 2026-12-04}
-pins: {cv: "0.10.31", groups: "wenyuange@7", corpus: "b37+书库v1", code: null}
+pins: {cv: "0.10.36", manager: "0.7.107", groups: "wenyuange@9", corpus: 2, base: b38, code: null}
 glyph_borrow: [glyphlib-wyg-v1]
-approvals: {开书: "Sheldon 2026-12-04 项目线程：全部开书，只做到体检（含建仓、db init、页表登记、db push 本书）", cos_上传: "未授权，没做"}
+approvals: {开书: "Sheldon 2026-12-04：全部开书（建仓、db init、页表登记、db push）", G0一揽子授权: "Sheldon 2026-12-07 新书自动推进契约：db push/sync、先行册产物包上传、标 main、land、COS 书影压缩上传、book-text/book-index PR、GUJI_ALLOW_NO_EVENTS 等，范围限本书", G1体检: "Sheldon 2026-12-08 点头：第二步 2a–2e 全部放行", 接力: "G1 后第二步全自动：正式跑→推包→标 main→首批快审页；不再等用户点头；首次发站属 G2 才问", cos_上传: "已授权（契约），暂未做（12-05 用户令先不传，第二步接力时按契约补做）"}
 steps:
   1a: {book_index: {status: done, note: "Book/Work 已齐，Book 仍挂多个原图资源，是否清理等 A11/用户定"}}
   1b: {ws_repo: {status: done, on: 2026-12-04}, db_init: {status: done}, code_k1: {status: skipped, note: "先用组层，试跑后要改卷题锚再出"}, jobs_registry: {status: pending, note: "WS_REPOS 登记或每张单带 --ws-repo"}}
@@ -21,3 +21,13 @@ steps:
   1d: {reference: {status: done}, corpus_pins: {status: done, note: "618/628 页钉位（98.4%）"}}
   1e: {layout: {status: done, file: layout_profile.yaml}, page_kinds: {status: done, note: "pagekinds 无漏；职名/卷题短列页已声明 roster"}, row_layout: {status: done}, checkup: {status: done, file: 经验/实验记录/2026-12-04-开书体检单.md, target_pending_rate: "0.3%（Sheldon 12-04 定）", note: "先行册、cv 钉仍待用户确认"}}
   1f: {borrow_run: {status: pending}, glyph_review: {status: pending}, book_text_entry: {status: pending}}
+
+dashboard:
+  as_of: 2026-12-08
+  # 顺序：跑完pipeline、切分、字形库(v0.1前少见字)、形近字、出v0.1(含文意)、迭代
+  steps: [done, doing, todo, todo, todo, todo]
+  notes:
+    - "先行册 01/02/11 整册借库首跑完（cv0.10.36）：放行 98.78/98.89/97.58%"
+    - "2b 切分复核第一轮：版框偏小半叶重拆 r002（12 页）；剩余结构列 册02 34、册11 164、册01 162（裴注小注页为主），按根因分批处理"
+    - "接力规则：G1 后第二步全自动（正式跑→推包→标 main→首批快审页），不再等用户点头；G2 首发才问"
+  waiting_on: null
