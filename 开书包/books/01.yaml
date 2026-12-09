@@ -11,5 +11,7 @@ notes: "开书体检试跑册（WYG 12-04）；页数以登记页表为准。"
 page_kinds:
   roster: [2, 178]   # 12-06 对照原图：85/86/87/214 是正文页（slots 8 列），已摘
 params:
+  border_detect:
+    hline_hints: {98: {bottom: 2606}}   # 12-09：下框没探到、粗条被切成第 22 格
   row_segment:
     layout_prior: corpus/daizhige/layout_slots.jsonl

@@ -11,5 +11,7 @@ notes: "开书体检试跑册（WYG 12-04）；页数以登记页表为准。"
 page_kinds:
   roster: [1, 2, 87, 112]
 params:
+  border_detect:
+    hline_hints: {29: {bottom: 2640}, 45: {bottom: 2621}, 53: {bottom: 2624}, 61: {bottom: 2619}, 65: {bottom: 2632}, 66: {bottom: 2613}}   # 12-09：下框没探到、粗条被切成第 22 格（p53 实测修好）
   row_segment:
     layout_prior: corpus/daizhige/layout_slots.jsonl
