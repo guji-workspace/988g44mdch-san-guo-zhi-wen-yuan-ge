@@ -11,7 +11,7 @@ source:
   files: ["Commons 文淵閣四庫全書 0254冊.djvu"]
   note: "cv 仓一次性 workflow 下载，sha1 核过；一页拆四个半叶；约 9–13% 页版框检小，用中位框替换（tools/fix_diag.py）"
 reference: {source: "殆知阁 daizhige", file: corpus/sgz_wyg_daizhige.txt, line_is_column: true, reference_trust: null, accuracy: "未测（没跑识别）", decided_by: WYG, on: 2026-12-04}
-pins: {cv: "0.10.36", manager: "0.7.107", groups: "wenyuange@12", corpus: 2, base: b38, code: null}
+pins: {cv: "0.10.36", manager: "0.7.107", groups: "wenyuange@14", corpus: 2, base: b38, code: null}
 glyph_borrow: [glyphlib-wyg-v1]
 approvals: {开书: "Sheldon 2026-12-04：全部开书（建仓、db init、页表登记、db push）", G0一揽子授权: "Sheldon 2026-12-07 新书自动推进契约：db push/sync、先行册产物包上传、标 main、land、COS 书影压缩上传、book-text/book-index PR、GUJI_ALLOW_NO_EVENTS 等，范围限本书", G1体检: "Sheldon 2026-12-08 点头：第二步 2a–2e 全部放行", 接力: "G1 后第二步全自动：正式跑→推包→标 main→首批快审页；不再等用户点头；首次发站属 G2 才问", cos_上传: "已授权（契约），暂未做（12-05 用户令先不传，第二步接力时按契约补做）"}
 steps:
