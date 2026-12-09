@@ -1,0 +1,150 @@
+{
+ "id": "11:89:5",
+ "anchor": {
+  "book": "11",
+  "page": 89,
+  "col": 5
+ },
+ "expected": {
+  "cells": [
+   {
+    "slot": 1,
+    "sub": null,
+    "kind": "char",
+    "x0": 3.0,
+    "x1": 200.0,
+    "y0": 20.0,
+    "y1": 136.0
+   },
+   {
+    "slot": 2,
+    "sub": null,
+    "kind": "char",
+    "x0": 3.0,
+    "x1": 200.0,
+    "y0": 136.0,
+    "y1": 252.0
+   },
+   {
+    "slot": 3,
+    "sub": null,
+    "kind": "char",
+    "x0": 3.0,
+    "x1": 200.0,
+    "y0": 252.0,
+    "y1": 368.0
+   },
+   {
+    "slot": 4,
+    "sub": null,
+    "kind": "char",
+    "x0": 3.0,
+    "x1": 200.0,
+    "y0": 368.0,
+    "y1": 485.0
+   },
+   {
+    "slot": 5,
+    "sub": null,
+    "kind": "char",
+    "x0": 3.0,
+    "x1": 200.0,
+    "y0": 485.0,
+    "y1": 601.0
+   },
+   {
+    "slot": 6,
+    "sub": null,
+    "kind": "char",
+    "x0": 3.0,
+    "x1": 200.0,
+    "y0": 601.0,
+    "y1": 717.0
+   },
+   {
+    "slot": 7,
+    "sub": null,
+    "kind": "char",
+    "x0": 3.0,
+    "x1": 200.0,
+    "y0": 717.0,
+    "y1": 833.0
+   },
+   {
+    "slot": 8,
+    "sub": null,
+    "kind": "char",
+    "x0": 3.0,
+    "x1": 200.0,
+    "y0": 833.0,
+    "y1": 950.0
+   },
+   {
+    "slot": 9,
+    "sub": null,
+    "kind": "char",
+    "x0": 3.0,
+    "x1": 200.0,
+    "y0": 950.0,
+    "y1": 1066.0
+   },
+   {
+    "slot": 10,
+    "sub": null,
+    "kind": "char",
+    "x0": 3.0,
+    "x1": 200.0,
+    "y0": 1066.0,
+    "y1": 1182.0
+   },
+   {
+    "slot": 11,
+    "sub": null,
+    "kind": "char",
+    "x0": 3.0,
+    "x1": 200.0,
+    "y0": 1182.0,
+    "y1": 1298.0
+   }
+  ]
+ },
+ "status": "active",
+ "label_origin": "human",
+ "history": [
+  {
+   "ts": "2026-12-09T15:41:05Z",
+   "change": "created",
+   "why": "夹注两字并成一格，拆 a/b（11 册硬闸复核发现）"
+  }
+ ],
+ "input": {
+  "column_basis": {
+   "col_sha": "08460af1d58feb0e",
+   "cw_fp": "198ef4bd1ca86f704d6a9760",
+   "geom": {
+    "v": 1,
+    "page_w": 1788,
+    "left": [
+     1020.0,
+     -0.0,
+     null,
+     null,
+     null,
+     null
+    ],
+    "right": [
+     815.0,
+     -0.0,
+     null,
+     null,
+     null,
+     null
+    ],
+    "top_y": 99.037,
+    "bottom_y": 2637.712,
+    "ruled": false
+   }
+  }
+ },
+ "source_events": []
+}
