@@ -23,11 +23,13 @@ steps:
   1f: {borrow_run: {status: pending}, glyph_review: {status: pending}, book_text_entry: {status: pending}}
 
 dashboard:
-  as_of: 2026-12-08
+  as_of: 2026-12-09
   # 顺序：跑完pipeline、切分、字形库(v0.1前少见字)、形近字、出v0.1(含文意)、迭代
   steps: [done, doing, todo, todo, todo, todo]
+  packs: {"01": "cv0.10.36-c2-g-e3b0c4-g1start 待审 492/49691=0.99% ★main", "02": "cv0.10.36-c2-g-e3b0c4-g1start 待审 427/40656=1.05% ★main", "11": "cv0.10.36-c2-g-e3b0c4-g1start 待审 783/34530=2.27% ★main"}
   notes:
     - "先行册 01/02/11 整册借库首跑完（cv0.10.36）：放行 98.78/98.89/97.58%"
     - "2b 切分复核第一轮：版框偏小半叶重拆 r002（12 页）；剩余结构列 册02 34、册11 164、册01 162（裴注小注页为主），按根因分批处理"
     - "接力规则：G1 后第二步全自动（正式跑→推包→标 main→首批快审页），不再等用户点头；G2 首发才问"
   waiting_on: null
+  next: "切分看图判可用（大字被判字块过高多为假报），已推包标 main；下一步 2c 首批字形快审页（挂待审，不等人）；升钉 cv0.10.40/manager0.7.114 下次换钉时做"
