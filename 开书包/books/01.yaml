@@ -3,7 +3,7 @@ id: "01"
 title: 三國志 第1册
 raw_dir: data_full/01
 raw_pattern: "{page}.png"
-cv_version: "0.10.36"
+cv_version: "0.10.50"
 corpus: 2          # 总号 2 = 底库 b38 + 书库 v1（12-07 统一钉）
 dev_set: [24, 74, 124, 173, 210, 235]
 notes: "开书体检试跑册（WYG 12-04）；页数以登记页表为准。"
