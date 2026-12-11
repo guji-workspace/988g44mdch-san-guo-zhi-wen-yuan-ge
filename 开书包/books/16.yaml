@@ -1,0 +1,12 @@
+# 三國志文淵閣本第 16 册（卷八考證…卷十二）：Commons 文淵閣四庫全書 0254冊.djvu 第 802–855 页，一页拆四个半叶（上下两开）。
+id: "16"
+title: 三國志 第16册
+raw_dir: data_full/16
+raw_pattern: "{page}.png"
+cv_version: "0.10.60"
+corpus: 3          # 总号 3 = 底库 b39 + 书库 v1（12-11 统一升 b39）
+dev_set: [21, 64, 108, 151, 183, 205]
+notes: "开书体检试跑册（WYG 12-04）；页数以登记页表为准。"
+params:
+  row_segment:
+    layout_prior: corpus/daizhige/layout_slots.jsonl

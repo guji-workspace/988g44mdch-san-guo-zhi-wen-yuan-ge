@@ -1,0 +1,12 @@
+# 三國志文淵閣本第 12 册（卷五考證…卷十）：Commons 文淵閣四庫全書 0254冊.djvu 第 598–642 页，一页拆四个半叶（上下两开）。
+id: "12"
+title: 三國志 第12册
+raw_dir: data_full/12
+raw_pattern: "{page}.png"
+cv_version: "0.10.60"
+corpus: 3          # 总号 3 = 底库 b39 + 书库 v1（12-11 统一升 b39）
+dev_set: [18, 54, 90, 125, 153, 171]
+notes: "开书体检试跑册（WYG 12-04）；页数以登记页表为准。"
+params:
+  row_segment:
+    layout_prior: corpus/daizhige/layout_slots.jsonl

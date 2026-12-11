@@ -1,0 +1,12 @@
+# 三國志文淵閣本第 3 册（卷五考證…卷八）：Commons 文淵閣四庫全書 0254冊.djvu 第 118–172 页，一页拆四个半叶（上下两开）。
+id: "03"
+title: 三國志 第3册
+raw_dir: data_full/03
+raw_pattern: "{page}.png"
+cv_version: "0.10.60"
+corpus: 3          # 总号 3 = 底库 b39 + 书库 v1（12-11 统一升 b39）
+dev_set: [22, 66, 110, 154, 187, 209]
+notes: "开书体检试跑册（WYG 12-04）；页数以登记页表为准。"
+params:
+  row_segment:
+    layout_prior: corpus/daizhige/layout_slots.jsonl

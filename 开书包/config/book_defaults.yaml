@@ -8,7 +8,7 @@ chars_per_line: 21
 ink: {}                   # 新书缺省二值（用户 11-17 定）
 src_w: 1600               # 国内书影宽（文渊阁整套 1600，用户 11-26 定）
 cos_iou_min: 0.87         # 同汉书：小注密，1600 宽 IoU 偏低但摆位分 ≥0.98
-groups: {config: wenyuange@15, glyph: [wyg]}   # 文渊阁组共用配置
+groups: {config: wenyuange@16, glyph: [wyg]}   # 文渊阁组共用配置
 # 上下外框一定存在；探不到按册 outer_gap 估（只给 border_detect 判框型）
 frame_declared: {top: 2, bottom: 2}
 references:
@@ -18,6 +18,9 @@ references:
     line_is_column: true
     form: column
 params:
+  glyph_match:
+    stages:
+      pair: {model: config/groups/pair_clf.json, final: false}
   align_ref:
     # 逐页钉位：我们的页 ↔ 殆知阁半叶（tools/gen_corpus.py 生成，WYG 12-04）
     page_pins: page_pins.jsonl
