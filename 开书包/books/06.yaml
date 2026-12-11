@@ -3,7 +3,7 @@ id: "06"
 title: 三國志 第6册
 raw_dir: data_full/06
 raw_pattern: "{page}.png"
-cv_version: "0.10.60"
+cv_version: "0.10.62"
 corpus: 3          # 总号 3 = 底库 b39 + 书库 v1（12-11 统一升 b39）
 dev_set: [18, 54, 90, 125, 153, 171]
 notes: "开书体检试跑册（WYG 12-04）；页数以登记页表为准。"
