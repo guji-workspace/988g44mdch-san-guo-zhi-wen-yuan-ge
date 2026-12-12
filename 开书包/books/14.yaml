@@ -7,6 +7,8 @@ cv_version: "0.10.62"
 corpus: 4          # 总号 4 = 底库 b40 + 书库 v1（12-11 档升 b40）
 dev_set: [22, 66, 110, 154, 187, 209]
 notes: "开书体检试跑册（WYG 12-04）；页数以登记页表为准。"
+page_kinds:
+  roster: [146, 148]   # 12-12：卷首题名/校官职名页（seg_defect 真错集中），声明 roster，页级重跑
 params:
   row_segment:
     layout_prior: corpus/daizhige/layout_slots.jsonl
