@@ -1,0 +1,586 @@
+[
+ {
+  "n": 0,
+  "char": "太",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "官名宋太中大夫，裴松之官职。"
+ },
+ {
+  "n": 1,
+  "char": "日",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「累日」承上文反复追问，文意通顺。"
+ },
+ {
+  "n": 2,
+  "char": "讒",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "「值讒邪」指遇上进谗奸邪之人。"
+ },
+ {
+  "n": 3,
+  "char": "爰",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "「爰求厥成」为四言赞辞套语。"
+ },
+ {
+  "n": 4,
+  "char": "願",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「願陛下推古况今」为上书请求语气。"
+ },
+ {
+  "n": 5,
+  "char": "己",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "「奉己自效」，指献身效力。"
+ },
+ {
+  "n": 6,
+  "char": "蔵",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "「帑蔵空虚」指国库空虚。"
+ },
+ {
+  "n": 7,
+  "char": "永",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "「根牙永固」，與「固」配合表巩固长久。"
+ },
+ {
+  "n": 8,
+  "char": "關",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "「關西之兵」指函谷关以西之兵。"
+ },
+ {
+  "n": 9,
+  "char": "已",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "「曷惟其已」意为何能停止，语气词。"
+ },
+ {
+  "n": 10,
+  "char": "關",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "考证「闕元本作關」，指原本作「關」字异文。"
+ },
+ {
+  "n": 11,
+  "char": "覧",
+  "conf": "high",
+  "both": true,
+  "isname": true,
+  "why": "「太平御覧」为类书书名。"
+ },
+ {
+  "n": 12,
+  "char": "欽",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "卷首「欽定四庫全書」首字，位置推算为第一字。"
+ },
+ {
+  "n": 13,
+  "char": "庫",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "卷首「欽定四庫全書」第四字。"
+ },
+ {
+  "n": 14,
+  "char": "全",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "卷首「欽定四庫全書」第五字。"
+ },
+ {
+  "n": 15,
+  "char": "太",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "官名宋太中大夫。"
+ },
+ {
+  "n": 16,
+  "char": "達",
+  "conf": "mid",
+  "both": true,
+  "isname": true,
+  "why": "「如趙達言，達常笑謂」，指术士趙達。"
+ },
+ {
+  "n": 17,
+  "char": "已",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "「須臾止已」，至成都，已字表完毕。"
+ },
+ {
+  "n": 18,
+  "char": "覧",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "「太平御覧」书名。"
+ },
+ {
+  "n": 19,
+  "char": "等",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "「算役宋本作筭役」，此处为本字或等字之异文，难定。"
+ },
+ {
+  "n": 20,
+  "char": "傳",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "「江表傳」书名。"
+ },
+ {
+  "n": 21,
+  "char": "榖",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "「舊穀既盡」指旧粮食耗尽。"
+ },
+ {
+  "n": 22,
+  "char": "傳",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "「楊敬叔傳述清論」，指传达清谈论。"
+ },
+ {
+  "n": 23,
+  "char": "己",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "「况己為隙」，指况且自己成为嫌隙。"
+ },
+ {
+  "n": 24,
+  "char": "已",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "「本由于此而已」语气终结。"
+ },
+ {
+  "n": 25,
+  "char": "願",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「願陛下安精神」表请求。"
+ },
+ {
+  "n": 26,
+  "char": "千",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「各數千」牛马驴骡数量。"
+ },
+ {
+  "n": 27,
+  "char": "曰",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "「同舉，曰古人有……」引言。"
+ },
+ {
+  "n": 28,
+  "char": "漢",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "「漢晋春秋」书名。"
+ },
+ {
+  "n": 29,
+  "char": "關",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "「秦但得關西耳」指关中以西。"
+ },
+ {
+  "n": 30,
+  "char": "傳",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "「可以傳世」指传于后世。"
+ },
+ {
+  "n": 31,
+  "char": "已",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "「漢祖幸已自有三秦之地」，已经拥有。"
+ },
+ {
+  "n": 32,
+  "char": "已",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "「峻已伏兵于帷中」，已预先伏兵。"
+ },
+ {
+  "n": 33,
+  "char": "曰",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「峻曰所取者恪也」引峻语。"
+ },
+ {
+  "n": 34,
+  "char": "已",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "「某已入被殺」表完成。"
+ },
+ {
+  "n": 35,
+  "char": "己",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "「虚己受人」谦虚接受他人。"
+ },
+ {
+  "n": 36,
+  "char": "關",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "「以交關魯王事」，指牵连交涉鲁王事。"
+ },
+ {
+  "n": 37,
+  "char": "已",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "「不已之恩」指无尽之恩。"
+ },
+ {
+  "n": 38,
+  "char": "䓁",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "「恂等」，本版多用䓁字。"
+ },
+ {
+  "n": 39,
+  "char": "䓁",
+  "conf": "low",
+  "both": true,
+  "isname": true,
+  "why": "「唐咨等」，本版多用䓁字。"
+ },
+ {
+  "n": 40,
+  "char": "䓁",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "「融等」表复数。"
+ },
+ {
+  "n": 41,
+  "char": "䓁",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "「融等不從」。"
+ },
+ {
+  "n": 42,
+  "char": "節",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "「假節」为官职称号。"
+ },
+ {
+  "n": 43,
+  "char": "橋",
+  "conf": "mid",
+  "both": false,
+  "isname": true,
+  "why": "「朱雀橋」为建业地名。"
+ },
+ {
+  "n": 44,
+  "char": "已",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "「十八已下」指十八岁以下。"
+ },
+ {
+  "n": 45,
+  "char": "蔵",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "「敗壞藏中矛戟」指库藏。"
+ },
+ {
+  "n": 46,
+  "char": "䓁",
+  "conf": "low",
+  "both": true,
+  "isname": true,
+  "why": "「全端等」表复数。"
+ },
+ {
+  "n": 47,
+  "char": "䓁",
+  "conf": "low",
+  "both": true,
+  "isname": true,
+  "why": "「魯育等故也」表复数。"
+ },
+ {
+  "n": 48,
+  "char": "䓁",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "「罹恪等事」表复数。"
+ },
+ {
+  "n": 49,
+  "char": "䓁",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "「林恂等謀殺峻」，下文有「恂䓁」。"
+ },
+ {
+  "n": 50,
+  "char": "夲",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "「宋本作」，本版用夲字。"
+ },
+ {
+  "n": 51,
+  "char": "太",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "官名宋太中大夫。"
+ },
+ {
+  "n": 52,
+  "char": "傳",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "「江表傳」书名。"
+ },
+ {
+  "n": 53,
+  "char": "每",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "「晧每於會」。"
+ },
+ {
+  "n": 54,
+  "char": "傳",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「按本傳」指本传。"
+ },
+ {
+  "n": 55,
+  "char": "關",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "「皆當關聞」，经由上报。"
+ },
+ {
+  "n": 56,
+  "char": "郎",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "「從中郎為散騎中常侍」，官职。"
+ },
+ {
+  "n": 57,
+  "char": "己",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "「虚己以求過」。"
+ },
+ {
+  "n": 58,
+  "char": "千",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "「掠考千所」指拷打数千下。"
+ },
+ {
+  "n": 59,
+  "char": "己",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "「朝無知己」。"
+ },
+ {
+  "n": 60,
+  "char": "已",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "「可以已乎」。"
+ },
+ {
+  "n": 61,
+  "char": "爱",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "「愛功惜力」对举。"
+ },
+ {
+  "n": 62,
+  "char": "冀",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「冀以此求免」表希望。"
+ },
+ {
+  "n": 63,
+  "char": "沿",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「五帝不相沿樂」，沿袭。"
+ },
+ {
+  "n": 64,
+  "char": "㤙",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "「聖仁恩澤」。"
+ },
+ {
+  "n": 65,
+  "char": "己",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "「求其為己死也」。"
+ },
+ {
+  "n": 66,
+  "char": "㤙",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「受恩特隆」。"
+ },
+ {
+  "n": 67,
+  "char": "㤙",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "「含垢恩貸」。"
+ },
+ {
+  "n": 68,
+  "char": "㤙",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「聖恩雨注」。"
+ },
+ {
+  "n": 69,
+  "char": "已",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "「必不得已」。"
+ },
+ {
+  "n": 70,
+  "char": "邵",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "「賀邵」人名，与前玄、賀、蕃对应。"
+ },
+ {
+  "n": 71,
+  "char": "虛",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "「紀多虛無」。"
+ },
+ {
+  "n": 72,
+  "char": "宋",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「宋本無運字」，前文均称宋本。"
+ }
+]
