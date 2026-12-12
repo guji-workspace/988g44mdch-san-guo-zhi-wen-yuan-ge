@@ -1,0 +1,610 @@
+[
+{
+"n": 0,
+"char": "闇",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "闇於治體即不明於治道，閣字不通"
+},
+{
+"n": 1,
+"char": "曰",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "注文「江表傳曰」，疑衍的是此「曰」字"
+},
+{
+"n": 2,
+"char": "减",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "得减死即減刑免死"
+},
+{
+"n": 3,
+"char": "册",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "指册府（册府元龜）所引，「册府所字衍」"
+},
+{
+"n": 4,
+"char": "渉",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "頗涉臺觀，涉與渉為異體，本書常作渉"
+},
+{
+"n": 5,
+"char": "太",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "裴松之官太中大夫，大為異寫"
+},
+{
+"n": 6,
+"char": "嵗",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "是歲建安三年，本書多寫嵗"
+},
+{
+"n": 7,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "江表傳為書名"
+},
+{
+"n": 8,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "今使北土已安，已表完成"
+},
+{
+"n": 9,
+"char": "足",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "甚未足畏，語意通順"
+},
+{
+"n": 10,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "兵難卒合，已選三萬人，已為已經"
+},
+{
+"n": 11,
+"char": "銳",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "輕銳軍即精銳輕兵"
+},
+{
+"n": 12,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "豈有已哉，意為怎會罷休"
+},
+{
+"n": 13,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "豈有已乎，意為怎會有罷休"
+},
+{
+"n": 14,
+"char": "㑹",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "與備會，會與㑹異體，本書用㑹"
+},
+{
+"n": 15,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "蜀書諸葛亮傳"
+},
+{
+"n": 16,
+"char": "冀",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "冀憑英靈，兾為冀之異體"
+},
+{
+"n": 17,
+"char": "渉",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "涉獵，渉為異體"
+},
+{
+"n": 18,
+"char": "䝉",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "呂蒙詣降，指呂蒙人名"
+},
+{
+"n": 19,
+"char": "干",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "不得干歷人家，干指侵犯"
+},
+{
+"n": 20,
+"char": "人",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "汝南人，指蒙麾下士為汝南人"
+},
+{
+"n": 21,
+"char": "藏",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "府藏財寶，藏指倉庫"
+},
+{
+"n": 22,
+"char": "寜",
+"conf": "mid",
+"both": true,
+"isname": true,
+"why": "甘寧名，本書寫作寜"
+},
+{
+"n": 23,
+"char": "徧",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "後漢書作偏之處，正文應為徧，故與注文對異"
+},
+{
+"n": 24,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "臣按本傳，孫策傳"
+},
+{
+"n": 25,
+"char": "太",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "宋太中大夫，大為異寫"
+},
+{
+"n": 26,
+"char": "千",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "授兵二千，騎五十匹，千更合"
+},
+{
+"n": 27,
+"char": "己",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "以己常所用御幘，己為自己"
+},
+{
+"n": 28,
+"char": "傳",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "乞以傳脩子延，意為將爵傳給"
+},
+{
+"n": 29,
+"char": "己",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "庶遇知己"
+},
+{
+"n": 30,
+"char": "傳",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "承業傳基，傳承基業"
+},
+{
+"n": 31,
+"char": "寜",
+"conf": "mid",
+"both": true,
+"isname": true,
+"why": "甘寧人名，本書作寜"
+},
+{
+"n": 32,
+"char": "寜",
+"conf": "mid",
+"both": true,
+"isname": true,
+"why": "甘寧人名，本書作寜"
+},
+{
+"n": 33,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "兵去已遠，勢不相及"
+},
+{
+"n": 34,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "敵已毀橋，承上文"
+},
+{
+"n": 35,
+"char": "嵗",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "及八九歲，本書多寫嵗"
+},
+{
+"n": 36,
+"char": "已",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "傷射吏士千餘人已，乃開門出戰"
+},
+{
+"n": 37,
+"char": "干",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "東郡發干縣，地名"
+},
+{
+"n": 38,
+"char": "夀",
+"conf": "mid",
+"both": true,
+"isname": true,
+"why": "壽春地名，本書卷首作夀"
+},
+{
+"n": 39,
+"char": "已",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "及已與及己皆可，拿不準"
+},
+{
+"n": 40,
+"char": "渉",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "涉水，渉為異體"
+},
+{
+"n": 41,
+"char": "渉",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "於璅義無涉，渉為異體"
+},
+{
+"n": 42,
+"char": "千",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "差以毫釐，失以千里"
+},
+{
+"n": 43,
+"char": "入",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "召見問訊，入賜酒食，出送布帛，入出相對"
+},
+{
+"n": 44,
+"char": "悅",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "權悅其忠，悅與恱異體"
+},
+{
+"n": 45,
+"char": "悅",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "權臨時悅之，悅與恱異體"
+},
+{
+"n": 46,
+"char": "入",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "入補馬閑右部督，入為入補"
+},
+{
+"n": 47,
+"char": "遇",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "往遇疫癘，遇為遭遇"
+},
+{
+"n": 48,
+"char": "穀",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "穀食荒貴，穀與榖異體"
+},
+{
+"n": 49,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "宣傳詔命"
+},
+{
+"n": 50,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "文士傳為書名"
+},
+{
+"n": 51,
+"char": "悅",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "據大歡悅，悅與恱異體"
+},
+{
+"n": 52,
+"char": "太",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "宋太中大夫，大為異寫"
+},
+{
+"n": 53,
+"char": "避",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "勸朗避策，避開孫策"
+},
+{
+"n": 54,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "翻別傳為書名"
+},
+{
+"n": 55,
+"char": "竝",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "諸長吏並欲出赴喪，竝為並異體"
+},
+{
+"n": 56,
+"char": "悅",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "權不能悅，悅與恱異體"
+},
+{
+"n": 57,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "翻別傳為書名"
+},
+{
+"n": 58,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "皆傳於世"
+},
+{
+"n": 59,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "行乎學校，傳乎將來"
+},
+{
+"n": 60,
+"char": "夫",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "翻對曰夫會稽，發語詞"
+},
+{
+"n": 61,
+"char": "太",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "太中大夫陳囂"
+},
+{
+"n": 62,
+"char": "徴",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "徵士，徴與徵異體"
+},
+{
+"n": 63,
+"char": "州",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "州從事句章王脩，指州府從事"
+},
+{
+"n": 64,
+"char": "己",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "黃公絜己，指潔身自好"
+},
+{
+"n": 65,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "著於傳籍，傅字誤"
+},
+{
+"n": 66,
+"char": "己",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "虛己待之，意為虛心相待"
+},
+{
+"n": 67,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "已往豈可深計"
+},
+{
+"n": 68,
+"char": "己",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "為己形勢，為自己造勢"
+},
+{
+"n": 69,
+"char": "己",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "敘己情，己或已皆可，傾向己"
+},
+{
+"n": 70,
+"char": "已",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "為溫事已嫁者，已經出嫁"
+},
+{
+"n": 71,
+"char": "録",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "皆見錄奪，錄與録異體"
+},
+{
+"n": 72,
+"char": "綂",
+"conf": "mid",
+"both": true,
+"isname": true,
+"why": "駱統人名，本書作綂"
+},
+{
+"n": 73,
+"char": "户",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "民户損耗，户與戸異體"
+},
+{
+"n": 74,
+"char": "主",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "尚公主，娶公主"
+},
+{
+"n": 75,
+"char": "隠",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "為據隱故，隠為隱異體"
+}
+]

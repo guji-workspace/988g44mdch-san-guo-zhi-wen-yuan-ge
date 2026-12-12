@@ -1,0 +1,706 @@
+[
+ {
+  "n": 0,
+  "char": "北",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "北宋本是版本名，與下文宋本對舉"
+ },
+ {
+  "n": 1,
+  "char": "夔",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "何夔，人名"
+ },
+ {
+  "n": 2,
+  "char": "甞",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "琰嘗薦楊訓，嘗字"
+ },
+ {
+  "n": 3,
+  "char": "太",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "太中大夫官名"
+ },
+ {
+  "n": 4,
+  "char": "鄊",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "立一鄉名為鄭公鄉，用文中慣用字形"
+ },
+ {
+  "n": 5,
+  "char": "已",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "語氣詞「而已」，三候選皆為已字誤認，拿不準"
+ },
+ {
+  "n": 6,
+  "char": "太",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "太中大夫官名"
+ },
+ {
+  "n": 7,
+  "char": "太",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "太中大夫官名"
+ },
+ {
+  "n": 8,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "不以己身將死而廢念父之情，指自己"
+ },
+ {
+  "n": 9,
+  "char": "吳",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "應是某書名，吳吴為異體難定"
+ },
+ {
+  "n": 10,
+  "char": "日",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "何日月於何處，指日期"
+ },
+ {
+  "n": 11,
+  "char": "夔",
+  "conf": "mid",
+  "both": false,
+  "isname": true,
+  "why": "指何夔，人名"
+ },
+ {
+  "n": 12,
+  "char": "従",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "從姑，文中前文作従"
+ },
+ {
+  "n": 13,
+  "char": "已",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "自喪亂已來，已字"
+ },
+ {
+  "n": 14,
+  "char": "大",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "齊一大化，大字"
+ },
+ {
+  "n": 15,
+  "char": "㝎",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "疆域初定之類，取定字，把握不大"
+ },
+ {
+  "n": 16,
+  "char": "夔",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "夔聞先王制爵，何夔自稱，人名"
+ },
+ {
+  "n": 17,
+  "char": "太",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "太祖"
+ },
+ {
+  "n": 18,
+  "char": "夔",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "何夔代茂，人名"
+ },
+ {
+  "n": 19,
+  "char": "已",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "追戮已出之女，已嫁出之女"
+ },
+ {
+  "n": 20,
+  "char": "嵗",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "是歲太祖始起兵，用文中字形"
+ },
+ {
+  "n": 21,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "己吾，地名"
+ },
+ {
+  "n": 22,
+  "char": "桑",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "條桑為農事"
+ },
+ {
+  "n": 23,
+  "char": "甞",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "圭泰嘗以言忤指"
+ },
+ {
+  "n": 24,
+  "char": "太",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "宋太中大夫"
+ },
+ {
+  "n": 25,
+  "char": "所",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "所以未悉叛者顧吾威名"
+ },
+ {
+  "n": 26,
+  "char": "傅",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "傅幹，人名"
+ },
+ {
+  "n": 27,
+  "char": "𫝊",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "語在既傳，傳字異體"
+ },
+ {
+  "n": 28,
+  "char": "蒙",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "被蒙擢拔，蒙與䝉異體"
+ },
+ {
+  "n": 29,
+  "char": "又",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "又病淹滯，文意不太確定"
+ },
+ {
+  "n": 30,
+  "char": "失",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "法令失張，把握不大"
+ },
+ {
+  "n": 31,
+  "char": "貫",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "一貫之"
+ },
+ {
+  "n": 32,
+  "char": "遂",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "連有軍事，遂未施行"
+ },
+ {
+  "n": 33,
+  "char": "鰥",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "尚書鰥寡有辭于苗"
+ },
+ {
+  "n": 34,
+  "char": "堯",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "此言堯當除蚩尤苗民之刑"
+ },
+ {
+  "n": 35,
+  "char": "蚩",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "蚩尤"
+ },
+ {
+  "n": 36,
+  "char": "所",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "下計所全歲三千人"
+ },
+ {
+  "n": 37,
+  "char": "已",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "不用已來歷年數百"
+ },
+ {
+  "n": 38,
+  "char": "曰",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "魏略曰"
+ },
+ {
+  "n": 39,
+  "char": "悅",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "人人悅喜，悅恱異體"
+ },
+ {
+  "n": 40,
+  "char": "甞",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "公卿嘗並賜，文意較含糊"
+ },
+ {
+  "n": 41,
+  "char": "曰",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "孫盛曰"
+ },
+ {
+  "n": 42,
+  "char": "予",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "予一人，帝王自稱"
+ },
+ {
+  "n": 43,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "總己以須君"
+ },
+ {
+  "n": 44,
+  "char": "傳",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "朗家傳曰，家傳書名"
+ },
+ {
+  "n": 45,
+  "char": "遣",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "表徵朗，策遣之"
+ },
+ {
+  "n": 46,
+  "char": "傳",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "朗家傳曰，家傳書名"
+ },
+ {
+  "n": 47,
+  "char": "已",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "兵起已來"
+ },
+ {
+  "n": 48,
+  "char": "千",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "數至近千"
+ },
+ {
+  "n": 49,
+  "char": "已",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "即位已來"
+ },
+ {
+  "n": 50,
+  "char": "日",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "後日有乘而用之"
+ },
+ {
+  "n": 51,
+  "char": "已",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "候選皆不合，疑為今上本紀，勉強取已"
+ },
+ {
+  "n": 52,
+  "char": "本",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "弟子本亦避役，本夲異體"
+ },
+ {
+  "n": 53,
+  "char": "已",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "洪不獲已為作之"
+ },
+ {
+  "n": 54,
+  "char": "千",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "二千石"
+ },
+ {
+  "n": 55,
+  "char": "鄊",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "樂平鄉侯，用文中字形"
+ },
+ {
+  "n": 56,
+  "char": "已",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "疑為已字，原文可能無此字"
+ },
+ {
+  "n": 57,
+  "char": "遣",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "遣家往鄴"
+ },
+ {
+  "n": 58,
+  "char": "臣",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "猶羞為高祖臣"
+ },
+ {
+  "n": 59,
+  "char": "天",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "以示威天下"
+ },
+ {
+  "n": 60,
+  "char": "算",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "推算，算筭異體"
+ },
+ {
+  "n": 61,
+  "char": "𫝊",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "語在荀攸傳"
+ },
+ {
+  "n": 62,
+  "char": "七",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "項籍七十餘戰"
+ },
+ {
+  "n": 63,
+  "char": "𫝊",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "語在荀攸傳"
+ },
+ {
+  "n": 64,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "以窮歸己而害之"
+ },
+ {
+  "n": 65,
+  "char": "太",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "太祖"
+ },
+ {
+  "n": 66,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "非己之有"
+ },
+ {
+  "n": 67,
+  "char": "還",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "新還舊京"
+ },
+ {
+  "n": 68,
+  "char": "日",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "即日舉衆降"
+ },
+ {
+  "n": 69,
+  "char": "徼",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "徼幸"
+ },
+ {
+  "n": 70,
+  "char": "寡",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "離羣寡儔之類，把握不大"
+ },
+ {
+  "n": 71,
+  "char": "遣",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "特遣使江東"
+ },
+ {
+  "n": 72,
+  "char": "己",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "叛知己，指自己"
+ },
+ {
+  "n": 73,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "疑己"
+ },
+ {
+  "n": 74,
+  "char": "困",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "病困臨終"
+ },
+ {
+  "n": 75,
+  "char": "那",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "那可爾，反問語氣"
+ },
+ {
+  "n": 76,
+  "char": "己",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "自己為漢室支屬"
+ },
+ {
+  "n": 77,
+  "char": "大",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "大軍在後"
+ },
+ {
+  "n": 78,
+  "char": "已",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "今備已怒"
+ },
+ {
+  "n": 79,
+  "char": "緣",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "無緣不信其言，緣縁異體"
+ },
+ {
+  "n": 80,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "牽己而超越江湖"
+ },
+ {
+  "n": 81,
+  "char": "太",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "太中大夫"
+ },
+ {
+  "n": 82,
+  "char": "太",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "太中大夫"
+ },
+ {
+  "n": 83,
+  "char": "已",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "休軍已敗"
+ },
+ {
+  "n": 84,
+  "char": "已",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "而已耳"
+ },
+ {
+  "n": 85,
+  "char": "巳",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "辰時之後為巳時"
+ },
+ {
+  "n": 86,
+  "char": "大",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "動大衆舉大事"
+ },
+ {
+  "n": 87,
+  "char": "已",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "吾已差便"
+ }
+]

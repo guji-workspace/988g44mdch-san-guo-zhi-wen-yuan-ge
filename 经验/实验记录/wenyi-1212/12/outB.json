@@ -1,0 +1,442 @@
+[
+ {
+  "n": 0,
+  "char": "關",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "散關之役，地名"
+ },
+ {
+  "n": 1,
+  "char": "傳",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "元遜即諸葛恪，指其傳"
+ },
+ {
+  "n": 2,
+  "char": "戍",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "戍邊之戍，戌為地支"
+ },
+ {
+  "n": 3,
+  "char": "太",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "裴松之官太中大夫"
+ },
+ {
+  "n": 4,
+  "char": "己",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "輕己，輕視自己"
+ },
+ {
+  "n": 5,
+  "char": "宻",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "潛師密發，宻為密之異體，依本書用字"
+ },
+ {
+  "n": 6,
+  "char": "傅",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "將軍傅士仁，姓傅"
+ },
+ {
+  "n": 7,
+  "char": "己",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "自輕己，自視輕慢"
+ },
+ {
+  "n": 8,
+  "char": "傳",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "左氏傳"
+ },
+ {
+  "n": 9,
+  "char": "狹",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "山道狹，無法相救"
+ },
+ {
+  "n": 10,
+  "char": "日",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "又日鞭撾，日日鞭打"
+ },
+ {
+  "n": 11,
+  "char": "胷",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "搥胸吐血"
+ },
+ {
+  "n": 12,
+  "char": "夀",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "上壽，夀為壽異體"
+ },
+ {
+  "n": 13,
+  "char": "傳",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "趙雲別傳"
+ },
+ {
+  "n": 14,
+  "char": "傳",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "呂蒙傳"
+ },
+ {
+  "n": 15,
+  "char": "傳",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "此傳獨加傅字，指吳主傳之文"
+ },
+ {
+  "n": 16,
+  "char": "太",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "裴松之官太中大夫"
+ },
+ {
+  "n": 17,
+  "char": "苟",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "進能不苟，苟茍異體"
+ },
+ {
+  "n": 18,
+  "char": "智",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "殘缺過多，只能猜測"
+ },
+ {
+  "n": 19,
+  "char": "力",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "殘缺過多，無法確定"
+ },
+ {
+  "n": 20,
+  "char": "耒",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "耒陽縣，龐統任耒陽令"
+ },
+ {
+  "n": 21,
+  "char": "曰",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "謂統曰，引語"
+ },
+ {
+  "n": 22,
+  "char": "干",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "楊干，晉悼公弟，亂行被戮"
+ },
+ {
+  "n": 23,
+  "char": "太",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "太中大夫"
+ },
+ {
+  "n": 24,
+  "char": "耀",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "殘缺，上下文不可考"
+ },
+ {
+  "n": 25,
+  "char": "功",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "殘缺，無法確定"
+ },
+ {
+  "n": 26,
+  "char": "聲",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "殘缺，無法確定"
+ },
+ {
+  "n": 27,
+  "char": "與",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "殘缺，無法確定"
+ },
+ {
+  "n": 28,
+  "char": "勲",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "殘缺，無法確定"
+ },
+ {
+  "n": 29,
+  "char": "著",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "殘缺，無法確定"
+ },
+ {
+  "n": 30,
+  "char": "效",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "殘缺，無法確定"
+ },
+ {
+  "n": 31,
+  "char": "足",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "殘缺，無法確定"
+ },
+ {
+  "n": 32,
+  "char": "以",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "殘缺，無法確定"
+ },
+ {
+  "n": 33,
+  "char": "越",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "殘缺，無法確定"
+ },
+ {
+  "n": 34,
+  "char": "頴",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "見瓌穎，穎頴異體"
+ },
+ {
+  "n": 35,
+  "char": "曰",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "譙周蜀本紀曰，引書"
+ },
+ {
+  "n": 36,
+  "char": "夲",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "辯其不然之本，本夲異體，依本書用字"
+ },
+ {
+  "n": 37,
+  "char": "惻",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "惻怛，宋本作惻隱"
+ },
+ {
+  "n": 38,
+  "char": "肄",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "肄文，習文之義，肄形近肆而誤"
+ },
+ {
+  "n": 39,
+  "char": "太",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "太中大夫"
+ },
+ {
+  "n": 40,
+  "char": "鳳",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "鸞鳳，鳯為異體"
+ },
+ {
+  "n": 41,
+  "char": "巴",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "劉巴往零陵，人名"
+ },
+ {
+  "n": 42,
+  "char": "之",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "殘缺，無法確定"
+ },
+ {
+  "n": 43,
+  "char": "乂",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "呂乂歷職內外，人名"
+ },
+ {
+  "n": 44,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "孝己，殷高宗子，人名"
+ },
+ {
+  "n": 45,
+  "char": "龎",
+  "conf": "mid",
+  "both": true,
+  "isname": true,
+  "why": "龐統，本書作龎"
+ },
+ {
+  "n": 46,
+  "char": "大",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "心大志廣"
+ },
+ {
+  "n": 47,
+  "char": "曰",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "羕曰，引語"
+ },
+ {
+  "n": 48,
+  "char": "已",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "黙已，沉默而止"
+ },
+ {
+  "n": 49,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "知己未答，自知"
+ },
+ {
+  "n": 50,
+  "char": "㑹",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "會於潼關，㑹會異體"
+ },
+ {
+  "n": 51,
+  "char": "己",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "歎恨己才，恨自己才用不盡"
+ },
+ {
+  "n": 52,
+  "char": "己",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "手書與己連名"
+ },
+ {
+  "n": 53,
+  "char": "日",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "平日諸將素不同"
+ },
+ {
+  "n": 54,
+  "char": "己",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "攝行己事，指代行己之事"
+ }
+]

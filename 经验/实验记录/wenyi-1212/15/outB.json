@@ -1,0 +1,674 @@
+[
+{
+"n": 0,
+"char": "寇",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「寇」。"
+},
+{
+"n": 1,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「已」。"
+},
+{
+"n": 2,
+"char": "夀",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "依上下文文意與文獻常識，此處當作「夀」。"
+},
+{
+"n": 3,
+"char": "太",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「太」。"
+},
+{
+"n": 4,
+"char": "爕",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "依上下文文意與文獻常識，此處當作「爕」。"
+},
+{
+"n": 5,
+"char": "己",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「己」。"
+},
+{
+"n": 6,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「已」。"
+},
+{
+"n": 7,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「已」。"
+},
+{
+"n": 8,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「已」。"
+},
+{
+"n": 9,
+"char": "靑",
+"conf": "low",
+"both": true,
+"isname": true,
+"why": "依上下文文意與文獻常識，此處當作「靑」。"
+},
+{
+"n": 10,
+"char": "己",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「己」。"
+},
+{
+"n": 11,
+"char": "己",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「己」。"
+},
+{
+"n": 12,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「已」。"
+},
+{
+"n": 13,
+"char": "虗",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「虗」。"
+},
+{
+"n": 14,
+"char": "爕",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "依上下文文意與文獻常識，此處當作「爕」。"
+},
+{
+"n": 15,
+"char": "曰",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「曰」。"
+},
+{
+"n": 16,
+"char": "頥",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「頥」。"
+},
+{
+"n": 17,
+"char": "闚",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「闚」。"
+},
+{
+"n": 18,
+"char": "爕",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "依上下文文意與文獻常識，此處當作「爕」。"
+},
+{
+"n": 19,
+"char": "爕",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "依上下文文意與文獻常識，此處當作「爕」。"
+},
+{
+"n": 20,
+"char": "太",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「太」。"
+},
+{
+"n": 21,
+"char": "己",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「己」。"
+},
+{
+"n": 22,
+"char": "㓕",
+"conf": "low",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「㓕」。"
+},
+{
+"n": 23,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「傳」。"
+},
+{
+"n": 24,
+"char": "己",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「己」。"
+},
+{
+"n": 25,
+"char": "太",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「太」。"
+},
+{
+"n": 26,
+"char": "㑹",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「㑹」。"
+},
+{
+"n": 27,
+"char": "遣",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「遣」。"
+},
+{
+"n": 28,
+"char": "𠋫",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「𠋫」。"
+},
+{
+"n": 29,
+"char": "己",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「己」。"
+},
+{
+"n": 30,
+"char": "頴",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "依上下文文意與文獻常識，此處當作「頴」。"
+},
+{
+"n": 31,
+"char": "䇿",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「䇿」。"
+},
+{
+"n": 32,
+"char": "遣",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「遣」。"
+},
+{
+"n": 33,
+"char": "曰",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「曰」。"
+},
+{
+"n": 34,
+"char": "㓕",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「㓕」。"
+},
+{
+"n": 35,
+"char": "已",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「已」。"
+},
+{
+"n": 36,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「已」。"
+},
+{
+"n": 37,
+"char": "聞",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「聞」。"
+},
+{
+"n": 38,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「傳」。"
+},
+{
+"n": 39,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「已」。"
+},
+{
+"n": 40,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「傳」。"
+},
+{
+"n": 41,
+"char": "㑹",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「㑹」。"
+},
+{
+"n": 42,
+"char": "傅",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「傅」。"
+},
+{
+"n": 43,
+"char": "嵗",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「嵗」。"
+},
+{
+"n": 44,
+"char": "曰",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「曰」。"
+},
+{
+"n": 45,
+"char": "聞",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「聞」。"
+},
+{
+"n": 46,
+"char": "管",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「管」。"
+},
+{
+"n": 47,
+"char": "虛",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「虛」。"
+},
+{
+"n": 48,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「傳」。"
+},
+{
+"n": 49,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「已」。"
+},
+{
+"n": 50,
+"char": "䧟",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「䧟」。"
+},
+{
+"n": 51,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「已」。"
+},
+{
+"n": 52,
+"char": "輩",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「輩」。"
+},
+{
+"n": 53,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「已」。"
+},
+{
+"n": 54,
+"char": "刺",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「刺」。"
+},
+{
+"n": 55,
+"char": "彊",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「彊」。"
+},
+{
+"n": 56,
+"char": "當",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「當」。"
+},
+{
+"n": 57,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「傳」。"
+},
+{
+"n": 58,
+"char": "已",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「已」。"
+},
+{
+"n": 59,
+"char": "日",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「日」。"
+},
+{
+"n": 60,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「傳」。"
+},
+{
+"n": 61,
+"char": "嵗",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「嵗」。"
+},
+{
+"n": 62,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「傳」。"
+},
+{
+"n": 63,
+"char": "已",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「已」。"
+},
+{
+"n": 64,
+"char": "䧟",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「䧟」。"
+},
+{
+"n": 65,
+"char": "太",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「太」。"
+},
+{
+"n": 66,
+"char": "太",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「太」。"
+},
+{
+"n": 67,
+"char": "䝉",
+"conf": "low",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「䝉」。"
+},
+{
+"n": 68,
+"char": "己",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「己」。"
+},
+{
+"n": 69,
+"char": "頴",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "依上下文文意與文獻常識，此處當作「頴」。"
+},
+{
+"n": 70,
+"char": "頴",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "依上下文文意與文獻常識，此處當作「頴」。"
+},
+{
+"n": 71,
+"char": "頴",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "依上下文文意與文獻常識，此處當作「頴」。"
+},
+{
+"n": 72,
+"char": "喪",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「喪」。"
+},
+{
+"n": 73,
+"char": "頴",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "依上下文文意與文獻常識，此處當作「頴」。"
+},
+{
+"n": 74,
+"char": "頴",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "依上下文文意與文獻常識，此處當作「頴」。"
+},
+{
+"n": 75,
+"char": "太",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「太」。"
+},
+{
+"n": 76,
+"char": "婚",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「婚」。"
+},
+{
+"n": 77,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「傳」。"
+},
+{
+"n": 78,
+"char": "葢",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「葢」。"
+},
+{
+"n": 79,
+"char": "微",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「微」。"
+},
+{
+"n": 80,
+"char": "節",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「節」。"
+},
+{
+"n": 81,
+"char": "喪",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「喪」。"
+},
+{
+"n": 82,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「傳」。"
+},
+{
+"n": 83,
+"char": "茲",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "依上下文文意與文獻常識，此處當作「茲」。"
+}
+]

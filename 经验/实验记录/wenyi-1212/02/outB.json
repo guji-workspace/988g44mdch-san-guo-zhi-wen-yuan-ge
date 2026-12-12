@@ -1,0 +1,474 @@
+[
+{
+"n": 0,
+"char": "日",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "十七日為日期"
+},
+{
+"n": 1,
+"char": "己",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "日期干支，候選中己未成干支"
+},
+{
+"n": 2,
+"char": "日",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "厥日直成，日辰之語"
+},
+{
+"n": 3,
+"char": "大",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "官名太中大夫（此本作大）"
+},
+{
+"n": 4,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "不獲已，不得已"
+},
+{
+"n": 5,
+"char": "淸",
+"conf": "mid",
+"both": false,
+"isname": true,
+"why": "清河王曹貞，封爵地名"
+},
+{
+"n": 6,
+"char": "日",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "朝日於東郊，祭禮"
+},
+{
+"n": 7,
+"char": "天",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "天水郡，諸葛亮寇天水"
+},
+{
+"n": 8,
+"char": "渉",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "蹈尸涉血，成語"
+},
+{
+"n": 9,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "前代已行故事，已經"
+},
+{
+"n": 10,
+"char": "遵",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "胡遵，魏將人名"
+},
+{
+"n": 11,
+"char": "曰",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "魏略曰，引書"
+},
+{
+"n": 12,
+"char": "曰",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "世語曰，引書"
+},
+{
+"n": 13,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "昔知天命永終於已，已經"
+},
+{
+"n": 14,
+"char": "已",
+"conf": "mid",
+"both": false,
+"isname": true,
+"why": "邔音其已反，注音"
+},
+{
+"n": 15,
+"char": "大",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "太中大夫韓暨"
+},
+{
+"n": 16,
+"char": "㨿",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "令據便地，據守有利之地"
+},
+{
+"n": 17,
+"char": "己",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "而己不知，自己不知"
+},
+{
+"n": 18,
+"char": "相",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "不得相貿易之類，語義不甚確定"
+},
+{
+"n": 19,
+"char": "傅",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "太傅司馬宣王"
+},
+{
+"n": 20,
+"char": "傅",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "賜太傅大將軍"
+},
+{
+"n": 21,
+"char": "夘",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "癸卯日期，本文用夘"
+},
+{
+"n": 22,
+"char": "復",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "己亥復秦國為京兆郡"
+},
+{
+"n": 23,
+"char": "郡",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "京兆郡"
+},
+{
+"n": 24,
+"char": "夘",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "丁卯日期，本文用夘"
+},
+{
+"n": 25,
+"char": "夘",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "丁卯日期，本文用夘"
+},
+{
+"n": 26,
+"char": "之",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "殘缺多，推測"
+},
+{
+"n": 27,
+"char": "足",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "殘缺多，推測"
+},
+{
+"n": 28,
+"char": "為",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "殘缺多，推測"
+},
+{
+"n": 29,
+"char": "江",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "江夏連稱，推測"
+},
+{
+"n": 30,
+"char": "已",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "江夏以東，已通以"
+},
+{
+"n": 31,
+"char": "淮",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "殘缺多，淮東推測"
+},
+{
+"n": 32,
+"char": "南",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "殘缺多，推測"
+},
+{
+"n": 33,
+"char": "郡",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "諸郡，推測"
+},
+{
+"n": 34,
+"char": "后",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "殘缺多，推測"
+},
+{
+"n": 35,
+"char": "所",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "其所亡幾何，語法通順"
+},
+{
+"n": 36,
+"char": "之",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "聖明之經，語法通順"
+},
+{
+"n": 37,
+"char": "己",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "以為己過，過消而業隆"
+},
+{
+"n": 38,
+"char": "日",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "被攻過百日而救不至"
+},
+{
+"n": 39,
+"char": "日",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "明日早送名"
+},
+{
+"n": 40,
+"char": "鬬",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "我但有鬬死耳"
+},
+{
+"n": 41,
+"char": "大",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "齊路中大夫，官名"
+},
+{
+"n": 42,
+"char": "懐",
+"conf": "low",
+"both": true,
+"isname": true,
+"why": "人名懐信，字形依下文"
+},
+{
+"n": 43,
+"char": "日",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "熙日游後園，拿不準"
+},
+{
+"n": 44,
+"char": "大",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "鎮東大將軍"
+},
+{
+"n": 45,
+"char": "天",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "天授聖德，天命所授"
+},
+{
+"n": 46,
+"char": "大",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "大將軍固讓相國"
+},
+{
+"n": 47,
+"char": "已",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "相國已率三十萬衆"
+},
+{
+"n": 48,
+"char": "已",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "呂興已帥三郡歸命"
+},
+{
+"n": 49,
+"char": "大",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "以開廣大信"
+},
+{
+"n": 50,
+"char": "傳",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "傳以大器託付，傳傅拿不準"
+},
+{
+"n": 51,
+"char": "夷",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "曹爽誅夷，齊王替位"
+},
+{
+"n": 52,
+"char": "大",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "諫議大夫孔乂"
+},
+{
+"n": 53,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "倉慈傳注，傳名"
+},
+{
+"n": 54,
+"char": "大",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "太中大夫裴松之"
+},
+{
+"n": 55,
+"char": "己",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "而己下之，自居其下"
+},
+{
+"n": 56,
+"char": "已",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "思念舅氏不已"
+},
+{
+"n": 57,
+"char": "已",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "后父已沒，封后母"
+},
+{
+"n": 58,
+"char": "天",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "家道正而天下定，易經"
+}
+]

@@ -1,0 +1,754 @@
+[
+ {
+  "n": 0,
+  "char": "入",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "文意为进入"
+ },
+ {
+  "n": 1,
+  "char": "千",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "氐王杨千万，人名"
+ },
+ {
+  "n": 2,
+  "char": "榖",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "榖穀同字，随本书用字取榖"
+ },
+ {
+  "n": 3,
+  "char": "入",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "文意为进入"
+ },
+ {
+  "n": 4,
+  "char": "頴",
+  "conf": "mid",
+  "both": true,
+  "isname": true,
+  "why": "颍川郡名，随本书用字"
+ },
+ {
+  "n": 5,
+  "char": "日",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "引日久，拖延时日"
+ },
+ {
+  "n": 6,
+  "char": "傅",
+  "conf": "mid",
+  "both": false,
+  "isname": true,
+  "why": "指傅玄《傅子》，书名"
+ },
+ {
+  "n": 7,
+  "char": "大",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "大破之"
+ },
+ {
+  "n": 8,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "此处指自己，作己字"
+ },
+ {
+  "n": 9,
+  "char": "入",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "文意为进入"
+ },
+ {
+  "n": 10,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "此处指自己，作己字"
+ },
+ {
+  "n": 11,
+  "char": "㤙",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "加恩得引见，㤙即恩字异体"
+ },
+ {
+  "n": 12,
+  "char": "為",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "与李胜等为浮华友，為爲同字"
+ },
+ {
+  "n": 13,
+  "char": "已",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "此处作已经、已往或句末语气词，作已字"
+ },
+ {
+  "n": 14,
+  "char": "収",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "收谥系鄴狱，収即收"
+ },
+ {
+  "n": 15,
+  "char": "虚",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "当虚心观之"
+ },
+ {
+  "n": 16,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "此处指自己，作己字"
+ },
+ {
+  "n": 17,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "此处指自己，作己字"
+ },
+ {
+  "n": 18,
+  "char": "已",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "此处作已经、已往或句末语气词，作已字"
+ },
+ {
+  "n": 19,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "此处指自己，作己字"
+ },
+ {
+  "n": 20,
+  "char": "入",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "文意为进入"
+ },
+ {
+  "n": 21,
+  "char": "歩",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "步骑，歩步同字"
+ },
+ {
+  "n": 22,
+  "char": "㤙",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "旧臣恩宠不衰，㤙即恩字异体"
+ },
+ {
+  "n": 23,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "此处指自己，作己字"
+ },
+ {
+  "n": 24,
+  "char": "謡",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "谣言，謡謠同字"
+ },
+ {
+  "n": 25,
+  "char": "千",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "台上有三千人，数量"
+ },
+ {
+  "n": 26,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "此处指自己，作己字"
+ },
+ {
+  "n": 27,
+  "char": "已",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "此处作已经、已往或句末语气词，作已字"
+ },
+ {
+  "n": 28,
+  "char": "遽",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "允先前遽然感到奇怪"
+ },
+ {
+  "n": 29,
+  "char": "教",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "皆母之教，教敎同字"
+ },
+ {
+  "n": 30,
+  "char": "茍",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "必非苟得者，茍荀形近取苟义"
+ },
+ {
+  "n": 31,
+  "char": "逼",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "有所逼迫而然"
+ },
+ {
+  "n": 32,
+  "char": "悅",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "喜悦，悅恱同字"
+ },
+ {
+  "n": 33,
+  "char": "悅",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "喜悦，悅恱同字"
+ },
+ {
+  "n": 34,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "此处指自己，作己字"
+ },
+ {
+  "n": 35,
+  "char": "曺",
+  "conf": "mid",
+  "both": true,
+  "isname": true,
+  "why": "曹公，姓氏，曺曹同字，随本书"
+ },
+ {
+  "n": 36,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "此处指自己，作己字"
+ },
+ {
+  "n": 37,
+  "char": "聪",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "公之聪明，聪聽二者皆通"
+ },
+ {
+  "n": 38,
+  "char": "憑",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "袁绍凭借世资，憑慿同字"
+ },
+ {
+  "n": 39,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "此处指自己，作己字"
+ },
+ {
+  "n": 40,
+  "char": "悅",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "喜悦，悅恱同字"
+ },
+ {
+  "n": 41,
+  "char": "柰",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "为将柰何，柰奈同字"
+ },
+ {
+  "n": 42,
+  "char": "悅",
+  "conf": "mid",
+  "both": true,
+  "isname": true,
+  "why": "荀悦字仲豫，人名"
+ },
+ {
+  "n": 43,
+  "char": "庻",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "中庶子，庻庶同字"
+ },
+ {
+  "n": 44,
+  "char": "悅",
+  "conf": "mid",
+  "both": true,
+  "isname": true,
+  "why": "荀悦，人名"
+ },
+ {
+  "n": 45,
+  "char": "顔",
+  "conf": "mid",
+  "both": true,
+  "isname": true,
+  "why": "颜子即颜回，人名"
+ },
+ {
+  "n": 46,
+  "char": "已",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "此处作已经、已往或句末语气词，作已字"
+ },
+ {
+  "n": 47,
+  "char": "夀",
+  "conf": "mid",
+  "both": true,
+  "isname": true,
+  "why": "夀春即寿春，地名，本书作夀"
+ },
+ {
+  "n": 48,
+  "char": "已",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "此处作已经、已往或句末语气词，作已字"
+ },
+ {
+  "n": 49,
+  "char": "干",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "干宝，《晋纪》作者"
+ },
+ {
+  "n": 50,
+  "char": "悅",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "喜悦，悅恱同字"
+ },
+ {
+  "n": 51,
+  "char": "曰",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "说嵩曰"
+ },
+ {
+  "n": 52,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "此处指自己，作己字"
+ },
+ {
+  "n": 53,
+  "char": "大",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "绍军大溃"
+ },
+ {
+  "n": 54,
+  "char": "曺",
+  "conf": "mid",
+  "both": true,
+  "isname": true,
+  "why": "曹氏，姓氏，随本书"
+ },
+ {
+  "n": 55,
+  "char": "太",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "官名太中大夫"
+ },
+ {
+  "n": 56,
+  "char": "太",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "太祖，曹操"
+ },
+ {
+  "n": 57,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "此处指自己，作己字"
+ },
+ {
+  "n": 58,
+  "char": "太",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "太祖，曹操"
+ },
+ {
+  "n": 59,
+  "char": "随",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "随军，指随军"
+ },
+ {
+  "n": 60,
+  "char": "䧟",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "终不陷挠"
+ },
+ {
+  "n": 61,
+  "char": "侠",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "豪侠，指豪侠人客"
+ },
+ {
+  "n": 62,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "此处指自己，作己字"
+ },
+ {
+  "n": 63,
+  "char": "冐",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "冒难而来，冐冒同字"
+ },
+ {
+  "n": 64,
+  "char": "祖",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "太祖，曹操"
+ },
+ {
+  "n": 65,
+  "char": "㦲",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "何人哉，㦲即哉，本书用㦲"
+ },
+ {
+  "n": 66,
+  "char": "裒",
+  "conf": "mid",
+  "both": true,
+  "isname": true,
+  "why": "王裒，人名"
+ },
+ {
+  "n": 67,
+  "char": "凡",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "与凡树不同"
+ },
+ {
+  "n": 68,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "此处指自己，作己字"
+ },
+ {
+  "n": 69,
+  "char": "婚",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "婚嫁，婚㛰同字"
+ },
+ {
+  "n": 70,
+  "char": "甞",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "未尝西向坐，甞嘗同字"
+ },
+ {
+  "n": 71,
+  "char": "傳",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "见张既传，传记"
+ },
+ {
+  "n": 72,
+  "char": "頴",
+  "conf": "mid",
+  "both": true,
+  "isname": true,
+  "why": "颍川郡名，随本书用字"
+ },
+ {
+  "n": 73,
+  "char": "己",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "《诗》彼己之子，作己字"
+ },
+ {
+  "n": 74,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "此处指自己，作己字"
+ },
+ {
+  "n": 75,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "此处指自己，作己字"
+ },
+ {
+  "n": 76,
+  "char": "劔",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "守剑，劔劒同字"
+ },
+ {
+  "n": 77,
+  "char": "太",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "太中大夫或太祖，用太字"
+ },
+ {
+  "n": 78,
+  "char": "即",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "郑玄即授司农"
+ },
+ {
+  "n": 79,
+  "char": "太",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "太中大夫或太祖，用太字"
+ },
+ {
+  "n": 80,
+  "char": "已",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "此处作已经、已往或句末语气词，作已字"
+ },
+ {
+  "n": 81,
+  "char": "閶",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "阊阖，宫门"
+ },
+ {
+  "n": 82,
+  "char": "填",
+  "conf": "mid",
+  "both": true,
+  "isname": false,
+  "why": "填于衢路，填塡同字"
+ },
+ {
+  "n": 83,
+  "char": "傳",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "《高士传》，书名"
+ },
+ {
+  "n": 84,
+  "char": "太",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "太中大夫或太祖，用太字"
+ },
+ {
+  "n": 85,
+  "char": "太",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "太中大夫或太祖，用太字"
+ },
+ {
+  "n": 86,
+  "char": "揚",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "扬历，指出仕历练"
+ },
+ {
+  "n": 87,
+  "char": "衰",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "衰乱之时"
+ },
+ {
+  "n": 88,
+  "char": "日",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "到官三日"
+ },
+ {
+  "n": 89,
+  "char": "已",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "此处作已经、已往或句末语气词，作已字"
+ },
+ {
+  "n": 90,
+  "char": "太",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "太中大夫或太祖，用太字"
+ },
+ {
+  "n": 91,
+  "char": "已",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "此处作已经、已往或句末语气词，作已字"
+ },
+ {
+  "n": 92,
+  "char": "已",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "此处作已经、已往或句末语气词，作已字"
+ },
+ {
+  "n": 93,
+  "char": "已",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "此处作已经、已往或句末语气词，作已字"
+ }
+]

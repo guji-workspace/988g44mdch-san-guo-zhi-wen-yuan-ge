@@ -1,0 +1,426 @@
+[
+ {
+  "n": 0,
+  "char": "干",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "干亂吏政，干即干擾"
+ },
+ {
+  "n": 1,
+  "char": "已",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "已老，表示已經老了"
+ },
+ {
+  "n": 2,
+  "char": "冀",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "幽冀並稱，地名"
+ },
+ {
+  "n": 3,
+  "char": "節",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "使持節護匈奴中郎將，官名"
+ },
+ {
+  "n": 4,
+  "char": "太",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "太中大夫為官名"
+ },
+ {
+  "n": 5,
+  "char": "逺",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "遠近之遠，異體；依本文用逺"
+ },
+ {
+  "n": 6,
+  "char": "冀",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "荀綽冀州記，書名"
+ },
+ {
+  "n": 7,
+  "char": "遣",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "潛遣步騎，與下文遣長史相應"
+ },
+ {
+  "n": 8,
+  "char": "太",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "宋太中大夫，官名"
+ },
+ {
+  "n": 9,
+  "char": "曰",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "邈曰中聖人，引語"
+ },
+ {
+  "n": 10,
+  "char": "傳",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "宿瘤見列女傳"
+ },
+ {
+  "n": 11,
+  "char": "榖",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "穀異體，依本文用榖"
+ },
+ {
+  "n": 12,
+  "char": "榖",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "穀異體，依本文用榖"
+ },
+ {
+  "n": 13,
+  "char": "隠",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "隱抵，隱匿抵賴；異體"
+ },
+ {
+  "n": 14,
+  "char": "已",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "在魏已為大臣，已經"
+ },
+ {
+  "n": 15,
+  "char": "傳",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "郭林宗傳，書名"
+ },
+ {
+  "n": 16,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "自脩己，修養自己"
+ },
+ {
+  "n": 17,
+  "char": "傳",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "別傳，書名；異體"
+ },
+ {
+  "n": 18,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "虛己，謙虛"
+ },
+ {
+  "n": 19,
+  "char": "虚",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "虛運，異體"
+ },
+ {
+  "n": 20,
+  "char": "狹",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "山險狹，異體，同下文"
+ },
+ {
+  "n": 21,
+  "char": "筋",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "筋角弩，製弩材料"
+ },
+ {
+  "n": 22,
+  "char": "文",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "文欽，人名"
+ },
+ {
+  "n": 23,
+  "char": "苑",
+  "conf": "mid",
+  "both": false,
+  "isname": true,
+  "why": "屯苑，疑作宛，宛指地名"
+ },
+ {
+  "n": 24,
+  "char": "冊",
+  "conf": "low",
+  "both": true,
+  "isname": true,
+  "why": "冊府，書名；異體"
+ },
+ {
+  "n": 25,
+  "char": "太",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "宋太中大夫"
+ },
+ {
+  "n": 26,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "勝己，賢於己者"
+ },
+ {
+  "n": 27,
+  "char": "陷",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "身陷刑罪；異體"
+ },
+ {
+  "n": 28,
+  "char": "已",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "固不獲已，不得已"
+ },
+ {
+  "n": 29,
+  "char": "遣",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "遣弟入貢"
+ },
+ {
+  "n": 30,
+  "char": "己",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "以為己祥，認為對己吉祥"
+ },
+ {
+  "n": 31,
+  "char": "又",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "又為人子，承上文"
+ },
+ {
+  "n": 32,
+  "char": "已",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "目已突出"
+ },
+ {
+  "n": 33,
+  "char": "已",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "禍痛已連"
+ },
+ {
+  "n": 34,
+  "char": "大",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "鎮北大將軍，官名"
+ },
+ {
+  "n": 35,
+  "char": "吴",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "吳字異體，依上文用吴"
+ },
+ {
+  "n": 36,
+  "char": "州",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "及州內輕俠者"
+ },
+ {
+  "n": 37,
+  "char": "榖",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "積穀，異體"
+ },
+ {
+  "n": 38,
+  "char": "己",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "昔所厚己吏，舊日自己的屬吏"
+ },
+ {
+  "n": 39,
+  "char": "入",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "入北道，與下文同"
+ },
+ {
+  "n": 40,
+  "char": "刺",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "刺史，官名"
+ },
+ {
+  "n": 41,
+  "char": "衞",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "太子右衞率，官名"
+ },
+ {
+  "n": 42,
+  "char": "日",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "被書之日，罷遣人衆"
+ },
+ {
+  "n": 43,
+  "char": "𨽻",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "為民隸，異體"
+ },
+ {
+  "n": 44,
+  "char": "傳",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "其母傳曰，引傳記"
+ },
+ {
+  "n": 45,
+  "char": "大",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "吳大將全琮"
+ },
+ {
+  "n": 46,
+  "char": "褚",
+  "conf": "low",
+  "both": true,
+  "isname": true,
+  "why": "許褚，人名；異體"
+ },
+ {
+  "n": 47,
+  "char": "已",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "亦無及已，語氣"
+ },
+ {
+  "n": 48,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "虛己誘納，謙己"
+ },
+ {
+  "n": 49,
+  "char": "㑹",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "鍾㑹，本文用㑹；異體"
+ },
+ {
+  "n": 50,
+  "char": "銳",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "猛將銳卒；異體"
+ },
+ {
+  "n": 51,
+  "char": "已",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "㑹已作坑"
+ },
+ {
+  "n": 52,
+  "char": "大",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "作大坑"
+ }
+]

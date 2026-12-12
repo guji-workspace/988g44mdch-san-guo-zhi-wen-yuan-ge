@@ -1,0 +1,602 @@
+[
+ {
+  "n": 0,
+  "char": "二",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "黃初至當時約二十餘年，與「十餘年」相接成「二十餘年」。"
+ },
+ {
+  "n": 1,
+  "char": "㑹",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "「會聞殺之」文意通，㑹與會為同一字的兩種寫法，版本用字拿不準。"
+ },
+ {
+  "n": 2,
+  "char": "已",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "「聞已殺之」表示已經，用已字。"
+ },
+ {
+  "n": 3,
+  "char": "太",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "魏明帝年號為太和。"
+ },
+ {
+  "n": 4,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「自陳己罪」是自己的罪，用己。"
+ },
+ {
+  "n": 5,
+  "char": "已",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「同寮而已，親非骨肉」，而已表限定語氣。"
+ },
+ {
+  "n": 6,
+  "char": "據",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "「分據關中」指馬騰等割據關中。"
+ },
+ {
+  "n": 7,
+  "char": "已",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「皆已應之」，指吏民都已響應蜀兵。"
+ },
+ {
+  "n": 8,
+  "char": "已",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「不獲已」是不得已的固定語。"
+ },
+ {
+  "n": 9,
+  "char": "郷",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「於郷里名行在前」，指同鄉。"
+ },
+ {
+  "n": 10,
+  "char": "據",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "「據鼎」之喻，形容氣節之重，用據。"
+ },
+ {
+  "n": 11,
+  "char": "已",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "「前出已者」指先前已放出去的人。"
+ },
+ {
+  "n": 12,
+  "char": "已",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「三人不獲已，皆署名」，不得已。"
+ },
+ {
+  "n": 13,
+  "char": "已",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「守境而已」，只是守住邊境。"
+ },
+ {
+  "n": 14,
+  "char": "日",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "「不及終日」，是說來不及等到終日。"
+ },
+ {
+  "n": 15,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「外身虛己」，謙虛待人。"
+ },
+ {
+  "n": 16,
+  "char": "繩",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "䋲與繩是同一字的異體，「以繩引孚」文意通。"
+ },
+ {
+  "n": 17,
+  "char": "志",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "此處是版本校記，魏志卷十五。"
+ },
+ {
+  "n": 18,
+  "char": "太",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "裴松之官銜為宋太中大夫。"
+ },
+ {
+  "n": 19,
+  "char": "田",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「取官牛為官田計」，屯田計畫。"
+ },
+ {
+  "n": 20,
+  "char": "干",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「有干犯者」，干犯禁令。"
+ },
+ {
+  "n": 21,
+  "char": "傅",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "此處引傅子，即傅玄所著書名。"
+ },
+ {
+  "n": 22,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「畿知諸縣附己」，諸縣依附自己。"
+ },
+ {
+  "n": 23,
+  "char": "已",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "「或有已自相配嫁」，已經自行婚配。"
+ },
+ {
+  "n": 24,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「感知己而披肝膽」，知己之恩。"
+ },
+ {
+  "n": 25,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「而己身亦欲厠稷契之列」，自身。"
+ },
+ {
+  "n": 26,
+  "char": "大",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「臣懼大臣遂將容身保位」，大臣。"
+ },
+ {
+  "n": 27,
+  "char": "主",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「人主之所最病」，君主之患。"
+ },
+ {
+  "n": 28,
+  "char": "己",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「清己奉職」，清廉自守。"
+ },
+ {
+  "n": 29,
+  "char": "己",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "「折節謝己」，向自己低頭認錯。"
+ },
+ {
+  "n": 30,
+  "char": "㣲",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "「示之以微意」，㣲為微的異體。"
+ },
+ {
+  "n": 31,
+  "char": "家",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「成一家言」，自成一家之言。"
+ },
+ {
+  "n": 32,
+  "char": "八",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "杜恕著《體論》八篇。"
+ },
+ {
+  "n": 33,
+  "char": "篇",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "《體論》八篇，與前字連讀。"
+ },
+ {
+  "n": 34,
+  "char": "魏",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "「邑百戶。魏略曰」，位置對應魏字。"
+ },
+ {
+  "n": 35,
+  "char": "曰",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「魏略曰」，位置對應曰字。"
+ },
+ {
+  "n": 36,
+  "char": "泰",
+  "conf": "mid",
+  "both": false,
+  "isname": true,
+  "why": "鄭泰答董卓，「為泰震慄」，眾人替鄭泰擔心。"
+ },
+ {
+  "n": 37,
+  "char": "泰",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "「泰乃詭辭而對」，鄭泰字公業。"
+ },
+ {
+  "n": 38,
+  "char": "髙",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "邴原字根矩，「清髙直亮」，沿用文本髙字寫法。"
+ },
+ {
+  "n": 39,
+  "char": "榆",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「樹榆為籬」，下文有五果榆皆成藩。"
+ },
+ {
+  "n": 40,
+  "char": "已",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「循故而已」，只是沿襲舊例。"
+ },
+ {
+  "n": 41,
+  "char": "閲",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "「省閲料簡」，閲與閱為同一字兩種寫法。"
+ },
+ {
+  "n": 42,
+  "char": "貿",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「與貿遷欺詐」，指貿易。"
+ },
+ {
+  "n": 43,
+  "char": "衍",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "皇甫隆教民「衍溉」，指引水灌溉。"
+ },
+ {
+  "n": 44,
+  "char": "安",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "「樂安任燠」，樂安為地名。"
+ },
+ {
+  "n": 45,
+  "char": "𢎞",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "弘農太守，文本用𢎞作弘。"
+ },
+ {
+  "n": 46,
+  "char": "不",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「民人多不專於農殖」，文意不專心農事。"
+ },
+ {
+  "n": 47,
+  "char": "果",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「樹桑果」，種桑樹與果樹。"
+ },
+ {
+  "n": 48,
+  "char": "閑",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「以閑月取車材」，農閒之月。"
+ },
+ {
+  "n": 49,
+  "char": "欲",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「吏民欲讀書者」，想讀書的人。"
+ },
+ {
+  "n": 50,
+  "char": "己",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "「清己仰奉而已」，清廉自守靠俸祿生活。"
+ },
+ {
+  "n": 51,
+  "char": "遣",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「假遣令詣河東」，借故派遣去學經。"
+ },
+ {
+  "n": 52,
+  "char": "閲",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "校記「監本閲誤作關」，閲與閱同字異體。"
+ },
+ {
+  "n": 53,
+  "char": "覧",
+  "conf": "mid",
+  "both": false,
+  "isname": true,
+  "why": "「太平御覧」為書名。"
+ },
+ {
+  "n": 54,
+  "char": "入",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「衝壘入至權麾下」，衝入。"
+ },
+ {
+  "n": 55,
+  "char": "還",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "「遼復突圍」，此處原文疑為復字，候選中還字較通。"
+ },
+ {
+  "n": 56,
+  "char": "起",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "「為起第舍」，替張遼建造住宅。"
+ },
+ {
+  "n": 57,
+  "char": "遣",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「帝遣侍中劉晔將太醫視疾」。"
+ },
+ {
+  "n": 58,
+  "char": "大",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "旌陽長梁大，為人名。"
+ },
+ {
+  "n": 59,
+  "char": "大",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「皆大破之」。"
+ },
+ {
+  "n": 60,
+  "char": "傳",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「至如此傳為紹軍先潰」，指《張郃傳》。"
+ },
+ {
+  "n": 61,
+  "char": "郃",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "「諸軍郃屯陳倉」，張郃為主語。"
+ },
+ {
+  "n": 62,
+  "char": "洲",
+  "conf": "mid",
+  "both": false,
+  "isname": true,
+  "why": "「取洲上屯塢」，指江中洲上。"
+ },
+ {
+  "n": 63,
+  "char": "郃",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "「郃皆破平之」，張郃破平南安等郡。"
+ },
+ {
+  "n": 64,
+  "char": "益",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「益邑千户」，增加封邑。"
+ },
+ {
+  "n": 65,
+  "char": "郷",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「同郷卑湛」，同鄉。"
+ },
+ {
+  "n": 66,
+  "char": "屯",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「破三屯」，毛城設伏破三個營屯。"
+ },
+ {
+  "n": 67,
+  "char": "横",
+  "conf": "low",
+  "both": true,
+  "isname": false,
+  "why": "「橫野將軍」，横與撗為異體。"
+ },
+ {
+  "n": 68,
+  "char": "屯",
+  "conf": "mid",
+  "both": false,
+  "isname": false,
+  "why": "「別屯樊」，樊城駐屯。"
+ },
+ {
+  "n": 69,
+  "char": "寵",
+  "conf": "high",
+  "both": false,
+  "isname": true,
+  "why": "滿寵，曹魏名將。"
+ },
+ {
+  "n": 70,
+  "char": "曜",
+  "conf": "mid",
+  "both": false,
+  "isname": true,
+  "why": "商曜為太原叛亂的賊帥。"
+ },
+ {
+  "n": 71,
+  "char": "遣",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「遣晃屯汾陰」，派遣徐晃。"
+ },
+ {
+  "n": 72,
+  "char": "傳",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「傳寫者誤也」，指傳抄。"
+ },
+ {
+  "n": 73,
+  "char": "子",
+  "conf": "mid",
+  "both": false,
+  "isname": true,
+  "why": "徐蓋之子徐霸，「子霸嗣」。"
+ },
+ {
+  "n": 74,
+  "char": "太",
+  "conf": "high",
+  "both": false,
+  "isname": false,
+  "why": "「太祖既平冀州」。"
+ }
+]

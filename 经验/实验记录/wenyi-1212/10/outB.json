@@ -1,0 +1,730 @@
+[
+{
+"n": 0,
+"char": "志",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "魏志卷二十八是卷首標題"
+},
+{
+"n": 1,
+"char": "卷",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "魏志卷二十八是標題用語"
+},
+{
+"n": 2,
+"char": "日",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "數日中也，語意通順"
+},
+{
+"n": 3,
+"char": "候",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "考異說宋本作俟，是等候之意，與候字相合"
+},
+{
+"n": 4,
+"char": "壯",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "考證標目應為文選作莊的壯字，牡係形近之誤"
+},
+{
+"n": 5,
+"char": "嵗",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "年且百歲，本文別處用嵗字"
+},
+{
+"n": 6,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "病者說已到，應便拔針，已為已經"
+},
+{
+"n": 7,
+"char": "候",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "與數人共候，等候華佗到來"
+},
+{
+"n": 8,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "疾已結，已經結聚"
+},
+{
+"n": 9,
+"char": "佗",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "如佗所刻，指華佗所刻的日期"
+},
+{
+"n": 10,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "佗別傳，引華佗別傳"
+},
+{
+"n": 11,
+"char": "佗",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "使佗針鬲，指華佗針刺"
+},
+{
+"n": 12,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "云已飽針灸服藥矣，已經"
+},
+{
+"n": 13,
+"char": "雙",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "取鯉魚五寸一雙"
+},
+{
+"n": 14,
+"char": "䕫",
+"conf": "mid",
+"both": false,
+"isname": true,
+"why": "拒捍的對象是夔，並非玉"
+},
+{
+"n": 15,
+"char": "玉",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "夔、玉更相白於太祖，玉指與夔爭執的人"
+},
+{
+"n": 16,
+"char": "繋",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "因他事繫夔，拘繫之意"
+},
+{
+"n": 17,
+"char": "己",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "文帝問己年壽，是問自己"
+},
+{
+"n": 18,
+"char": "雙",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "兩瓦墮地化為雙鴛鴦"
+},
+{
+"n": 19,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "輅列傳，引管輅傳記"
+},
+{
+"n": 20,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "輅別傳"
+},
+{
+"n": 21,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "婦病困已，買棺器，已為已經"
+},
+{
+"n": 22,
+"char": "巳",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "辰巳之位，地支"
+},
+{
+"n": 23,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "輅別傳"
+},
+{
+"n": 24,
+"char": "大",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "景春大笑，常語"
+},
+{
+"n": 25,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "輅別傳"
+},
+{
+"n": 26,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "輅別傳"
+},
+{
+"n": 27,
+"char": "雙",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "無雙，意為世無其匹"
+},
+{
+"n": 28,
+"char": "己",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "未有損己而不光大，損己對益人"
+},
+{
+"n": 29,
+"char": "雙",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "此世無雙"
+},
+{
+"n": 30,
+"char": "大",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "舅大怒"
+},
+{
+"n": 31,
+"char": "己",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "直己以親義，正己"
+},
+{
+"n": 32,
+"char": "日",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "留輅五日"
+},
+{
+"n": 33,
+"char": "輝",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "太白輝，異體字拿不準"
+},
+{
+"n": 34,
+"char": "習",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "習習谷風，疊詞出自詩經"
+},
+{
+"n": 35,
+"char": "倪",
+"conf": "low",
+"both": true,
+"isname": true,
+"why": "疑為清河太守倪君，缺字多拿不準"
+},
+{
+"n": 36,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "子弟無能傳其術"
+},
+{
+"n": 37,
+"char": "隠",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "有隱書，異體取舊稿字形"
+},
+{
+"n": 38,
+"char": "蔵",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "蔵智以樸，藏智之意"
+},
+{
+"n": 39,
+"char": "巳",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "會於辰巳，干支"
+},
+{
+"n": 40,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "傳云三十六，指傳聞記載"
+},
+{
+"n": 41,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "傳云三十六"
+},
+{
+"n": 42,
+"char": "微",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "該微通物，精微"
+},
+{
+"n": 43,
+"char": "己",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "因以為己牛，據為己有"
+},
+{
+"n": 44,
+"char": "己",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "以為圖己，謀害自己"
+},
+{
+"n": 45,
+"char": "册",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "册府，考證常引册府元龜"
+},
+{
+"n": 46,
+"char": "隠",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "毛本作妖隱，妖隱連用"
+},
+{
+"n": 47,
+"char": "覧",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "太平御覧，書名"
+},
+{
+"n": 48,
+"char": "大",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "宋太中大夫，裴松之官名"
+},
+{
+"n": 49,
+"char": "之",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "裴松之人名"
+},
+{
+"n": 50,
+"char": "注",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "裴松之注"
+},
+{
+"n": 51,
+"char": "己",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "以己為種，以自己為種族"
+},
+{
+"n": 52,
+"char": "己",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "則己子以親之次妻伯叔"
+},
+{
+"n": 53,
+"char": "千",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "衆九千餘落，數目"
+},
+{
+"n": 54,
+"char": "太",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "太祖登高望虜陣"
+},
+{
+"n": 55,
+"char": "千",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "八九千騎"
+},
+{
+"n": 56,
+"char": "千",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "三千餘騎"
+},
+{
+"n": 57,
+"char": "千",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "主數千家"
+},
+{
+"n": 58,
+"char": "已",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "已殺尸之國南山上"
+},
+{
+"n": 59,
+"char": "猪",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "棄之於溷中，豬以喙噓之"
+},
+{
+"n": 60,
+"char": "蔵",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "善藏釀，釀酒"
+},
+{
+"n": 61,
+"char": "日",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "今日所在是也"
+},
+{
+"n": 62,
+"char": "毌",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "毌丘儉，複姓"
+},
+{
+"n": 63,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "自漢已來"
+},
+{
+"n": 64,
+"char": "𠉀",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "曉候星宿，候為觀測"
+},
+{
+"n": 65,
+"char": "天",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "秦并天下"
+},
+{
+"n": 66,
+"char": "戶",
+"conf": "low",
+"both": true,
+"isname": true,
+"why": "戶來，人名並本文用字"
+},
+{
+"n": 67,
+"char": "千",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "尚得千人，後言五百人已死"
+},
+{
+"n": 68,
+"char": "千",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "布萬五千匹"
+},
+{
+"n": 69,
+"char": "帯",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "帶方，郡名"
+},
+{
+"n": 70,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "已柢國，馬韓小國名"
+},
+{
+"n": 71,
+"char": "十",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "其十二國屬辰王"
+},
+{
+"n": 72,
+"char": "千",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "有千餘戶"
+},
+{
+"n": 73,
+"char": "来",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "使往來常所駐"
+},
+{
+"n": 74,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "已百支國，國名"
+},
+{
+"n": 75,
+"char": "千",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "萬二千餘里"
+},
+{
+"n": 76,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "已葬，舉家詣水中澡浴"
+},
+{
+"n": 77,
+"char": "千",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "以婢千人自侍"
+},
+{
+"n": 78,
+"char": "等",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "掖邪狗等二十人"
+},
+{
+"n": 79,
+"char": "千",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "其餘千萬，數字不確"
+},
+{
+"n": 80,
+"char": "則",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "一將不至則不議也"
+},
+{
+"n": 81,
+"char": "玉",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "五色玉，指珍物"
+},
+{
+"n": 82,
+"char": "㽞",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "驃㽞黃，字不確"
+},
+{
+"n": 83,
+"char": "布",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "持渠布，布名"
+},
+{
+"n": 84,
+"char": "㝡",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "最大，置王甚多"
+},
+{
+"n": 85,
+"char": "嵗",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "半歲，行程時間"
+},
+{
+"n": 86,
+"char": "㝡",
+"conf": "low",
+"both": true,
+"isname": true,
+"why": "此處字不確"
+},
+{
+"n": 87,
+"char": "大",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "驢分王屬大秦"
+},
+{
+"n": 88,
+"char": "汜",
+"conf": "low",
+"both": true,
+"isname": true,
+"why": "汜復國，同文用字"
+},
+{
+"n": 89,
+"char": "来",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "辰字來出來字疑皆衍"
+},
+{
+"n": 90,
+"char": "来",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "同上"
+}
+]

@@ -1,0 +1,994 @@
+[
+{
+"n": 0,
+"char": "宋",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "前文皆言宋本，此處亦校宋本異文"
+},
+{
+"n": 1,
+"char": "大",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "官名太中大夫，此處版式作大中大夫"
+},
+{
+"n": 2,
+"char": "兄",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "向朗兄子，指向寵，卷目作兄子"
+},
+{
+"n": 3,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "引左傳言「師克在和」"
+},
+{
+"n": 4,
+"char": "關",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "爵名關內侯"
+},
+{
+"n": 5,
+"char": "已",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "後文「已纂統之主」，已字承上"
+},
+{
+"n": 6,
+"char": "已",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "同習鑿齒語，已纂統之主"
+},
+{
+"n": 7,
+"char": "大",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "官名太中大夫"
+},
+{
+"n": 8,
+"char": "閬",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "巴西閬中，地名"
+},
+{
+"n": 9,
+"char": "候",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "專心候業，指觀天象占候"
+},
+{
+"n": 10,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "自漢已來，表時間"
+},
+{
+"n": 11,
+"char": "己",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "此雖己所推尋，周自謙之語"
+},
+{
+"n": 12,
+"char": "己",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "矜己妬彼，驕矜自己嫉妒他人"
+},
+{
+"n": 13,
+"char": "曰",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "乃曰吾好直言，引出自述"
+},
+{
+"n": 14,
+"char": "干",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "論議干時，指言論觸犯時忌"
+},
+{
+"n": 15,
+"char": "大",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "官名太中大夫"
+},
+{
+"n": 16,
+"char": "悅",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "甚悅之，悅恱為異體"
+},
+{
+"n": 17,
+"char": "供",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "供出官賦，以給兵"
+},
+{
+"n": 18,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "非但取蜀而已，語氣詞"
+},
+{
+"n": 19,
+"char": "衰",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "因人勢衰及時，順文意"
+},
+{
+"n": 20,
+"char": "供",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "內供服御費用"
+},
+{
+"n": 21,
+"char": "石",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "殘缺過多，只能猜測"
+},
+{
+"n": 22,
+"char": "譙",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "譙周之言，人名"
+},
+{
+"n": 23,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "益部耆舊傳，書名"
+},
+{
+"n": 24,
+"char": "湏",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "名必須功，須湏為異體"
+},
+{
+"n": 25,
+"char": "逹",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "達人，逹達為異體"
+},
+{
+"n": 26,
+"char": "輝",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "光輝，輝煇皆通"
+},
+{
+"n": 27,
+"char": "悅",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "以悅己為尤，悅恱異體"
+},
+{
+"n": 28,
+"char": "已",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "天綱已綴"
+},
+{
+"n": 29,
+"char": "已",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "益已彼平仲，已己皆勉強可通"
+},
+{
+"n": 30,
+"char": "己",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "守己愚，自守分內"
+},
+{
+"n": 31,
+"char": "沈",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "沈思，沈沉通用"
+},
+{
+"n": 32,
+"char": "却",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "絕塵却轍，形容馬快"
+},
+{
+"n": 33,
+"char": "悅",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "穆公不悅，悅恱異體"
+},
+{
+"n": 34,
+"char": "牝",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "毛物牝牡，與牡對舉"
+},
+{
+"n": 35,
+"char": "視",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "不視，承上「所視」"
+},
+{
+"n": 36,
+"char": "而",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "馬至而來，順文意"
+},
+{
+"n": 37,
+"char": "来",
+"conf": "low",
+"both": false,
+"isname": false,
+"why": "馬至而來，殘缺猜測"
+},
+{
+"n": 38,
+"char": "能",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "客有能相劍者"
+},
+{
+"n": 39,
+"char": "相",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "客有能相劍者"
+},
+{
+"n": 40,
+"char": "鈎",
+"conf": "mid",
+"both": true,
+"isname": true,
+"why": "純鈎，劍名，鈎鉤通"
+},
+{
+"n": 41,
+"char": "氷",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "渙渙如冰將釋"
+},
+{
+"n": 42,
+"char": "鈎",
+"conf": "mid",
+"both": true,
+"isname": true,
+"why": "純鈎，劍名"
+},
+{
+"n": 43,
+"char": "菫",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "赤堇之山，地名"
+},
+{
+"n": 44,
+"char": "雨",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "雨師掃灑，神名"
+},
+{
+"n": 45,
+"char": "測",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "深而不測"
+},
+{
+"n": 46,
+"char": "菫",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "赤堇之山，地名"
+},
+{
+"n": 47,
+"char": "玉",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "金珠玉竭，與前傾城量金相承"
+},
+{
+"n": 48,
+"char": "隸",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "齊隸拊髀，指齊國隸臣"
+},
+{
+"n": 49,
+"char": "千",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "一舉而千萬里"
+},
+{
+"n": 50,
+"char": "己",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "靜然守己而自寧"
+},
+{
+"n": 51,
+"char": "事",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "處晉事少，在蜀事多"
+},
+{
+"n": 52,
+"char": "多",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "在蜀事多"
+},
+{
+"n": 53,
+"char": "故",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "故著于篇"
+},
+{
+"n": 54,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "傳父業，傳承父業"
+},
+{
+"n": 55,
+"char": "斃",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "弱斃彊，弱者勝強"
+},
+{
+"n": 56,
+"char": "圖",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "彼圖，圖圗異體"
+},
+{
+"n": 57,
+"char": "鈎",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "鼓鈎乎不測之淵，宋本作釣"
+},
+{
+"n": 58,
+"char": "作",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "晉著作郎"
+},
+{
+"n": 59,
+"char": "郎",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "著作郎"
+},
+{
+"n": 60,
+"char": "壽",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "陳壽撰"
+},
+{
+"n": 61,
+"char": "黄",
+"conf": "mid",
+"both": false,
+"isname": true,
+"why": "黃權，人名"
+},
+{
+"n": 62,
+"char": "衡",
+"conf": "mid",
+"both": false,
+"isname": true,
+"why": "黃權字公衡"
+},
+{
+"n": 63,
+"char": "巴",
+"conf": "mid",
+"both": false,
+"isname": true,
+"why": "巴西閬中人"
+},
+{
+"n": 64,
+"char": "西",
+"conf": "mid",
+"both": false,
+"isname": true,
+"why": "巴西"
+},
+{
+"n": 65,
+"char": "閬",
+"conf": "mid",
+"both": false,
+"isname": true,
+"why": "閬中，地名"
+},
+{
+"n": 66,
+"char": "人",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "閬中人也"
+},
+{
+"n": 67,
+"char": "少",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "少為郡吏"
+},
+{
+"n": 68,
+"char": "之",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "下石槌擊之"
+},
+{
+"n": 69,
+"char": "悅",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "姊弟歡悅，悅恱異體"
+},
+{
+"n": 70,
+"char": "大",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "太中大夫"
+},
+{
+"n": 71,
+"char": "斌",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "蔣琬子斌，人名"
+},
+{
+"n": 72,
+"char": "曾",
+"conf": "low",
+"both": false,
+"isname": true,
+"why": "督農楊敏曾毀琬，也可能是敏字殘缺"
+},
+{
+"n": 73,
+"char": "斌",
+"conf": "mid",
+"both": false,
+"isname": true,
+"why": "得斌書，指蔣斌"
+},
+{
+"n": 74,
+"char": "斌",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "斌詣會於涪"
+},
+{
+"n": 75,
+"char": "斌",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "斌弟顯"
+},
+{
+"n": 76,
+"char": "斌",
+"conf": "high",
+"both": false,
+"isname": true,
+"why": "與斌同時死"
+},
+{
+"n": 77,
+"char": "拔",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "拔西縣千餘家，㧞拔同"
+},
+{
+"n": 78,
+"char": "偏",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "西偏，也可作徧"
+},
+{
+"n": 79,
+"char": "已",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "二人不獲已"
+},
+{
+"n": 80,
+"char": "悅",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "亮見大悅"
+},
+{
+"n": 81,
+"char": "大",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "大喜"
+},
+{
+"n": 82,
+"char": "繫",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "繫保官，拘管"
+},
+{
+"n": 83,
+"char": "穀",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "積穀甚多，榖穀同"
+},
+{
+"n": 84,
+"char": "已",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "不得已或不得進，皆可通"
+},
+{
+"n": 85,
+"char": "大",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "太中大夫"
+},
+{
+"n": 86,
+"char": "乘",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "為魏所乘，乘乗異體"
+},
+{
+"n": 87,
+"char": "和",
+"conf": "low",
+"both": false,
+"isname": false,
+"why": "殘缺，猜測蜀吳和親"
+},
+{
+"n": 88,
+"char": "日",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "誓之以日月"
+},
+{
+"n": 89,
+"char": "日",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "投兵之日"
+},
+{
+"n": 90,
+"char": "維",
+"conf": "mid",
+"both": false,
+"isname": true,
+"why": "姜維答語，維曰"
+},
+{
+"n": 91,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "不得已而往"
+},
+{
+"n": 92,
+"char": "劔",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "劍閣，劔劒異體"
+},
+{
+"n": 93,
+"char": "叅",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "參軍，叅為異體"
+},
+{
+"n": 94,
+"char": "將",
+"conf": "low",
+"both": false,
+"isname": false,
+"why": "殘缺，勉強猜測"
+},
+{
+"n": 95,
+"char": "為",
+"conf": "low",
+"both": false,
+"isname": false,
+"why": "殘缺，勉強猜測"
+},
+{
+"n": 96,
+"char": "小",
+"conf": "low",
+"both": false,
+"isname": false,
+"why": "殘缺，勉強猜測"
+},
+{
+"n": 97,
+"char": "可",
+"conf": "low",
+"both": false,
+"isname": false,
+"why": "殘缺，勉強猜測"
+},
+{
+"n": 98,
+"char": "大",
+"conf": "low",
+"both": false,
+"isname": false,
+"why": "殘缺，勉強猜測"
+},
+{
+"n": 99,
+"char": "兖",
+"conf": "mid",
+"both": true,
+"isname": true,
+"why": "兗州，地名，兖兗異體"
+},
+{
+"n": 100,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "竊已過，語氣"
+},
+{
+"n": 101,
+"char": "未",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "未嘗以甘言加人"
+},
+{
+"n": 102,
+"char": "傳",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "春秋左氏傳"
+},
+{
+"n": 103,
+"char": "茍",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "若順私情，茍苟異體"
+},
+{
+"n": 104,
+"char": "逹",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "宦達，逹達異體"
+},
+{
+"n": 105,
+"char": "薄",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "日薄西山"
+},
+{
+"n": 106,
+"char": "日",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "以至今日"
+},
+{
+"n": 107,
+"char": "辛",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "臣之辛苦"
+},
+{
+"n": 108,
+"char": "苦",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "辛苦"
+},
+{
+"n": 109,
+"char": "士",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "蜀之人士"
+},
+{
+"n": 110,
+"char": "供",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "供養"
+},
+{
+"n": 111,
+"char": "祖",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "供養其祖母"
+},
+{
+"n": 112,
+"char": "母",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "祖母"
+},
+{
+"n": 113,
+"char": "供",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "桑梓之供，指所供"
+},
+{
+"n": 114,
+"char": "慝",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "姦慝，邪惡"
+},
+{
+"n": 115,
+"char": "雙",
+"conf": "low",
+"both": true,
+"isname": true,
+"why": "雙字，人名，疑為䨇"
+},
+{
+"n": 116,
+"char": "雙",
+"conf": "low",
+"both": true,
+"isname": true,
+"why": "雙柏長，地名"
+},
+{
+"n": 117,
+"char": "歩",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "步兵校尉，歩步異體"
+},
+{
+"n": 118,
+"char": "怒",
+"conf": "low",
+"both": false,
+"isname": false,
+"why": "殘缺，猜測"
+},
+{
+"n": 119,
+"char": "己",
+"conf": "mid",
+"both": false,
+"isname": false,
+"why": "不為己，指不為自己"
+},
+{
+"n": 120,
+"char": "已",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "追已至"
+},
+{
+"n": 121,
+"char": "大",
+"conf": "high",
+"both": false,
+"isname": false,
+"why": "大將軍姜維"
+},
+{
+"n": 122,
+"char": "傳",
+"conf": "mid",
+"both": true,
+"isname": false,
+"why": "舊德傳，傳𫝊異體"
+},
+{
+"n": 123,
+"char": "已",
+"conf": "low",
+"both": true,
+"isname": false,
+"why": "殘缺，已己皆勉強"
+}
+]
