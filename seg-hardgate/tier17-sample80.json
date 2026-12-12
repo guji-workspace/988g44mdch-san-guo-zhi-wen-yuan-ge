@@ -1,0 +1,18 @@
+{
+ "book": "988g44mdch",
+ "scope": "01-18 合并一档",
+ "pack": "cv0.10.62+wenyuange@17+b40",
+ "level": "human",
+ "n_cols": 80,
+ "n_bad": 0,
+ "col_ok_rate": 1.0,
+ "wilson_lower": 0.954,
+ "strata": {
+  "random": 54,
+  "hard": 26
+ },
+ "sample": "经验/实验记录/segcheck-1212-tier17-sample80.json",
+ "note": "未旗标列分层抽 80 列，用户 12-11 PST 夜全点无错；0 错算过（统一口径 guji-agent 813dab7）。旗列 AI 看图见各册 seg-hardgate/V.json。结果已并入 dataset cut-bench/sanguozhi/reviews/colcheck-1212.jsonl（fb9768723）",
+ "by": "WYG-三国志线",
+ "at": "2026-12-12T07:10:00+0000"
+}
