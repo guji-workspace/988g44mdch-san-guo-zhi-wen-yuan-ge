@@ -8,5 +8,7 @@ corpus: 4          # 总号 4 = 底库 b40 + 书库 v1（12-11 档升 b40）
 dev_set: [19, 57, 96, 134, 163, 182]
 notes: "开书体检试跑册（WYG 12-04）；页数以登记页表为准。"
 params:
+  border_detect:
+    vline_overrides: {157: [213, 419, 622, 825, 1030, 1230, 1432, 1635, 1787]}   # 12-12：p157 考證页最右列被误探线 277 劈成窄列＋宽列（格框落在边栏上），去掉 277 并成一列，最外加框外边 1787（叠图确认）
   row_segment:
     layout_prior: corpus/daizhige/layout_slots.jsonl
