@@ -13,3 +13,7 @@ glyph_lib:
   text_check: report
   borrow:
     - {from: glyphlib-wyg-v1}
+
+# 切分检查点名跳过的页（卷首题名页：题名/作者/注者/人名目录，行长参差；叠字读出全对，字框没切坏。CV2 12-14 建议）
+seg_check:
+  skip: {"10": "91", "15": "163"}
