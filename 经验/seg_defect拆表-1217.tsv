@@ -1,0 +1,578 @@
+册	页	列	格数	成因	子类	集中度	去向	修法	要点
+001	57	2	1	G	R2	零散	GM2	human	沛/沛
+001	57	3	2	A9	S6	零散	CV2	auto	
+001	58	8	2	F	L1	整列	CV2	human	其
+001	61	5	1	G	R2	零散	GM2	human	守/守
+001	66	5	1	G	R2	零散	GM2	human	使/使
+001	71	5	1	H	L2	零散	CV3	auto	其他
+001	82	7	1	F	L1	零散	CV2	human	魏
+001	90	5	1	G	R2	零散	GM2	human	八/八
+001	92	3	1	A1	S5	零散	CV2	auto	
+001	93	1	1	H	L2	零散	CV3	auto	其他
+001	93	3	1	H	L2	零散	CV3	auto	其他
+001	94	2	1	A9	S6	零散	CV2	auto	
+001	101	2	1	A1	S5	零散	CV2	auto	
+001	101	7	1	A1	S5	零散	CV2	auto	
+001	101	8	1	A1	S5	零散	CV2	auto	
+001	102	2	1	C	Z2	零散	CV4	decide	yr
+001	104	4	1	F	L1	零散	CV2	human	月
+001	104	5	3	F	L1	零散	CV2	human	書
+001	104	6	1	E	R1	零散	GM2	human	一/之
+001	138	4	1	G	R2	零散	GM2	human	後/後
+001	144	3	1	H	L2	零散	CV3	auto	其他
+001	144	4	1	G	R2	零散	GM2	human	將/將
+001	144	5	1	G	R2	零散	GM2	human	從/從
+001	147	5	1	G	R2	零散	GM2	human	從/從
+001	179	1	2	-	U0	整页	GM2	human	
+001	179	3	3	A4	O2	整页	CV2	auto	
+001	179	7	3	D	O2	整页	GM2	confirm	望
+001	179	8	2	D	O2	整页	GM2	confirm	逸
+001	199	2	2	G	R2	零散	GM2	human	曰/曰
+001	200	4	1	G	R2	零散	GM2	human	意/意
+001	215	5	1	G	R2	零散	GM2	human	五/五
+001	216	2	1	G	R2	零散	GM2	human	而/而
+001	216	3	1	H	L2	零散	CV3	auto	其他
+001	229	6	2	G	R2	零散	GM2	human	以/以
+001	242	8	1	H	L2	零散	CV3	auto	其他
+001	246	1	2	G	R2	零散	GM2	human	濊/濊
+001	246	2	2	G	R2	零散	GM2	human	扇/扇
+001	246	4	2	G	R2	零散	GM2	human	至/至
+002	10	1	1	G	R2	零散	GM2	human	使/使
+002	10	2	1	G	R2	零散	GM2	human	事/事
+002	10	3	1	G	R2	零散	GM2	human	久/久
+002	14	2	1	G	R2	零散	GM2	human	聞/聞
+002	14	6	1	G	R2	零散	GM2	human	辭/辭
+002	15	5	1	H	L2	零散	CV3	auto	其他
+002	16	5	1	G	R2	零散	GM2	human	畧/畧
+002	16	6	2	G	R2	零散	GM2	human	慕/慕
+002	16	7	1	G	R2	零散	GM2	human	莫/莫
+002	16	8	1	G	R2	零散	GM2	human	屨/屨
+002	17	1	1	G	R2	零散	GM2	human	養/養
+002	17	2	1	G	R2	零散	GM2	human	氣/氣
+002	17	5	1	G	R2	零散	GM2	human	畧/畧
+002	19	2	2	G	R2	零散	GM2	human	詳/詳
+002	19	4	1	G	R2	零散	GM2	human	攀/攀
+002	19	5	1	G	R2	零散	GM2	human	救/救
+002	19	6	1	G	R2	零散	GM2	human	此/此
+002	19	7	1	G	R2	零散	GM2	human	又/又
+002	32	3	1	B	M2	零散	CV4	decide	逺/遠
+002	32	5	1	H	L2	零散	CV3	auto	其他
+002	34	2	1	G	R2	零散	GM2	human	祖/祖
+002	34	7	1	G	R2	零散	GM2	human	皇/皇
+002	35	3	1	H	L2	零散	CV3	auto	其他
+002	38	3	1	G	R2	零散	GM2	human	日/日
+002	39	1	1	H	L2	零散	CV3	auto	其他
+002	39	2	1	G	R2	零散	GM2	human	縣/縣
+002	39	3	2	H	L2	零散	CV3	auto	其他
+002	39	4	1	G	R2	零散	GM2	human	哀/哀
+002	39	5	1	G	R2	零散	GM2	human	極/極
+002	42	2	1	G	R2	零散	GM2	human	此/此
+002	43	1	1	G	R2	零散	GM2	human	南/南
+002	43	2	1	G	R2	零散	GM2	human	南/南
+002	43	3	1	G	R2	零散	GM2	human	凡/凡
+002	43	4	1	G	R2	零散	GM2	human	曰/曰
+002	58	4	1	H	L2	零散	CV3	auto	其他
+002	60	1	1	G	R2	整页	GM2	human	别/别
+002	60	2	3	G	R2	整页	GM2	human	秋/秋
+002	60	4	1	G	R2	整页	GM2	human	于/于
+002	60	5	4	G	R2	整页	GM2	human	故/故
+002	60	7	1	G	R2	整页	GM2	human	即/即
+002	60	8	2	H	L2	整页	CV3	auto	其他
+002	69	1	3	-	U0	整页	GM2	human	
+002	69	2	2	D	O1	整页	GM2	confirm	魏
+002	69	3	5	D	O1	整页	GM2	confirm	
+002	69	5	2	D	O1	整页	GM2	confirm	
+002	69	6	5	D	O1	整页	GM2	confirm	無
+002	69	7	1	D	O1	整页	GM2	confirm	任
+002	77	7	9	A6	S1	整页	CV2	auto	ctx_garble_shape
+002	77	8	13	A3	S2	整页	CV2	auto	页图与整理本半叶错一列（疑拆页偏移）
+002	86	2	2	G	R2	零散	GM2	human	錫/錫
+002	91	5	11	A3	S2	整页	CV2	auto	列行对应不成立
+002	92	3	16	A4	S4	整页	CV2	auto	
+002	113	6	1	G	R2	零散	GM2	human	一/一
+003	7	3	2	A4	S4	整页	CV2	auto	
+003	7	6	1	D	O2	整页	GM2	confirm	表
+003	7	8	1	D	O2	整页	GM2	confirm	即
+003	18	8	1	G	R2	零散	GM2	human	徒/徒
+003	47	3	1	G	R2	零散	GM2	human	入/入
+003	66	4	1	H	L2	零散	CV3	auto	其他
+003	68	2	1	G	R2	零散	GM2	human	一/一
+003	75	3	1	G	R2	零散	GM2	human	交/交
+003	113	8	10	F	L3	整页	CV2	human	汜
+003	141	2	21	A3	L2	整页	CV2	auto	页图与整理本半叶错一列（疑拆页偏移）
+003	141	8	5	A3	S2	整页	CV2	auto	页图与整理本半叶错一列（疑拆页偏移）
+003	142	1	13	A3	S2	整列	CV2	auto	格数少于整理本字数（16 < 21）
+003	151	4	19	A6	S1	整页	CV2	auto	ctx_garble_shape
+003	151	5	2	A6	S1	整页	CV2	auto	ctx_garble_shape
+003	151	8	13	A3	S2	整页	CV2	auto	页图与整理本半叶错一列（疑拆页偏移）
+003	197	8	4	A3	S2	整页	CV2	auto	页图与整理本半叶错一列（疑拆页偏移）
+003	198	1	13	A6	S1	整页	CV2	auto	ctx_garble_shape
+003	200	4	1	G	R2	零散	GM2	human	天/天
+003	203	4	2	G	R2	零散	GM2	human	旅/旅
+003	214	5	1	G	R2	零散	GM2	human	漢/漢
+003	216	1	1	A3	S2	零散	CV2	auto	页图与整理本半叶错一列（疑拆页偏移）
+003	216	3	1	F	L1	零散	CV2	human	以
+003	216	5	2	A6	S1	整列	CV2	auto	ctx_garble_shape
+004	8	1	6	A5	S1	整页	CV2	auto	
+004	8	2	4	A6	S1	整页	CV2	auto	ctx_garble_shape
+004	8	4	5	A5	S3	整页	CV2	auto	
+004	8	5	6	A6	S1	整页	CV2	auto	ctx_garble_shape
+004	9	1	2	-	U0	整页	GM2	human	
+004	9	2	1	D	O1	整页	GM2	confirm	魏
+004	9	3	2	D	O1	整页	GM2	confirm	
+004	9	4	1	D	O1	整页	GM2	confirm	大
+004	9	5	1	D	O1	整页	GM2	confirm	夏
+004	9	6	1	C	Z4	整页	CV4	auto	?
+004	9	7	3	D	O1	整页	GM2	confirm	
+004	20	8	1	A6	S1	零散	CV2	auto	ctx_garble_shape
+004	44	6	1	G	R2	零散	GM2	human	泝/泝
+004	61	1	1	H	L2	零散	CV3	auto	其他
+004	109	1	2	-	U0	整页	GM2	human	
+004	109	2	1	D	O2	整页	GM2	confirm	十
+004	109	3	3	D	O2	整页	GM2	confirm	
+004	109	4	2	D	O2	整页	GM2	confirm	大
+004	109	5	1	D	O2	整页	GM2	confirm	攸
+004	109	7	1	D	O2	整页	GM2	confirm	人
+004	173	6	2	F	L1	零散	CV2	human	焦
+004	184	7	2	G	R2	零散	GM2	human	以/以
+004	201	6	1	H	L2	零散	CV3	auto	其他
+004	205	8	1	G	R2	零散	GM2	human	人/人
+004	216	6	1	G	R2	零散	GM2	human	感/感
+004	224	7	1	H	L2	零散	CV3	auto	其他
+004	227	8	3	G	R2	零散	GM2	human	𫝊/𫝊
+004	237	4	1	G	R2	零散	GM2	human	優/籜
+004	237	7	2	H	L2	零散	CV3	auto	其他
+004	237	8	1	G	R2	零散	GM2	human	士/士
+004	238	5	1	G	R2	零散	GM2	human	嗟/嗟
+004	243	7	1	G	R2	零散	GM2	human	後/後
+005	11	1	3	-	U0	整页	GM2	human	
+005	11	2	2	D	O2	整页	GM2	confirm	魏
+005	11	3	3	D	O2	整页	GM2	confirm	
+005	11	4	1	D	O2	整页	GM2	confirm	
+005	31	8	1	G	R2	零散	GM2	human	反/反
+005	41	1	1	G	R2	零散	GM2	human	租/租
+005	41	2	1	G	R2	零散	GM2	human	乃/乃
+005	41	7	1	H	L2	零散	CV3	auto	其他
+005	41	8	1	H	L2	零散	CV3	auto	其他
+005	42	2	1	E	R1	零散	GM2	human	一/相
+005	74	3	1	A1	S5	零散	CV2	auto	
+005	74	5	1	G	R2	零散	GM2	human	可/可
+005	74	6	1	C	Z2	零散	CV4	decide	yr
+005	74	8	1	F	L1	零散	CV2	human	幹
+005	82	4	1	A6	S1	零散	CV2	auto	ctx_garble_shape
+005	82	6	3	H	L1	零散	CV3	auto	以
+005	120	8	1	G	R2	零散	GM2	human	伯/伯
+005	124	1	1	C	Z1	零散	CV4	auto	rr
+005	153	1	3	-	U0	整页	GM2	human	
+005	153	3	6	D	O1	整页	GM2	confirm	
+005	153	4	1	D	O1	整页	GM2	confirm	
+005	153	5	1	D	O1	整页	GM2	confirm	昭
+005	153	6	1	D	O1	整页	GM2	confirm	
+005	153	8	2	D	O1	整页	GM2	confirm	之
+005	160	8	1	H	L2	零散	CV3	auto	其他
+005	181	4	1	G	R2	零散	GM2	human	家/家
+005	183	5	1	G	R2	零散	GM2	human	昭/昭
+005	183	8	1	A9	S6	零散	CV2	auto	
+005	195	6	1	H	L2	零散	CV3	auto	其他
+005	195	8	1	A9	S6	零散	CV2	auto	
+005	196	1	1	A9	S6	零散	CV2	auto	
+005	196	5	1	A9	S6	零散	CV2	auto	
+005	197	8	13	A6	S1	整页	CV2	auto	ctx_garble_shape
+005	202	5	2	G	R2	零散	GM2	human	復/復
+005	213	1	1	H	L2	零散	CV3	auto	其他
+005	227	2	2	G	R2	零散	GM2	human	傳/傳
+005	227	7	1	G	R2	零散	GM2	human	文/文
+006	15	4	1	H	L2	零散	CV3	auto	其他
+006	26	4	2	G	R2	零散	GM2	human	農/農
+006	28	6	1	G	R2	零散	GM2	human	修/修
+006	36	1	1	G	R2	零散	GM2	human	多/多
+006	43	2	1	A9	S6	零散	CV2	auto	
+006	51	5	1	G	R2	零散	GM2	human	械/械
+006	79	5	2	G	R2	零散	GM2	human	多/多
+006	90	7	2	G	R2	零散	GM2	human	民/民
+006	106	4	1	H	L2	零散	CV3	auto	其他
+006	106	8	1	G	R2	零散	GM2	human	違/違
+006	112	6	1	A6	S1	零散	CV2	auto	ctx_garble_shape
+006	115	8	1	G	R2	零散	GM2	human	援/援
+006	124	2	2	A9	S6	零散	CV2	auto	
+006	124	5	1	C	Z1	零散	CV4	auto	yr
+006	126	1	5	A6	S2	整页	CV2	auto	ctx_garble_shape
+006	131	6	1	A3	S2	零散	CV2	auto	页图与整理本半叶错一列（疑拆页偏移）
+006	132	1	1	A6	S1	整页	CV2	auto	ctx_garble_shape
+006	132	3	1	A6	S1	整页	CV2	auto	ctx_garble_shape
+006	132	5	1	A3	S2	整页	CV2	auto	页图与整理本半叶错一列（疑拆页偏移）
+006	132	8	1	A3	S2	整页	CV2	auto	页图与整理本半叶错一列（疑拆页偏移）
+006	139	1	3	-	U0	整页	GM2	human	
+006	139	2	4	D	O1	整页	GM2	confirm	七
+006	139	3	5	D	O1	整页	GM2	confirm	
+006	139	5	1	D	O1	整页	GM2	confirm	遼
+006	139	6	1	D	O1	整页	GM2	confirm	遠
+006	139	8	3	A3	S2	整页	CV2	auto	格数少于整理本字数（20 < 21）
+006	143	2	1	G	R2	零散	GM2	human	于/于
+006	146	8	2	A9	S6	零散	CV2	auto	
+006	147	6	1	G	R2	零散	GM2	human	弔/第
+006	150	8	2	G	R2	零散	GM2	human	典/典
+006	151	2	1	H	L2	零散	CV3	auto	其他
+006	152	7	2	G	R2	零散	GM2	human	襲/襲
+006	153	5	1	G	R2	零散	GM2	human	青/青
+006	155	4	1	G	R2	零散	GM2	human	等/等
+006	161	4	3	H	L2	零散	CV3	auto	其他
+006	164	1	3	-	U0	整列	GM2	human	
+006	166	4	2	G	R2	零散	GM2	human	刖/前
+006	169	3	1	I	L3	零散	CV3	human	ctx空
+006	173	6	1	A6	S1	零散	CV2	auto	ctx_garble_shape
+007	1	5	1	A9	S6	零散	CV2	auto	
+007	5	2	1	G	R2	零散	GM2	human	得/得
+007	5	6	1	G	R2	零散	GM2	human	屯/屯
+007	11	4	12	A3	S2	整页	CV2	auto	页图与整理本半叶错一列（疑拆页偏移）
+007	20	1	5	-	U0	整页	GM2	human	
+007	20	3	4	A6	S1	整页	CV2	auto	ctx_garble_shape
+007	20	4	12	A6	S1	整页	CV2	auto	ctx_garble_shape
+007	29	1	1	A9	S6	零散	CV2	auto	
+007	29	2	1	A9	S6	零散	CV2	auto	
+007	29	6	1	A9	S6	零散	CV2	auto	
+007	29	7	1	A9	S6	零散	CV2	auto	
+007	29	8	1	A9	S6	零散	CV2	auto	
+007	30	1	1	I	L3	零散	CV3	human	ctx有字
+007	30	4	1	H	L2	零散	CV3	auto	其他
+007	43	5	1	G	R2	零散	GM2	human	刑/刑
+007	65	1	1	G	R2	零散	GM2	human	太/太
+007	114	1	6	A3	S2	整列	CV2	auto	页图与整理本半叶错一列（疑拆页偏移）
+007	114	7	1	A3	S2	零散	CV2	auto	页图与整理本半叶错一列（疑拆页偏移）
+007	117	8	1	I	L3	整页	CV3	human	ctx空
+007	140	3	2	G	R2	零散	GM2	human	適/適
+007	162	1	3	A5	S1	整页	CV2	auto	
+007	162	2	3	A6	Z1	整页	CV2	auto	ctx_garble_shape
+007	162	3	1	A6	S1	整页	CV2	auto	ctx_garble_shape
+007	162	5	5	A5	S3	整页	CV2	auto	
+007	162	6	6	A6	S1	整页	CV2	auto	ctx_garble_shape
+007	163	1	4	-	U0	整页	GM2	human	
+007	163	2	1	D	O1	整页	GM2	confirm	一
+007	163	3	1	C	Z1	整页	CV4	auto	xjz
+007	163	6	3	D	O1	整页	GM2	confirm	丁
+007	163	7	3	D	O1	整页	GM2	confirm	五
+007	184	4	1	G	R2	零散	GM2	human	自/自
+007	185	3	3	A6	S1	整页	CV2	auto	ctx_garble_shape
+007	186	1	6	C	Z1	整页	CV2	auto	sb
+007	214	6	1	G	R2	零散	GM2	human	林/林
+007	215	8	1	G	R2	零散	GM2	human	大/大
+008	9	6	4	A3	Z4	整页	CV2	auto	页图与整理本半叶错一列（疑拆页偏移）
+008	9	7	10	A6	S2	整页	CV2	auto	ctx_garble_shape
+008	9	8	1	A6	S1	整页	CV2	auto	ctx_garble_shape
+008	10	1	3	-	U0	整页	GM2	human	
+008	26	1	1	G	R2	零散	GM2	human	殿/殿
+008	26	2	1	G	R2	零散	GM2	human	聖/聖
+008	26	3	1	G	R2	零散	GM2	human	弟/弟
+008	36	6	1	G	R2	零散	GM2	human	人/人
+008	54	8	1	G	R2	零散	GM2	human	三/三
+008	63	8	5	C	Z1	整列	CV2	auto	ctx_garble_shape
+008	64	1	1	A3	S2	零散	CV2	auto	列行对应不成立
+008	64	8	6	H	L2	整列	CV3	auto	其他
+008	65	1	1	H	L2	零散	CV3	auto	其他
+008	65	3	1	G	R2	零散	GM2	human	艾/艾
+008	117	1	1	A9	S6	零散	CV2	auto	
+008	127	2	1	D	O2	整页	GM2	confirm	十
+008	127	3	1	A4	S4	整页	CV2	auto	
+008	127	6	2	D	O2	整页	GM2	confirm	楚
+008	127	7	2	D	O2	整页	GM2	confirm	太
+008	163	8	4	A3	S2	零散	CV2	auto	格数少于整理本字数（6 < 21）
+008	164	1	6	A3	S2	整列	CV2	auto	页图与整理本半叶错一列（疑拆页偏移）
+008	228	5	3	G	R2	零散	GM2	human	以/以
+008	229	6	1	G	R2	零散	GM2	human	六/六
+008	234	1	1	G	R2	零散	GM2	human	内/内
+009	1	6	1	G	R2	零散	GM2	human	照/照
+009	7	6	3	D	O2	零散	GM2	confirm	滿
+009	7	7	1	D	O2	零散	GM2	confirm	民
+009	37	3	1	G	R2	零散	GM2	human	遠/遠
+009	55	1	1	A9	S6	零散	CV2	auto	
+009	63	8	3	A6	S6	整列	CV2	auto	ctx_garble_shape
+009	73	2	1	G	R2	零散	GM2	human	一/一
+009	91	4	2	G	R2	零散	GM2	human	前/前
+009	92	1	13	A6	S1	整页	CV2	auto	ctx_garble_shape
+009	92	2	7	A6	S1	整页	CV2	auto	ctx_garble_shape
+009	94	8	1	A9	S6	零散	CV2	auto	
+009	98	3	1	A6	S1	零散	CV2	auto	ctx_garble_shape
+009	103	2	1	G	R2	零散	GM2	human	彼/彼
+009	103	8	1	A6	S1	零散	CV2	auto	ctx_garble_shape
+009	104	1	1	H	L2	零散	CV3	auto	其他
+009	114	7	2	A9	S6	零散	CV2	auto	
+009	115	6	1	G	R2	零散	GM2	human	勝/勝
+009	142	6	1	G	R2	零散	GM2	human	一/一
+009	155	8	1	G	R2	零散	GM2	human	田/田
+010	6	7	1	A3	S2	零散	CV2	auto	页图与整理本半叶错一列（疑拆页偏移）
+010	15	1	2	-	U0	整页	GM2	human	
+010	15	2	4	D	O1	整页	GM2	confirm	十
+010	15	3	3	D	S4	整页	GM2	confirm	
+010	15	5	5	D	O1	整页	GM2	confirm	
+010	15	7	8	D	O1	整页	GM2	confirm	其
+010	15	8	2	H	L2	整页	CV3	auto	其他
+010	16	7	1	G	R2	零散	GM2	human	湔/湔
+010	33	8	1	A9	S6	零散	CV2	auto	
+010	71	7	1	G	R2	零散	GM2	human	徐/徐
+010	75	8	7	F	L2	整列	CV2	human	其他
+010	88	3	1	A6	S1	零散	CV2	auto	ctx_garble_shape
+010	92	2	1	G	R2	零散	GM2	human	奴/奴
+010	107	8	8	F	L1	整列	CV2	human	以
+010	116	4	1	G	R2	零散	GM2	human	𦋺/𦋺
+010	116	6	1	G	R2	零散	GM2	human	責/責
+010	126	1	1	A6	S1	零散	CV2	auto	ctx_garble_shape
+010	126	3	1	A9	S6	零散	CV2	auto	
+010	128	1	12	A3	S2	整页	CV2	auto	页图与整理本半叶错一列（疑拆页偏移）
+010	130	1	1	G	R2	零散	GM2	human	賦/賦
+010	130	3	1	G	R2	零散	GM2	human	田/田
+010	130	8	1	H	L2	零散	CV3	auto	其他
+010	141	6	1	G	R2	零散	GM2	human	濊/濊
+010	144	4	1	G	R2	零散	GM2	human	木/木
+010	167	1	1	F	L1	整页	CV2	human	布
+010	167	2	1	A6	S1	整页	CV2	auto	ctx_garble_shape
+010	167	3	1	G	R2	整页	GM2	human	外/悸
+010	167	6	1	A6	S1	整页	CV2	auto	ctx_garble_shape
+010	167	8	1	A6	S1	整页	CV2	auto	ctx_garble_shape
+010	173	1	1	G	R2	零散	GM2	human	率/率
+011	3	1	2	-	U0	整页	GM2	human	
+011	3	2	1	I	L3	整页	CV3	human	ctx有字
+011	3	3	3	D	S4	整页	GM2	confirm	
+011	3	5	1	A6	S1	整页	CV2	auto	ctx_garble_shape
+011	3	6	1	D	O2	整页	GM2	confirm	竟
+011	4	2	1	G	R2	零散	GM2	human	議/議
+011	6	1	3	H	L2	整列	CV3	auto	其他
+011	9	3	2	A9	S6	零散	CV2	auto	
+011	9	5	1	A9	S6	零散	CV2	auto	
+011	10	1	1	A9	S6	整列	CV2	auto	
+011	13	6	1	A9	S6	零散	CV2	auto	
+011	16	8	1	G	R2	零散	GM2	human	一/二
+011	23	1	1	-	U0	整列	GM2	human	
+011	26	1	5	H	L2	整列	CV3	auto	其他
+011	33	4	2	A6	S1	整列	CV2	auto	ctx_garble_shape
+011	38	5	1	F	L1	零散	CV2	human	典
+011	38	6	1	H	L2	零散	CV3	auto	其他
+011	41	2	2	A9	S6	零散	CV2	auto	
+011	41	5	2	A9	S6	零散	CV2	auto	
+011	41	7	2	A6	S1	零散	CV2	auto	ctx_garble_shape
+011	42	7	1	H	L2	零散	CV3	auto	其他
+011	69	3	2	F	L1	零散	CV2	human	
+011	69	4	1	A9	S6	零散	CV2	auto	
+011	69	7	1	A6	S1	零散	CV2	auto	ctx_garble_shape
+011	70	7	1	A6	S1	零散	CV2	auto	ctx_garble_shape
+011	71	6	1	G	R2	零散	GM2	human	父/父
+011	89	8	1	A3	S2	零散	CV2	auto	页图与整理本半叶错一列（疑拆页偏移）
+011	91	4	1	H	L2	零散	CV3	auto	其他
+011	96	6	1	G	R2	零散	GM2	human	上/上
+011	99	4	2	F	L1	整页	CV2	human	稷
+011	99	5	1	A3	S2	整页	CV2	auto	页图与整理本半叶错一列（疑拆页偏移）
+011	99	6	19	A3	S2	整页	CV2	auto	页图与整理本半叶错一列（疑拆页偏移）
+011	102	4	2	A6	S1	零散	CV2	auto	ctx_garble_shape
+011	175	2	1	G	R2	零散	GM2	human	人/人
+011	176	4	1	H	L2	零散	CV3	auto	其他
+012	20	3	1	G	R2	零散	GM2	human	橋/橋
+012	20	7	1	G	R2	零散	GM2	human	太/太
+012	20	8	1	G	R2	零散	GM2	human	戰/戰
+012	33	5	1	G	R2	零散	GM2	human	反/反
+012	41	6	1	A9	S6	零散	CV2	auto	
+012	47	6	16	A6	S1	整页	CV2	auto	ctx_garble_shape
+012	47	7	3	A6	S1	整页	CV2	auto	ctx_garble_shape
+012	47	8	2	A6	S1	整页	CV2	auto	ctx_garble_shape
+012	48	1	8	A6	S1	整页	CV2	auto	ctx_garble_shape
+012	48	2	6	A6	S1	整页	CV2	auto	ctx_garble_shape
+012	48	3	20	A3	S1	整页	CV2	auto	页图与整理本半叶错一列（疑拆页偏移）
+012	73	1	2	C	Z1	零散	CV4	auto	sb
+012	73	5	2	G	R2	零散	GM2	human	秦/秦
+012	86	1	2	G	R2	零散	GM2	human	之/之
+012	86	2	1	G	R2	零散	GM2	human	譲/譲
+012	86	4	1	G	R2	零散	GM2	human	易/易
+012	86	5	1	G	R2	零散	GM2	human	故/故
+012	86	6	1	G	R2	零散	GM2	human	殷/殷
+012	86	7	1	G	R2	零散	GM2	human	矣/矣
+012	98	2	2	A9	S6	零散	CV2	auto	
+012	111	2	2	E	R1	零散	GM2	human	九/直
+012	111	6	2	A6	S1	零散	CV2	auto	ctx_garble_shape
+012	121	7	1	H	L2	零散	CV3	auto	其他
+012	123	3	3	A6	Z1	零散	CV2	auto	ctx_garble_shape
+012	140	1	6	A5	S3	整页	CV2	auto	
+012	140	2	5	A6	S1	整页	CV2	auto	ctx_garble_shape
+012	140	3	5	A5	S1	整页	CV2	auto	
+012	140	4	6	A5	S1	整页	CV2	auto	
+012	140	5	5	A5	S3	整页	CV2	auto	
+012	140	6	2	A6	S1	整页	CV2	auto	ctx_garble_shape
+012	141	1	2	-	U0	整页	GM2	human	
+012	141	2	1	D	O1	整页	GM2	confirm	十
+012	141	3	6	D	S4	整页	GM2	confirm	
+012	141	5	4	D	O1	整页	GM2	confirm	立
+012	141	7	2	D	O1	整页	GM2	confirm	侯
+012	152	1	1	A9	S6	零散	CV2	auto	
+013	5	5	2	A9	S6	零散	CV2	auto	
+013	38	1	6	A6	S1	整列	CV2	auto	ctx_garble_shape
+013	39	2	1	G	R2	零散	GM2	human	此/此
+013	49	8	6	A6	S1	整页	CV2	auto	ctx_garble_shape
+013	50	3	10	A6	S2	整列	CV2	auto	ctx_garble_shape
+013	67	8	6	H	R1	整列	CV3	auto	其他
+013	68	1	1	A9	S6	整页	CV2	auto	
+013	68	2	3	G	R2	整页	GM2	human	能/雄
+013	68	3	4	A9	S6	整页	CV2	auto	
+013	68	4	7	A9	S6	整页	CV2	auto	
+013	68	5	3	A9	Z4	整页	CV2	auto	
+013	68	6	4	C	S1	整页	CV4	auto	rr
+013	68	7	2	A9	S6	整页	CV2	auto	
+013	68	8	2	A9	S6	整页	CV2	auto	
+013	77	8	1	G	R2	零散	GM2	human	主/含
+013	83	8	8	A6	S2	整页	CV2	auto	ctx_garble_shape
+013	84	2	6	A6	S2	整页	CV2	auto	ctx_garble_shape
+013	84	7	2	G	R2	整页	GM2	human	匹/旦
+013	89	7	1	A1	S5	零散	CV2	auto	
+013	90	3	2	E	R1	整页	GM2	human	於/舩
+013	90	4	1	C	Z4	整页	CV4	auto	?
+013	90	6	1	A9	S6	整页	CV2	auto	
+013	93	8	1	H	L2	零散	CV3	auto	其他
+013	96	1	8	A3	S2	整列	CV2	auto	整理本行为空
+013	99	1	5	-	U0	整页	GM2	human	
+013	99	2	5	F	L3	整页	CV2	human	ctx空
+013	99	3	7	I	L3	整页	CV3	human	ctx有字
+013	99	4	5	A4	S4	整页	CV2	auto	
+013	99	5	2	A4	S4	整页	CV2	auto	
+013	99	6	1	I	L3	整页	CV3	human	ctx空
+013	105	3	1	G	R2	零散	GM2	human	司/司
+013	161	4	1	F	L1	零散	CV2	human	孫
+013	164	8	5	I	L3	整列	CV3	human	ctx空
+013	167	2	2	A4	S4	零散	CV2	auto	
+013	167	5	2	A9	S6	零散	CV2	auto	
+013	169	8	7	A3	S1	整页	CV2	auto	页图与整理本半叶错一列（疑拆页偏移）
+013	173	8	4	A3	S2	整列	CV2	auto	格与整理本 21 字对不上（格数/类型/几何）
+013	174	2	2	A3	S2	整列	CV2	auto	格数少于整理本字数（10 < 21）
+013	179	2	10	A3	S2	整页	CV2	auto	页图与整理本半叶错一列（疑拆页偏移）
+013	179	3	4	A6	S1	整页	CV2	auto	ctx_garble_shape
+013	179	6	13	A6	S2	整页	CV2	auto	ctx_garble_shape
+013	179	7	6	A6	S2	整页	CV2	auto	ctx_garble_shape
+013	179	8	10	A6	S2	整页	CV2	auto	ctx_garble_shape
+013	181	7	12	A6	S1	整页	CV2	auto	ctx_garble_shape
+013	181	8	3	A6	S1	整页	CV2	auto	ctx_garble_shape
+013	185	8	8	A6	S2	整页	CV2	auto	ctx_garble_shape
+013	186	6	1	A6	S1	零散	CV2	auto	ctx_garble_shape
+013	206	6	1	A1	S5	零散	CV2	auto	
+013	206	7	1	G	R2	零散	GM2	human	功/功
+013	208	1	8	F	L1	整列	CV2	human	獄
+014	7	1	4	-	U0	整页	GM2	human	
+014	7	2	1	F	L1	整页	CV2	human	一
+014	7	3	6	D	O1	整页	GM2	confirm	
+014	7	6	1	D	O1	整页	GM2	confirm	富
+014	7	8	4	A6	M2	整页	CV2	auto	ctx_garble_shape
+014	14	1	3	A6	S1	整页	CV2	auto	ctx_garble_shape
+014	14	2	19	A6	S1	整页	CV2	auto	ctx_garble_shape
+014	14	3	1	A6	S1	整页	CV2	auto	ctx_garble_shape
+014	20	6	2	G	R2	零散	GM2	human	以/以
+014	24	1	1	F	L1	零散	CV2	human	權
+014	24	3	1	G	R2	零散	GM2	human	策/策
+014	24	4	1	G	R2	零散	GM2	human	合/合
+014	24	5	2	G	R2	零散	GM2	human	英/英
+014	24	6	2	G	R2	零散	GM2	human	金/金
+014	24	8	1	G	R2	零散	GM2	human	策/策
+014	27	1	1	F	L1	零散	CV2	human	訖
+014	27	3	1	G	R2	零散	GM2	human	紀/紀
+014	28	6	2	G	R2	零散	GM2	human	眀/眀
+014	28	8	1	G	R2	零散	GM2	human	數/數
+014	31	2	2	A6	S1	整列	CV2	auto	ctx_garble_shape
+014	31	3	1	G	R2	零散	GM2	human	足/足
+014	31	4	1	G	R2	零散	GM2	human	輿/輿
+014	31	5	2	G	R2	零散	GM2	human	許/許
+014	31	6	1	G	R2	零散	GM2	human	於/於
+014	31	8	1	G	R2	零散	GM2	human	守/守
+014	34	1	5	A6	S1	整页	CV2	auto	ctx_garble_shape
+014	43	1	1	E	R1	零散	GM2	human	一/上
+014	43	2	2	G	R2	零散	GM2	human	之/之
+014	43	6	2	G	R2	零散	GM2	human	以/以
+014	43	7	1	G	R2	零散	GM2	human	不/不
+014	44	5	1	G	R2	零散	GM2	human	相/相
+014	55	8	4	G	R2	零散	GM2	human	之/之
+014	70	3	1	I	L3	零散	CV3	human	ctx空
+014	84	1	4	C	S1	整页	CV2	auto	ctx_garble_shape
+014	85	1	1	A3	S2	整页	CV2	auto	列行对应不成立
+014	85	8	8	A3	S2	整页	CV2	auto	缺几何（cells 查不到这一列的格）
+014	92	7	16	A6	S1	整页	CV2	auto	ctx_garble_shape
+014	92	8	4	A6	S1	整页	CV2	auto	ctx_garble_shape
+014	93	8	1	H	L2	零散	CV3	auto	ctx_guard_ref
+014	104	1	1	F	L1	零散	CV2	human	三
+014	104	5	1	G	R2	零散	GM2	human	言/言
+014	111	8	3	A6	S1	整列	CV2	auto	ctx_garble_shape
+014	112	4	1	C	Z4	零散	CV4	auto	ry
+014	125	8	2	-	U0	整页	GM2	human	
+014	126	4	1	G	R2	零散	GM2	human	曷/葛
+014	127	8	1	G	R2	零散	GM2	human	所/所
+014	131	3	1	G	R2	零散	GM2	human	逮/逮
+014	134	1	1	F	L1	整页	CV2	human	吳
+014	134	6	3	A6	S1	整页	CV2	auto	ctx_garble_shape
+014	134	7	14	A6	S1	整页	CV2	auto	ctx_garble_shape
+014	149	1	2	-	U0	整页	GM2	human	
+014	149	2	1	D	O2	整页	GM2	confirm	三
+014	149	3	9	D	O2	整页	GM2	confirm	
+014	149	5	1	D	O2	整页	GM2	confirm	亮
+014	163	7	1	I	L3	零散	CV3	human	ctx空
+015	11	3	1	A9	S6	零散	CV2	auto	
+015	20	1	2	G	R2	零散	GM2	human	我/我
+015	26	8	1	G	R2	零散	GM2	human	從/從
+015	43	1	1	-	U0	整页	GM2	human	
+015	43	6	6	F	Z1	整页	CV2	human	
+015	100	1	4	A6	S1	整页	CV2	auto	ctx_garble_shape
+015	100	3	1	C	Z1	整页	CV4	auto	kou
+015	100	4	4	A5	S3	整页	CV2	auto	
+015	100	5	5	A5	S3	整页	CV2	auto	
+015	101	1	2	-	U0	整页	GM2	human	
+015	101	3	5	D	O1	整页	GM2	confirm	
+015	101	4	2	D	O1	整页	GM2	confirm	中
+015	101	5	2	D	O1	整页	GM2	confirm	
+015	101	6	4	D	O3	整页	GM4	human	
+015	101	7	1	D	O1	整页	GM2	confirm	張
+015	101	8	1	D	O1	整页	GM2	confirm	左
+015	103	7	1	G	R2	零散	GM2	human	一/一
+015	110	3	1	G	R2	零散	GM2	human	心/心
+015	137	8	2	I	L3	整列	CV3	human	ctx空
+015	138	8	1	H	L2	零散	CV3	auto	其他
+015	151	8	1	G	R2	零散	GM2	human	四/四
+015	171	4	1	G	R2	零散	GM2	human	以/以
+015	178	3	1	G	R2	零散	GM2	human	矯/矯
+016	22	4	1	G	R2	零散	GM2	human	咸/咸
+016	27	7	1	G	R2	零散	GM2	human	天/天
+016	28	1	1	G	R2	零散	GM2	human	曰/曰
+016	33	7	1	H	L2	零散	CV3	auto	其他
+016	36	4	1	G	R2	零散	GM2	human	誠/誠
+016	87	8	1	G	R2	零散	GM2	human	聚/聚
+016	96	6	1	C	Z1	零散	CV4	auto	jys
+016	112	1	1	G	R2	零散	GM2	human	至/至
+016	114	3	1	G	R2	零散	GM2	human	曰/曰
+016	123	1	1	-	U0	整页	GM2	human	
+016	123	2	2	D	O2	整页	GM2	confirm	一
+016	123	5	1	D	O2	整页	GM2	confirm	
+016	158	5	1	G	R2	零散	GM2	human	官/官
+016	166	2	1	A6	S1	零散	CV2	auto	ctx_garble_shape
+017	15	5	1	G	R2	零散	GM2	human	大/大
+017	16	5	1	G	R2	零散	GM2	human	加/加
+017	21	7	1	G	R2	零散	GM2	human	違/違
+017	31	6	1	G	R2	零散	GM2	human	支/支
+017	38	5	1	G	R2	零散	GM2	human	焚/焚
+017	63	1	3	-	U0	整页	GM2	human	
+017	63	2	1	D	O1	整页	GM2	confirm	吳
+017	63	3	4	D	S4	整页	GM2	confirm	
+017	63	7	2	D	O1	整页	GM2	confirm	萬
+017	63	8	8	D	O1	整页	GM2	confirm	其他
+017	152	1	11	I	L3	整页	CV3	human	ctx有字
+017	159	8	5	A6	L1	整列	CV2	auto	ctx_garble_shape
+017	174	2	1	G	R2	零散	GM2	human	其/其
+017	177	1	1	G	R2	整页	GM2	human	斗/諌
+017	177	4	1	F	L1	整页	CV2	human	竺
+017	178	2	1	G	R2	零散	GM2	human	虎/虎
+017	178	3	1	I	L3	零散	CV3	human	ctx空
+017	178	4	1	G	R2	零散	GM2	human	墮/隅
+018	1	2	1	A1	S5	零散	CV2	auto	
+018	10	1	9	F	L1	整页	CV2	human	ctx空
+018	19	6	1	G	R2	零散	GM2	human	下/下
+018	29	1	2	A6	S1	整页	CV2	auto	ctx_garble_shape
+018	29	2	1	A6	S1	整页	CV2	auto	ctx_garble_shape
+018	29	5	2	A6	S1	整页	CV2	auto	ctx_garble_shape
+018	29	8	2	-	U0	整页	GM2	human	
+018	49	1	3	-	U0	整页	GM2	human	
+018	49	2	2	D	O1	整页	GM2	confirm	九
+018	49	3	5	D	O1	整页	GM2	confirm	
+018	49	5	2	D	O1	整页	GM2	confirm	留
+018	49	7	7	D	O1	整页	GM2	confirm	七
+018	77	1	1	G	R2	零散	GM2	human	恪/恪
+018	120	2	1	G	R2	零散	GM2	human	中/中
+018	120	5	1	G	R2	零散	GM2	human	之/之
+018	126	5	2	G	R2	零散	GM2	human	武/武
