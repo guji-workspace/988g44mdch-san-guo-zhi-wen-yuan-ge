@@ -1,0 +1,149 @@
+原因	整理本字	格数	册数	机器首选	近形标记	格号
+lib_unrecognized	之	10	7	之//才	7	01:83:7:5 02:43:2:21b 02:60:8:21a 04:64:1:18b 04:88:1:17b 05:74:5:18 06:98:1:8 07:58:1:2 13:68:1:16b 13:90:6:17a
+lib_missing	冇	8	4	/有	4	07:165:8:3a 07:179:2:12a 09:109:4:19a 14:76:7:3b 14:106:2:11a 15:103:1:2a 15:122:2:2a 15:166:1:1a
+lib_unrecognized	州	6	4	州/	1	04:33:2:4 04:84:8:14 05:185:8:9 09:110:4:19 09:151:6:20 14:155:3:6
+lib_sparse_dissent	爲	4	2	/焉	3	12:126:6:4 12:130:8:13 12:161:6:2 13:6:8:21
+lib_sparse_dissent	聪	4	2	聴/聪/聽	2	04:122:1:11b 04:135:2:5a 04:153:1:19b 14:75:8:18
+lib_unrecognized	魏	4	4	/魏	4	02:17:5:21a 03:4:8:-1 04:106:8:2 09:98:8:2
+lib_unrecognized	不	3	3	不/一	2	01:229:4:18 06:124:3:19 18:10:1:17
+lib_unrecognized	也	3	3	也/彗	2	01:58:8:3b 06:145:8:21b 13:99:6:6
+lib_unrecognized	以	3	2	/一	3	14:43:6:1a 14:115:3:16 18:10:1:16
+lib_unrecognized	是	3	3	/是	3	02:60:2:5a 06:126:6:4b 10:47:3:21
+lib_unrecognized	装	3	3	装	3	01:157:2:17b 04:119:7:19a 18:101:8:4
+lib_missing	掞	2	1	扶/挾	2	13:170:5:8a 13:170:5:16b
+lib_missing	赳	2	1	赴	1	13:190:1:3 13:190:1:4
+lib_missing	𢎞	2	2	私/苙	0	01:58:8:18 05:168:3:20
+lib_unrecognized	口	2	2	曰/	2	09:58:4:12 11:42:5:5b
+lib_unrecognized	如	2	2	/如	1	12:47:6:12 16:109:7:10
+lib_unrecognized	帝	2	1		0	02:16:5:21b 02:60:8:20a
+lib_unrecognized	於	2	2		0	02:17:1:21b 03:72:7:17b
+lib_unrecognized	發	2	2	發	2	01:200:4:1a 06:78:5:6b
+lib_unrecognized	見	2	2	見	2	09:107:5:1b 13:68:6:-2
+lib_unrecognized	證	2	2	/證	2	07:58:8:8 09:98:8:9
+lib_unrecognized	郡	2	2	郡/	2	04:78:6:21 12:128:8:21b
+lib_missing	㢤	1	1	哉	1	04:238:1:13
+lib_missing	别	1	1	鞠	1	13:99:7:4
+lib_missing	呌	1	1	呼	1	16:17:5:20a
+lib_missing	掦	1	1		0	12:41:6:12
+lib_missing	搦	1	1		1	03:143:8:12
+lib_missing	摛	1	1	摘	0	13:170:6:4a
+lib_missing	沭	1	1	沐	0	18:156:4:13
+lib_missing	祅	1	1		0	11:9:5:13
+lib_missing	迮	1	1		0	12:22:1:2
+lib_missing	鬷	1	1		1	03:198:3:12b
+lib_missing	𤓰	1	1		0	07:185:7:10b
+lib_sparse_dissent	㢲	1	1	吳	0	05:43:5:9b
+lib_sparse_dissent	㳂	1	1	汾	1	18:137:6:8
+lib_sparse_dissent	䵋	1	1	賄	1	15:11:5:14b
+lib_sparse_dissent	匆	1	1	恤	1	13:67:8:5b
+lib_sparse_dissent	巳	1	1	己	1	18:145:4:19
+lib_sparse_dissent	揄	1	1		0	07:69:2:1b
+lib_sparse_dissent	改	1	1	改	1	06:67:1:4
+lib_sparse_dissent	榱	1	1	榱	0	18:25:1:2
+lib_sparse_dissent	炙	1	1	夷	1	06:126:6:21a
+lib_sparse_dissent	稲	1	1	稱	0	17:172:3:11
+lib_sparse_dissent	莱	1	1	萊	0	15:23:3:16
+lib_sparse_dissent	蜉	1	1		0	08:70:1:4a
+lib_sparse_dissent	袞	1	1	褎	1	05:168:8:18
+lib_sparse_dissent	鄀	1	1		1	02:52:1:1
+lib_sparse_dissent	頞	1	1	頰	1	18:49:7:14b
+lib_sparse_dissent	鷯	1	1	鷫	0	15:172:1:18b
+lib_sparse_dissent	黄	1	1	驪	1	13:99:6:1
+lib_sparse_dissent	鼄	1	1		0	10:56:7:5
+lib_sparse_dissent	鼬	1	1		0	07:100:1:13
+lib_unrecognized	上	1	1		0	14:43:1:1b
+lib_unrecognized	下	1	1		1	10:59:2:21
+lib_unrecognized	中	1	1		0	07:11:4:1a
+lib_unrecognized	乘	1	1		0	02:14:6:21b
+lib_unrecognized	五	1	1	五	1	01:143:7:21
+lib_unrecognized	交	1	1	交	1	05:149:8:18
+lib_unrecognized	京	1	1		0	07:117:8:14b
+lib_unrecognized	亭	1	1		0	07:134:2:12
+lib_unrecognized	代	1	1		1	02:35:5:1a
+lib_unrecognized	元	1	1	元	0	01:216:2:1b
+lib_unrecognized	公	1	1	公	1	09:135:5:1
+lib_unrecognized	冥	1	1	冥	0	01:242:8:20b
+lib_unrecognized	凌	1	1	㚇	0	09:104:1:7
+lib_unrecognized	則	1	1	則	1	04:76:6:5
+lib_unrecognized	割	1	1	割	1	01:122:7:17
+lib_unrecognized	劉	1	1	劉	1	05:54:4:5
+lib_unrecognized	務	1	1		0	02:60:7:19b
+lib_unrecognized	及	1	1		1	02:31:5:1b
+lib_unrecognized	合	1	1	合	0	06:146:8:20
+lib_unrecognized	吟	1	1	吟	0	04:248:6:9b
+lib_unrecognized	咸	1	1		1	02:60:8:18a
+lib_unrecognized	嗣	1	1		0	02:34:6:21b
+lib_unrecognized	因	1	1	因	1	01:121:6:7
+lib_unrecognized	執	1	1		1	02:60:3:3a
+lib_unrecognized	夫	1	1	夫	1	17:1:1:9
+lib_unrecognized	奏	1	1		1	02:42:1:21b
+lib_unrecognized	奪	1	1	奪	1	06:148:7:1
+lib_unrecognized	威	1	1	威	1	06:118:1:16b
+lib_unrecognized	家	1	1		1	11:9:3:20
+lib_unrecognized	寗	1	1	𡩋	0	04:31:8:21
+lib_unrecognized	封	1	1		1	11:6:1:3a
+lib_unrecognized	尉	1	1	尉	0	15:54:4:10
+lib_unrecognized	少	1	1	少	1	09:59:7:15
+lib_unrecognized	就	1	1	就	0	04:238:8:1
+lib_unrecognized	屯	1	1	屯	0	17:1:1:2
+lib_unrecognized	常	1	1	一	1	18:10:1:13
+lib_unrecognized	平	1	1	平	1	01:219:5:21
+lib_unrecognized	年	1	1		1	03:216:2:1b
+lib_unrecognized	建	1	1		1	02:34:1:21a
+lib_unrecognized	後	1	1	後	1	06:67:1:3
+lib_unrecognized	從	1	1	從	0	13:68:8:3b
+lib_unrecognized	怪	1	1	怪	1	05:226:6:18b
+lib_unrecognized	悉	1	1	悉	1	06:113:2:21b
+lib_unrecognized	懐	1	1		1	07:118:2:18a
+lib_unrecognized	戰	1	1	戰	1	06:117:2:6b
+lib_unrecognized	所	1	1		0	02:26:7:1
+lib_unrecognized	掌	1	1	掌	1	13:192:1:1
+lib_unrecognized	收	1	1		0	03:51:7:5a
+lib_unrecognized	數	1	1		0	10:15:7:14
+lib_unrecognized	斯	1	1	斯	1	15:62:1:1
+lib_unrecognized	族	1	1	族	1	01:94:8:3b
+lib_unrecognized	有	1	1	有	1	05:199:1:21
+lib_unrecognized	服	1	1		1	12:62:4:2b
+lib_unrecognized	松	1	1	份	1	06:169:2:21b
+lib_unrecognized	柄	1	1	炳	1	15:137:8:2
+lib_unrecognized	椽	1	1	椽	0	18:25:1:3
+lib_unrecognized	權	1	1		0	14:93:2:1b
+lib_unrecognized	歟	1	1		1	12:39:1:7
+lib_unrecognized	歸	1	1		1	11:6:1:9a
+lib_unrecognized	清	1	1	清	0	13:192:1:3
+lib_unrecognized	滕	1	1		1	12:39:1:4
+lib_unrecognized	灌	1	1		1	12:39:1:3
+lib_unrecognized	爵	1	1	爵	0	16:22:6:6
+lib_unrecognized	田	1	1	田	0	18:49:7:15a
+lib_unrecognized	由	1	1	由	1	09:115:3:21a
+lib_unrecognized	相	1	1	朝	1	06:127:7:10a
+lib_unrecognized	祕	1	1		0	02:69:6:21
+lib_unrecognized	禽	1	1	禽	0	01:68:7:5b
+lib_unrecognized	納	1	1		1	14:93:1:21a
+lib_unrecognized	累	1	1	累	1	15:62:1:2
+lib_unrecognized	罹	1	1	羅	1	17:1:1:1
+lib_unrecognized	考	1	1	考	1	04:106:8:6
+lib_unrecognized	耶	1	1	耶	1	15:62:1:3
+lib_unrecognized	至	1	1	至	0	04:65:1:21b
+lib_unrecognized	舉	1	1		0	11:43:8:18b
+lib_unrecognized	荆	1	1	荆	1	06:151:1:12
+lib_unrecognized	蘇	1	1		0	08:193:2:20b
+lib_unrecognized	衆	1	1		0	02:60:8:9a
+lib_unrecognized	表	1	1		0	11:42:5:4a
+lib_unrecognized	親	1	1	親	1	01:149:1:18a
+lib_unrecognized	言	1	1	言	1	13:192:1:10
+lib_unrecognized	謂	1	1	謂	1	13:68:7:-1
+lib_unrecognized	譖	1	1		1	02:60:8:2a
+lib_unrecognized	讜	1	1	讜	0	13:192:1:9
+lib_unrecognized	蹇	1	1	蹇	0	17:1:1:3
+lib_unrecognized	軍	1	1	軍	1	18:65:4:5
+lib_unrecognized	遂	1	1		0	03:113:8:14b
+lib_unrecognized	遼	1	1	繚	0	06:141:2:19
+lib_unrecognized	邊	1	1		1	02:16:1:21
+lib_unrecognized	郵	1	1		0	11:26:1:19
+lib_unrecognized	鄲	1	1		0	07:118:2:17a
+lib_unrecognized	陳	1	1		0	10:60:7:6b
+lib_unrecognized	随	1	1		0	11:26:1:3a
+lib_unrecognized	額	1	1	額	1	18:49:7:16b
+lib_unrecognized	顧	1	1		0	02:19:6:21a
+lib_unrecognized	首	1	1	三	1	17:152:1:15

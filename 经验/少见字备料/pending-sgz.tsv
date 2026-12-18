@@ -1,0 +1,296 @@
+vol	cell	reason	detail	kind	ref	top	near	u
+01	32:1:7b	lib_sparse_dissent	䵋>䵋	roster	䵋	䵋	0	2737
+01	50:8:6	lib_unrecognized	clear:錄	cover	錄	錄	1	5347
+01	50:8:7	lib_unrecognized	clear:考	cover	考	考	1	5348
+01	50:8:8	lib_unrecognized	clear:證	cover	證	證	1	5349
+01	58:8:3b	lib_unrecognized	doubt_blocked:也	body	也	也	1	7522
+01	58:8:18	lib_missing	own_zero_borrow_has:𢎞	body	𢎞	私	0	7536
+01	68:7:5b	lib_unrecognized	doubt_blocked:禽	body	禽	禽	0	9799
+01	83:7:5	lib_unrecognized	doubt_blocked:之	body	之	之	1	12854
+01	94:8:3b	lib_unrecognized	doubt_blocked:族	body	族	族	1	15273
+01	121:6:7	lib_unrecognized	doubt_blocked:因	body	因	因	1	21376
+01	122:7:17	lib_unrecognized	doubt_blocked:割	body	割	割	1	21679
+01	143:7:21	lib_unrecognized	doubt_blocked:五	body	五	五	1	26336
+01	149:1:18a	lib_unrecognized	doubt_blocked:親	body	親	親	1	27666
+01	157:2:17b	lib_unrecognized	doubt_blocked:装	body	装	装	1	29872
+01	176:8:2	lib_unrecognized	clear:魏	cover	魏	魏	1	33912
+01	200:4:1a	lib_unrecognized	doubt_blocked:發	body	發	發	1	40272
+01	216:2:1b	lib_unrecognized	doubt_blocked:元	body	元	元	0	45514
+01	219:5:21	lib_unrecognized	doubt_blocked:平	body	平	平	1	46317
+01	229:4:18	lib_unrecognized	clear:不	body	不	不	1	48467
+01	242:8:20b	lib_unrecognized	clear:冥	body	冥	冥	0	51769
+02	14:6:21b	lib_unrecognized	doubt_blocked:乘	body	乘		0	2563
+02	16:1:21	lib_unrecognized	doubt_blocked:邊	body	邊		1	2981
+02	16:5:21b	lib_unrecognized	doubt_blocked:帝	body	帝		0	3097
+02	17:1:21b	lib_unrecognized	doubt_blocked:於	body	於		0	3265
+02	17:5:21a	lib_unrecognized	doubt_blocked:魏	body	魏		1	3423
+02	19:6:21a	lib_unrecognized	doubt_blocked:顧	body	顧		0	3960
+02	26:7:1	lib_unrecognized	doubt_blocked:所	body	所		0	5327
+02	31:5:1b	lib_unrecognized	doubt_blocked:及	body	及		1	6397
+02	34:1:21a	lib_unrecognized	doubt_blocked:建	body	建		1	7089
+02	34:6:21b	lib_unrecognized	doubt_blocked:嗣	body	嗣		0	7320
+02	35:5:1a	lib_unrecognized	doubt_blocked:代	body	代		1	7573
+02	42:1:21b	lib_unrecognized	doubt_blocked:奏	body	奏		1	9270
+02	43:2:21b	lib_unrecognized	doubt_blocked:之	body	之		1	9580
+02	52:1:1	lib_sparse_dissent	鄀>郡	body	鄀		1	11554
+02	60:2:5a	lib_unrecognized	doubt_blocked:是	body	是		1	13743
+02	60:3:3a	lib_unrecognized	doubt_blocked:執	body	執		1	13783
+02	60:7:19b	lib_unrecognized	doubt_blocked:務	body	務		0	13967
+02	60:8:2a	lib_unrecognized	doubt_blocked:譖	body	譖		1	13971
+02	60:8:9a	lib_unrecognized	doubt_blocked:衆	body	衆		0	13978
+02	60:8:18a	lib_unrecognized	doubt_blocked:咸	body	咸		1	13987
+02	60:8:20a	lib_unrecognized	doubt_blocked:帝	body	帝		0	13989
+02	60:8:21a	lib_unrecognized	doubt_blocked:之	body	之		1	13990
+02	62:8:2	lib_unrecognized	clear:魏	cover	魏		1	14398
+02	69:6:21	lib_unrecognized	clear:祕	body	祕		0	15200
+02	166:8:2	lib_unrecognized	clear:魏	cover	魏		1	35303
+02	166:8:5	lib_unrecognized	clear:四	cover	四		0	35306
+02	166:8:6	lib_unrecognized	clear:考	cover	考		1	35307
+02	166:8:7	lib_unrecognized	clear:證	cover	證		1	35308
+03	2:8:2	lib_unrecognized	clear:魏	cover	魏		1	211
+03	4:8:-1	lib_unrecognized	clear:魏	body	魏		1	510
+03	51:7:5a	lib_unrecognized	lib_other:收	body	收		0	11972
+03	72:7:17b	lib_unrecognized	doubt_blocked:於	body	於		0	17838
+03	104:8:2	lib_unrecognized	clear:魏	cover	魏		1	25872
+03	113:8:14b	lib_unrecognized	lib_other:遂	body	遂		0	27379
+03	143:8:12	lib_missing	all_zero:搦	body	搦		1	34539
+03	154:8:2	lib_unrecognized	clear:魏	cover	魏		1	36471
+03	154:8:5	lib_unrecognized	clear:七	cover	七		1	36474
+03	198:3:12b	lib_missing	all_zero:鬷	body	鬷		1	46871
+03	216:2:1b	lib_unrecognized	doubt_blocked:年	body	年		1	51377
+03	220:8:1	lib_unrecognized	clear:魏	cover	魏		1	52382
+04	6:8:2	lib_unrecognized	clear:魏	cover	魏	魏	1	992
+04	6:8:6	lib_unrecognized	clear:考	cover	考	考	1	996
+04	6:8:7	lib_unrecognized	clear:證	cover	證	證	1	997
+04	31:8:21	lib_unrecognized	lib_other:寗	body	寗	𡩋	0	5773
+04	33:2:4	lib_unrecognized	doubt_blocked:州	body	州	州	0	6011
+04	64:1:18b	lib_unrecognized	doubt_blocked:之	body	之	之	1	13141
+04	65:1:21b	lib_unrecognized	doubt_blocked:至	body	至	至	0	13480
+04	76:6:5	lib_unrecognized	doubt_blocked:則	body	則	則	1	16167
+04	78:6:21	lib_unrecognized	doubt_blocked:郡	body	郡	郡	1	16519
+04	84:8:14	lib_unrecognized	doubt_blocked:州	body	州	州	0	17623
+04	88:1:17b	lib_unrecognized	doubt_blocked:之	body	之	之	1	18553
+04	98:8:1	lib_unrecognized	clear:魏	cover	魏	魏	1	21400
+04	98:8:2	lib_unrecognized	clear:志	cover	志	志	1	21401
+04	106:8:2	lib_unrecognized	clear:魏	body	魏	魏	1	22712
+04	106:8:6	lib_unrecognized	clear:考	body	考	考	1	22716
+04	119:7:19a	lib_unrecognized	doubt_blocked:装	body	装	装	1	25035
+04	122:1:11b	lib_sparse_dissent	聪>聪	body	聪	聴	0	25739
+04	135:2:5a	lib_sparse_dissent	聪>聪	body	聪	聪	1	28702
+04	153:1:19b	lib_sparse_dissent	聪>聪	body	聪	聽	0	33223
+04	172:8:2	lib_unrecognized	clear:魏	cover	魏	魏	0	37146
+04	172:8:7	lib_unrecognized	clear:證	cover	證	證	1	37151
+04	238:1:13	lib_missing	all_zero:㢤	body	㢤	哉	1	51578
+04	238:8:1	lib_unrecognized	doubt_blocked:就	body	就	就	0	51794
+04	248:6:9b	lib_unrecognized	doubt_blocked:吟	body	吟	吟	0	54367
+05	8:8:2	lib_unrecognized	clear:魏	cover	魏	魏	1	1157
+05	8:8:7	lib_unrecognized	clear:考	cover	考	考	1	1162
+05	8:8:8	lib_unrecognized	clear:證	cover	證	證	1	1163
+05	43:5:9b	lib_sparse_dissent	㢲>呉	body	㢲	吳	0	8434
+05	54:4:5	lib_unrecognized	doubt_blocked:劉	body	劉	劉	1	10719
+05	66:8:2	lib_unrecognized	clear:魏	cover	魏	魏	1	12708
+05	74:5:18	lib_unrecognized	doubt_blocked:之	body	之	才	1	14228
+05	144:8:2	lib_unrecognized	clear:魏	cover	魏	魏	1	30023
+05	149:8:18	lib_unrecognized	doubt_blocked:交	body	交	交	1	30864
+05	168:3:20	lib_missing	own_zero_borrow_has:𢎞	body	𢎞	苙	0	33942
+05	168:8:18	lib_sparse_dissent	袞>哀	body	袞	褎	1	34045
+05	185:8:9	lib_unrecognized	doubt_blocked:州	body	州	州	1	37619
+05	199:1:21	lib_unrecognized	doubt_blocked:有	body	有	有	1	39874
+05	226:6:18b	lib_unrecognized	doubt_blocked:怪	body	怪	怪	1	45556
+06	2:8:1	lib_unrecognized	clear:魏	cover	魏	魏	1	377
+06	2:8:5	lib_unrecognized	clear:四	cover	四	四	0	381
+06	6:8:2	lib_unrecognized	clear:魏	cover	魏	魏	1	1038
+06	6:8:8	lib_unrecognized	clear:證	cover	證	證	1	1044
+06	67:1:3	lib_unrecognized	clear:後	body	後	後	1	14002
+06	67:1:4	lib_sparse_dissent	改>改	body	改	改	1	14003
+06	68:8:2	lib_unrecognized	clear:魏	cover	魏	魏	1	14316
+06	68:8:8	lib_unrecognized	clear:證	cover	證	證	1	14322
+06	78:5:6b	lib_unrecognized	doubt_blocked:發	body	發	發	1	16323
+06	98:1:8	lib_unrecognized	doubt_blocked:之	body	之	之	1	20178
+06	113:2:21b	lib_unrecognized	doubt_blocked:悉	body	悉	悉	1	23218
+06	117:2:6b	lib_unrecognized	doubt_blocked:戰	body	戰	戰	1	24473
+06	118:1:16b	lib_unrecognized	doubt_blocked:威	body	威	威	1	24777
+06	124:3:19	lib_unrecognized	doubt_blocked:不	body	不	不	0	25929
+06	126:6:4b	lib_unrecognized	doubt_blocked:是	body	是	是	1	26494
+06	126:6:21a	lib_sparse_dissent	炙>灸	body	炙	夷	1	26490
+06	127:7:10a	lib_unrecognized	doubt_blocked:相	body	相	朝	1	26857
+06	130:8:1	lib_unrecognized	clear:魏	cover	魏	魏	1	27525
+06	136:8:2	lib_unrecognized	clear:魏	cover	魏	魏	1	28498
+06	136:8:8	lib_unrecognized	clear:證	cover	證	證	1	28504
+06	141:2:19	lib_unrecognized	doubt_blocked:遼	body	遼	繚	0	28888
+06	145:8:21b	lib_unrecognized	doubt_blocked:也	body	也	彗	0	29741
+06	146:8:20	lib_unrecognized	doubt_blocked:合	body	合	合	0	29959
+06	148:7:1	lib_unrecognized	doubt_blocked:奪	body	奪	奪	1	30256
+06	151:1:12	lib_unrecognized	doubt_blocked:荆	body	荆	荆	1	30645
+06	169:2:21b	lib_unrecognized	doubt_blocked:松	body	松	份	1	33816
+07	11:4:1a	lib_unrecognized	doubt_blocked:中	body	中		0	1675
+07	54:8:2	lib_unrecognized	clear:魏	cover	魏		1	11160
+07	58:1:2	lib_unrecognized	clear:之	body	之		0	11670
+07	58:8:8	lib_unrecognized	clear:證	body	證		1	11823
+07	69:2:1b	lib_sparse_dissent	揄>揄	body	揄		0	14021
+07	100:1:13	lib_sparse_dissent	鼬>鼬	body	鼬		0	20754
+07	112:8:2	lib_unrecognized	clear:魏	cover	魏		1	23581
+07	112:8:3	lib_unrecognized	clear:志	cover	志		1	23582
+07	117:8:14b	lib_unrecognized	clear:京	body	京		0	24208
+07	118:2:17a	lib_unrecognized	clear:鄲	body	鄲		0	24278
+07	118:2:18a	lib_unrecognized	clear:懐	body	懐		1	24279
+07	134:2:12	lib_unrecognized	doubt_blocked:亭	body	亭		0	27283
+07	160:8:2	lib_unrecognized	clear:魏	cover	魏		1	33320
+07	160:8:8	lib_unrecognized	clear:證	cover	證		1	33326
+07	165:8:3a	lib_missing	all_zero:冇	body	冇		0	34095
+07	179:2:12a	lib_missing	all_zero:冇	body	冇		1	37518
+07	185:7:10b	lib_missing	own_zero_borrow_has:𤓰	body	𤓰		0	39637
+08	2:8:2	lib_unrecognized	clear:魏	cover	魏		1	148
+08	8:8:2	lib_unrecognized	clear:魏	cover	魏		1	1135
+08	8:8:9	lib_unrecognized	clear:證	cover	證		1	1142
+08	70:1:4a	lib_sparse_dissent	蜉>蜉	body	蜉		0	12635
+08	118:8:2	lib_unrecognized	clear:魏	cover	魏		1	23651
+08	193:2:20b	lib_unrecognized	doubt_blocked:蘇	body	蘇		0	37854
+08	236:8:2	lib_unrecognized	clear:魏	roster	魏		1	45346
+09	4:8:2	lib_unrecognized	clear:魏	cover	魏	魏	1	653
+09	58:4:12	lib_unrecognized	doubt_blocked:口	body	口	曰	1	9860
+09	59:7:15	lib_unrecognized	doubt_blocked:少	body	少	少	1	10259
+09	98:8:2	lib_unrecognized	clear:魏	body	魏	魏	1	17707
+09	98:8:9	lib_unrecognized	clear:證	body	證	證	1	17714
+09	104:1:7	lib_unrecognized	lib_other:凌	body	凌	㚇	0	18755
+09	107:5:1b	lib_unrecognized	doubt_blocked:見	body	見	見	1	19738
+09	109:4:19a	lib_missing	all_zero:冇	body	冇	有	0	20215
+09	110:4:19	lib_unrecognized	doubt_blocked:州	body	州	州	0	20475
+09	115:3:21a	lib_unrecognized	doubt_blocked:由	body	由	由	1	21459
+09	135:5:1	lib_unrecognized	doubt_blocked:公	body	公	公	1	26712
+09	151:6:20	lib_unrecognized	doubt_blocked:州	body	州	州	0	29720
+10	2:8:2	lib_unrecognized	clear:魏	cover	魏		1	349
+10	12:8:8	lib_unrecognized	clear:證	cover	證		1	1982
+10	15:7:14	lib_unrecognized	clear:數	body	數		0	2153
+10	47:3:21	lib_unrecognized	doubt_blocked:是	body	是		1	9026
+10	56:7:5	lib_sparse_dissent	鼄>鼄	body	鼄		0	11416
+10	59:2:21	lib_unrecognized	doubt_blocked:下	body	下		1	12084
+10	60:7:6b	lib_unrecognized	doubt_blocked:陳	body	陳		0	12421
+11	6:1:3a	lib_unrecognized	doubt_blocked:封	body	封		1	653
+11	6:1:9a	lib_unrecognized	doubt_blocked:歸	body	歸		1	659
+11	9:3:20	lib_unrecognized	doubt_blocked:家	body	家		1	1412
+11	9:5:13	lib_missing	all_zero:祅	body	祅		0	1447
+11	22:8:2	lib_unrecognized	clear:蜀	cover	蜀		0	3845
+11	22:8:6	lib_unrecognized	clear:考	cover	考		1	3849
+11	22:8:7	lib_unrecognized	clear:證	cover	證		1	3850
+11	26:1:3a	lib_unrecognized	doubt_blocked:随	body	随		0	4342
+11	26:1:19	lib_unrecognized	doubt_blocked:郵	body	郵		0	4374
+11	42:5:4a	lib_unrecognized	clear:表	body	表		0	8241
+11	42:5:5b	lib_unrecognized	clear:口	body	口		1	8249
+11	43:8:18b	lib_unrecognized	low_cov:舉	body	舉		0	8604
+11	74:8:2	lib_unrecognized	clear:蜀	cover	蜀		0	14566
+11	106:8:2	lib_unrecognized	clear:蜀	cover	蜀		0	20564
+11	124:8:2	lib_unrecognized	clear:蜀	cover	蜀		0	23286
+11	124:8:3	lib_unrecognized	clear:志	cover	志		1	23287
+11	124:8:6	lib_unrecognized	clear:考	cover	考		1	23290
+11	124:8:7	lib_unrecognized	clear:證	cover	證		1	23291
+12	2:8:2	lib_unrecognized	clear:蜀	cover	蜀		0	339
+12	22:1:2	lib_missing	all_zero:迮	body	迮		0	3877
+12	39:1:3	lib_unrecognized	clear:灌	body	灌		1	7861
+12	39:1:4	lib_unrecognized	clear:滕	body	滕		1	7862
+12	39:1:7	lib_unrecognized	clear:歟	body	歟		1	7865
+12	40:8:1	lib_unrecognized	clear:蜀	cover	蜀		0	8174
+12	41:6:12	lib_missing	all_zero:掦	body	掦		0	8291
+12	47:6:12	lib_unrecognized	lib_diff:如	body	如		0	9353
+12	62:4:2b	lib_unrecognized	doubt_blocked:服	body	服		1	12346
+12	68:8:2	lib_unrecognized	clear:蜀	cover	蜀		1	13671
+12	68:8:5	lib_unrecognized	clear:七	cover	七		1	13674
+12	72:8:2	lib_unrecognized	clear:蜀	cover	蜀		0	14327
+12	72:8:6	lib_unrecognized	clear:考	cover	考		1	14331
+12	72:8:7	lib_unrecognized	clear:證	cover	證		1	14332
+12	106:8:2	lib_unrecognized	clear:蜀	cover	蜀		0	21106
+12	126:6:4	lib_sparse_dissent	爲>焉	body	爲		1	25116
+12	128:8:21b	lib_unrecognized	lib_other:郡	body	郡		1	25618
+12	130:8:13	lib_sparse_dissent	爲>焉	body	爲		1	25995
+12	138:8:2	lib_unrecognized	clear:蜀	cover	蜀		0	27366
+12	138:8:7	lib_unrecognized	clear:證	cover	證		1	27371
+12	161:6:2	lib_sparse_dissent	爲>焉	body	爲		1	31405
+13	4:8:2	lib_unrecognized	clear:蜀	cover	蜀	蜀	0	655
+13	4:8:6	lib_unrecognized	clear:考	cover	考	考	1	659
+13	4:8:7	lib_unrecognized	clear:證	cover	證	證	1	660
+13	6:8:21	lib_sparse_dissent	爲>焉	body	爲	焉	0	959
+13	34:8:2	lib_unrecognized	clear:蜀	cover	蜀	蜀	1	6542
+13	34:8:8	lib_unrecognized	clear:證	cover	證	證	1	6548
+13	67:8:5b	lib_sparse_dissent	匆>恤	body	匆	恤	1	12261
+13	68:1:16b	lib_unrecognized	lib_diff:之	body	之	之	0	41129
+13	68:6:-2	lib_unrecognized	doubt_blocked:見	body	見	見	1	12441
+13	68:7:-1	lib_unrecognized	doubt_blocked:謂	body	謂	謂	1	12464
+13	68:8:3b	lib_unrecognized	clear:從	body	從	從	0	12509
+13	90:6:17a	lib_unrecognized	lib_diff:之	body	之	之	0	41204
+13	99:6:1	lib_sparse_dissent	黄>驪	body	黄	驪	1	18519
+13	99:6:6	lib_unrecognized	doubt_blocked:也	body	也	也	1	18524
+13	99:7:4	lib_missing	own_zero_borrow_has:别	body	别	鞠	1	18543
+13	170:5:8a	lib_missing	all_zero:掞	body	掞	扶	1	31593
+13	170:5:16b	lib_missing	all_zero:掞	body	掞	挾	1	41290
+13	170:6:4a	lib_missing	all_zero:摛	body	摛	摘	0	31610
+13	190:1:3	lib_missing	all_zero:赳	body	赳	赴	1	35892
+13	190:1:4	lib_missing	all_zero:赳	body	赳	赴	0	35893
+13	192:1:1	lib_unrecognized	doubt_blocked:掌	body	掌	掌	1	36205
+13	192:1:3	lib_unrecognized	doubt_blocked:清	body	清	清	0	36207
+13	192:1:9	lib_unrecognized	doubt_blocked:讜	body	讜	讜	0	36213
+13	192:1:10	lib_unrecognized	doubt_blocked:言	body	言	言	1	36214
+14	43:1:1b	lib_unrecognized	doubt_blocked:上	body	上		0	10347
+14	43:6:1a	lib_unrecognized	doubt_blocked:以	body	以		1	10537
+14	54:8:2	lib_unrecognized	clear:吳	cover	吳		0	13024
+14	54:8:6	lib_unrecognized	clear:考	cover	考		1	13028
+14	54:8:7	lib_unrecognized	clear:證	cover	證		1	13029
+14	75:8:18	lib_sparse_dissent	聪>聴	body	聪		1	17204
+14	76:7:3b	lib_missing	all_zero:冇	body	冇		0	17409
+14	93:1:21a	lib_unrecognized	doubt_blocked:納	body	納		1	21808
+14	93:2:1b	lib_unrecognized	doubt_blocked:權	body	權		0	21851
+14	106:2:11a	lib_missing	all_zero:冇	body	冇		0	24579
+14	115:3:16	lib_unrecognized	doubt_blocked:以	body	以		1	26810
+14	155:3:6	lib_unrecognized	doubt_blocked:州	body	州		0	33849
+15	11:5:14b	lib_sparse_dissent	䵋>䵋	body	䵋	賄	1	2023
+15	23:3:16	lib_sparse_dissent	莱>菜	body	莱	萊	0	4305
+15	54:4:10	lib_unrecognized	doubt_blocked:尉	body	尉	尉	0	10188
+15	62:1:1	lib_unrecognized	clear:斯	body	斯	斯	1	11721
+15	62:1:2	lib_unrecognized	clear:累	body	累	累	1	11722
+15	62:1:3	lib_unrecognized	clear:耶	body	耶	耶	1	11723
+15	94:8:5	lib_unrecognized	clear:六	cover	六	六	1	18622
+15	98:8:7	lib_unrecognized	clear:證	cover	證	證	1	19296
+15	103:1:2a	lib_missing	all_zero:冇	body	冇	有	1	19902
+15	122:2:2a	lib_missing	all_zero:冇	body	冇	有	1	23964
+15	137:8:2	lib_unrecognized	doubt_blocked:柄	body	柄	炳	1	27347
+15	163:8:23	lib_unrecognized	doubt_blocked:舉	roster	舉	奉	0	32053
+15	166:1:1a	lib_missing	all_zero:冇	body	冇	有	1	32554
+15	172:1:18b	lib_sparse_dissent	鷯>鷯	body	鷯	鷫	0	34056
+16	6:8:6	lib_unrecognized	clear:考	cover	考	考	1	1063
+16	6:8:7	lib_unrecognized	clear:證	cover	證	證	1	1064
+16	17:5:20a	lib_missing	all_zero:呌	body	呌	呼	1	3417
+16	22:6:6	lib_unrecognized	doubt_blocked:爵	body	爵	爵	0	4604
+16	68:8:7	lib_unrecognized	clear:證	cover	證	證	1	13329
+16	109:7:10	lib_unrecognized	doubt_blocked:如	body	如	如	1	20875
+16	120:8:3	lib_unrecognized	clear:志	cover	志	志	1	22740
+16	120:8:6	lib_unrecognized	clear:考	cover	考	考	1	22743
+16	120:8:7	lib_unrecognized	clear:證	cover	證	證	1	22744
+16	156:8:3	lib_unrecognized	clear:志	cover	志	志	1	29213
+17	1:1:1	lib_unrecognized	clear:罹	body	罹	羅	1	1
+17	1:1:2	lib_unrecognized	clear:屯	body	屯	屯	0	2
+17	1:1:3	lib_unrecognized	clear:蹇	body	蹇	蹇	0	3
+17	1:1:9	lib_unrecognized	clear:夫	body	夫	夫	1	9
+17	2:8:3	lib_unrecognized	clear:志	cover	志	志	1	327
+17	8:8:3	lib_unrecognized	clear:志	cover	志	志	1	1321
+17	8:8:8	lib_unrecognized	clear:證	cover	證	證	1	1326
+17	60:8:8	lib_unrecognized	clear:證	cover	證	證	1	10942
+17	94:8:6	lib_unrecognized	clear:四	cover	四	四	0	17197
+17	152:1:15	lib_unrecognized	lib_other:首	body	首	三	1	27996
+17	172:3:11	lib_sparse_dissent	稲>稱	body	稲	稱	0	31666
+18	10:1:13	lib_unrecognized	lib_other:常	body	常	一	1	1538
+18	10:1:16	lib_unrecognized	lib_other:以	body	以	一	1	1541
+18	10:1:17	lib_unrecognized	lib_other:不	body	不	一	1	1542
+18	25:1:2	lib_sparse_dissent	榱>榱	body	榱	榱	0	4110
+18	25:1:3	lib_unrecognized	clear:椽	body	椽	椽	0	4111
+18	26:8:3	lib_unrecognized	clear:志	cover	志	志	1	4425
+18	44:8:2	lib_unrecognized	clear:吳	cover	吳	吳	0	7775
+18	46:8:8	lib_unrecognized	clear:證	cover	證	證	1	8102
+18	49:7:14b	lib_sparse_dissent	頞>頰	body	頞	頰	1	8284
+18	49:7:15a	lib_unrecognized	clear:田	body	田	田	0	8264
+18	49:7:16b	lib_unrecognized	clear:額	body	額	額	1	8286
+18	65:4:5	lib_unrecognized	doubt_blocked:軍	body	軍	軍	1	11206
+18	101:8:4	lib_unrecognized	doubt_blocked:装	body	装	装	1	18403
+18	137:6:8	lib_sparse_dissent	㳂>汾	body	㳂	汾	1	24747
+18	145:4:19	lib_sparse_dissent	巳>	body	巳	己	1	26060
+18	156:4:13	lib_missing	all_zero:沭	body	沭	沐	0	27886
+18	158:8:7	lib_unrecognized	clear:考	cover	考	考	0	28300
+18	158:8:8	lib_unrecognized	clear:證	cover	證	證	1	28301
