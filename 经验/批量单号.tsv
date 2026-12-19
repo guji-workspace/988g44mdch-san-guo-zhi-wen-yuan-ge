@@ -709,3 +709,16 @@
 17	T3 夹注/大字交界钉子重放(job28715)轮检	28744	2026-12-19T09:45:52Z
 三国志	cut-gate 看图退回 45 格（01/02/06/08/09/10/11/13/14/16 册，清单 经验/cut-gate看图退回-1219.tsv）	-	2026-12-19T09:57:50Z
 17	落册(--no-publish) T3 job28715；轮检#28744 过闸	28715	2026-12-19T10:11:52Z
+13	落册(--no-publish) T3 job28711；轮检#28739 过闸	28711	2026-12-19T10:27:36Z
+06	落册(--no-publish) T3 job28708-a2；轮检#28737 过闸	28708	2026-12-19T10:41:39Z
+02	T5 右缘半列 edge_half_first 页级重放（border_detect 起）	28784	2026-12-19T11:01:15Z
+03	T5 右缘半列 edge_half_first 页级重放（border_detect 起）	28786	2026-12-19T11:01:15Z
+05	T5 右缘半列 edge_half_first 页级重放（border_detect 起）	28788	2026-12-19T11:01:15Z
+06	T5 右缘半列 edge_half_first 页级重放（border_detect 起）	28791	2026-12-19T11:01:15Z
+08	T5 右缘半列 edge_half_first 页级重放（border_detect 起）	28794	2026-12-19T11:01:15Z
+09	T5 右缘半列 edge_half_first 页级重放（border_detect 起）	28796	2026-12-19T11:01:15Z
+12	T5 右缘半列 edge_half_first 页级重放（border_detect 起）	28798	2026-12-19T11:01:15Z
+13	T5 右缘半列 edge_half_first 页级重放（border_detect 起）	28799	2026-12-19T11:01:15Z
+14	T5 右缘半列 edge_half_first 页级重放（border_detect 起）	28800	2026-12-19T11:01:15Z
+17	T5 右缘半列 edge_half_first 页级重放（border_detect 起）	28801	2026-12-19T11:01:15Z
+18	T5 右缘半列 edge_half_first 页级重放（border_detect 起）	28802	2026-12-19T11:01:15Z
