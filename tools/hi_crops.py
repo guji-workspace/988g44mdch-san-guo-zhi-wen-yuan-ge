@@ -5,7 +5,7 @@ import json, sys, os
 from PIL import Image, ImageDraw
 tsv, cls, out = sys.argv[1:4]; per = int(sys.argv[4]) if len(sys.argv) > 4 else 12
 os.makedirs(out, exist_ok=True)
-base = '/home/user/988g44mdch-san-guo-zhi-wen-yuan-ge'
+base = os.environ.get('BASE', '/home/user/988g44mdch-san-guo-zhi-wen-yuan-ge'); rp = os.environ.get('RP', '/home/user/work/rp')
 rows = [l.rstrip('\n').split('\t') for l in open(tsv)][1:]
 rows = [r for r in rows if r[2] == cls]
 tiles, idx = [], []
@@ -14,7 +14,7 @@ for r in rows:
     v, cid = r[0], r[1]; p, ci = [int(x) for x in cid.split(':')[:2]]
     k = (v, p)
     if k not in cache:
-        cache = {k: (Image.open(f'{base}/data_full/{v}/{p}.png').convert('RGB'), json.load(open(f'/home/user/work/rp/{v}/cell_shrink/p{p:04d}.json'))['char_index'])}
+        cache = {k: (Image.open(f'{base}/data_full/{v}/{p}.png').convert('RGB'), json.load(open(f'{rp}/{v}/cell_shrink/p{p:04d}.json'))['char_index'])}
     im0, d = cache[k]; W, H = im0.size
     col = next((c for c in d['columns'] if c['col'] == ci), None)
     if not col: continue
