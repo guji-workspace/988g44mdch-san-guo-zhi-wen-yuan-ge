@@ -22,6 +22,11 @@ for col, r in sorted(res.items(), key=lambda kv: int(kv[0])):
     for i in range(len(b) - 1):
         ys.append((b[i][4] + b[i + 1][2]) / 2)
     ys.append(b[-1][4] + 6)
+    # 首格不超过 1.4em 高、末格同（防斑点把首尾格撑高，13:99:2 曾因此 TALL）
+    em = st.median([x['bbox_page'][3] - x['bbox_page'][1] for c_ in (6, 7, 8) for x in cs.get(c_, {}).get('chars', []) if x.get('cell_type') == 'char'] or [130])
+    if len(ys) > 2:
+        ys[0] = max(ys[0], ys[1] - 1.4 * em)
+        ys[-1] = min(ys[-1], ys[-2] + 1.4 * em)
     ys = [max(0, round(y - off)) for y in ys]
     tgt = f'{int(v):02d}:{p}:{col}'
     cmd = ['guji', 'seg', 'pin', tgt, '--ys', ','.join(map(str, ys)), '--out', f'/tmp/sp/{v}-{p}-{col}', '-w', '.']
