@@ -1,16 +1,14 @@
 #!/bin/bash
-# cut-gate≥0.8 扫描（cv scripts/cellq_scan.py，CPU torch）。用法: cq_scan_vol.sh <册…>  输出 /home/user/work/cq_out/<册>.tsv
-cd /home/user/988g44mdch-san-guo-zhi-wen-yuan-ge
-eval "$(python3 /home/user/guji-dev-secret/gsecrets.py export)" >/dev/null 2>&1
-RT=$(ls -d /root/.guji/runtimes/manager-0.8.29-* | head -n1)
-export PATH=$RT/bin:$PATH GUJI_WORKSPACE=$PWD GUJI_ACTOR=WYG-三国志线 GUJI_JOBS_WHO=WYG GUJI_AUTO_ONLINE_LISTS=0
-mkdir -p /home/user/work/cq_out /tmp/cqprod
-for V in "$@"; do
-  [ -s /home/user/work/cq_out/$V.tsv ] && continue
-  rm -rf /tmp/cqprod/$V
-  guji products pack fetch $V -w . --to /tmp/cqprod >/dev/null 2>&1
-  guji source pull $V -w . >/dev/null 2>&1
-  python3 /home/user/cvsrc/open-guji-cv/scripts/cellq_scan.py -w . --book $V --products /tmp/cqprod --net cellq_v1 --min 0.8 --out /home/user/work/cq_out/$V.tsv > /home/user/work/cq_out/$V.log 2>&1 || echo "扫描失败 $V" >> /home/user/work/cq_out/fail.log
-  rm -rf /tmp/cqprod/$V
+# cq_scan_vol.sh 册… —— cut-gate（cellq_v1）全册扫描，缺省 --min 0.3，结果写 seg-hardgate/cq/<册>.tsv（P0-E，三国志线）
+# 要求：本机已有该册 main 包的 row_segment／cell_shrink 在 $PRODUCTS（缺省 /home/user/work/prod_new）；cv 用 $CVDEV（缺省 /home/user/cvdev，装 torch 的 manager 运行时 python）
+# 不要对本脚本用 bash -x（env.sh 里 eval 会把令牌打进输出）
+WS=/home/user/988g44mdch-san-guo-zhi-wen-yuan-ge
+PRODUCTS=${PRODUCTS:-/home/user/work/prod_new}
+CVDEV=${CVDEV:-/home/user/cvdev}
+PY=$(ls -d /root/.guji/runtimes/manager-0.8.29-*/bin/python | head -1)
+mkdir -p $WS/seg-hardgate/cq
+for v in "$@"; do
+  PYTHONPATH=$CVDEV GUJI_WORKSPACE=$WS GUJI_DATA_HOME=${GUJI_DATA_HOME:-/home/user/work/dhT} \
+    $PY $CVDEV/scripts/cellq_scan.py -w $WS --book $v --products $PRODUCTS --net cellq_v1 --min 0.3 \
+      --out $WS/seg-hardgate/cq/$v.tsv 2>&1 | tail -2
 done
-echo DONE "$@" >> /home/user/work/cq_out/summary.log
