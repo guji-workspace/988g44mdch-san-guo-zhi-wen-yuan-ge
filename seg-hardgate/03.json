@@ -1,11 +1,22 @@
 {
  "book": "03",
- "pack": "cv0.10.60+wenyuange@16+b39",
- "col_exact": 1.0,
- "zoom": 1.0,
- "zoom_note": "两阶段硬闸（12-11）：阶段1 机检旗列 AI 逐列看，无新的真切分错误；阶段2 抽样 3页×16列+2难页（实际随机6页），03–07 合并 293 列 1 列错（04:45:7 格2/3 二、祖之间界线偏），随机层 233/233 Wilson下界0.984≥0.95；用户 12-11 点完",
+ "method": "detectors",
+ "pack": "cv0.11.29-c6-g-b1a749-job29741",
+ "cq": {
+  "scanned_cells": 50545,
+  "min": 0.3,
+  "hits_ge_0_5": 239
+ },
+ "detectors": [
+  {
+   "name": "tail_overrun",
+   "scanned": true,
+   "hits": 2,
+   "handled": 0
+  }
+ ],
+ "open_hits": 2,
+ "look_note": "检测函数口径（用户 12-21 批『只写有数据来源的项』）：①cut-gate cellq_v1 全册扫 50545 格（--min 0.3，写 541 行，≥0.5 的 239 格），这些格出页时按 cq/03.tsv 排除；②seg audit tail_overrun 扫了 214/220 页（其余为无列的非正文页），P0 命中 2 列、P1 22 列，**尚未逐列看图处置**（open_hits 如实写 2，P1 后 end_ink_absorb 开了才可能消）。未跑：T3 夹注交界、wide_col、seam、all_cut、premain 其余扫描，不写。 cq 与 audit 用的是本机取的 main 包 cv0.11.29-c6-g-b1a749-job29741。",
  "by": "WYG-三国志线",
- "at": "2026-12-11T20:30:00+0000",
- "seg_open": 0,
- "seg_open_cols": []
+ "at": "2026-12-21T06:51:43+0000"
 }

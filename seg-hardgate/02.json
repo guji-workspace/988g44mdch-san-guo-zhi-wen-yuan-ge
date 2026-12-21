@@ -1,13 +1,22 @@
 {
  "book": "02",
- "pack": "local-0.10.50",
- "col_exact": 1.0,
- "pinned_exact": 1.0,
- "zoom": 1.0,
- "zoom_note": "种子20261209 抽6页96列1×带框非盲全对；seg check 待看列87逐列1×看过：真错3列(78:2/86:7/91:6)已钉重切验收，余框紧贴字；用户12-09 20:40 原话「逐列看过即放行」、12-10 同意书仓放行规则",
+ "method": "detectors",
+ "pack": "cv0.11.29-c6-g-b1a749-wyg-tail-pin",
+ "cq": {
+  "scanned_cells": 40637,
+  "min": 0.3,
+  "hits_ge_0_5": 349
+ },
+ "detectors": [
+  {
+   "name": "tail_overrun",
+   "scanned": true,
+   "hits": 4,
+   "handled": 0
+  }
+ ],
+ "open_hits": 4,
+ "look_note": "检测函数口径（用户 12-21 批『只写有数据来源的项』）：①cut-gate cellq_v1 全册扫 40637 格（--min 0.3，写 656 行，≥0.5 的 349 格），这些格出页时按 cq/02.tsv 排除；②seg audit tail_overrun 扫了 191/198 页（其余为无列的非正文页），P0 命中 4 列、P1 45 列，**尚未逐列看图处置**（open_hits 如实写 4，P1 后 end_ink_absorb 开了才可能消）。未跑：T3 夹注交界、wide_col、seam、all_cut、premain 其余扫描，不写。 cq 与 audit 用的是本机取的 main 包 cv0.11.29-c6-g-b1a749-wyg-tail-pin。",
  "by": "WYG-三国志线",
- "at": "2026-12-10T00:50:29+0000",
- "seg_open": 0,
- "seg_open_cols": [],
- "seg_check": "/home/user/work/segchk/02c"
+ "at": "2026-12-21T06:51:43+0000"
 }
