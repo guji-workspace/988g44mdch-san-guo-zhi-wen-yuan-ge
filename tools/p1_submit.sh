@@ -7,7 +7,7 @@ eval "$(python3 /home/user/guji-dev-secret/gsecrets.py export)" >/dev/null 2>&1
 RT=$(ls -d /root/.guji/runtimes/manager-0.8.29-* | head -n1)
 export PATH=$RT/bin:$PATH GUJI_MANAGER_VERSION=0.8.29 PYTHONPATH=/home/user/gmdev:/home/user/cvdev GUJI_WORKSPACE=$PWD GUJI_ACTOR=WYG-三国志线 GUJI_JOBS_WHO=WYG GUJI_AUTO_ONLINE_LISTS=0
 export GUJI_DATA_HOME=${P1_DATA:-/home/user/work/dh4}
-CV=${P1_CV:-v0.12.1}
+CV=${P1_CV:-v0.12.3}   # 12-21 21:25Z 统一口径：新提单用 0.12.3（grid 书产物同 0.12.1），已跑 0.12.1 的册照常落；册 yaml 写实际跑的版本
 for V in "$@"; do
   Y=$GUJI_DATA_HOME/main/988g44mdch/books/$V.yaml
   python3 - "$Y" "${CV#v}" <<'PY'
