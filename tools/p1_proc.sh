@@ -8,7 +8,7 @@ D=/home/user/work/pc/$V; rm -rf $D; mkdir -p $D/main $D/new
 guji products pack fetch $V -w . --to $D/main 2>&1 | tail -1
 guji products pack fetch $V -w . --label $L --to $D/new 2>&1 | tail -1
 (cd $D && python3 /home/user/ai-team/domain/CV/A22/列尾版框带-GUJI-792-1215/pack_cmp.py $V main new > $D/pack_cmp.txt 2>&1; echo "pack_cmp exit $?"; tail -25 $D/pack_cmp.txt | cut -c1-200)
-OUT=$(guji job submit --kind roundcheck --book $V --book-id 988g44mdch --rc-pack $L --rc-main main --cv $CVSHA --manager-min 0.8.47 --why "三国志 $V P1 整册重放轮检（WYG，$L）" 2>&1 | tail -2)
+OUT=$(guji job submit --kind roundcheck --book $V --book-id 988g44mdch --rc-pack $L --rc-main main --cv $CVSHA --manager-min ${MGRMIN:-0.8.47} --why "三国志 $V P1 整册重放轮检（WYG，$L）" 2>&1 | tail -2)
 echo "$OUT" | cut -c1-200
 J=$(echo "$OUT" | grep -o "已排队 #[0-9]*" | grep -o "[0-9]*")
 [ -n "$J" ] && printf "$V\tP1-roundcheck\t$J\t$(date -u +%FT%TZ)\t$L\n" >> 经验/批量单号.tsv
