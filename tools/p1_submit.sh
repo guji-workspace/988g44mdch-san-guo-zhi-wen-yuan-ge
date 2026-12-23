@@ -19,7 +19,7 @@ if s2!=s: open(p,'w',encoding='utf-8').write(s2)
 PY
   if [ -n "$DRY" ]; then echo "$V dry: cv_version → ${CV#v}"; continue; fi
   guji db sync -w . 2>&1 | grep -E 'Refused|拒|Error' | head -2
-  OUT=$(guji job submit --kind rerun --book $V --book-id 988g44mdch --corpus 6 --cv $CV --manager-min 0.8.47 --base main --no-force --note "WYG三国志线 P1 整册重放（$CV＋wenyuange@25）" --why "三国志 P1 统一整册重放 $V（cv $CV、组 @25、书层配置整理）" 2>&1)
+  OUT=$(guji job submit --kind rerun --book $V --book-id 988g44mdch --corpus 6 --cv $CV --manager-min ${MGRMIN:-0.8.57} --base main --no-force --note "WYG三国志线 P1 整册重放（$CV＋wenyuange@25）" --why "三国志 P1 统一整册重放 $V（cv $CV、组 @25、书层配置整理）" 2>&1)
   J=$(echo "$OUT" | grep -o "已排队 #[0-9]*" | grep -o "[0-9]*")
   echo "$V P1 job=$J"
   [ -n "$J" ] && printf "$V\tP1-rerun\t$J\t$(date -u +%FT%TZ)\n" >> 经验/批量单号.tsv || echo "$OUT" | tail -n 4

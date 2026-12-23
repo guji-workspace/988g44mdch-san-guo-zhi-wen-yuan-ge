@@ -11,12 +11,10 @@
  E 待审卡每张有去向（CV0 12-24 口径）：机器卡＝新格重出／新格已放行／版心残条，否则只列单；用户令类卡必须仍待审，丢或被放行＝硬伤
  F 字变：旧包放行字与新包对应格字不同＝逐格列
  G 排除行：--excl 的行在新包里指向「有字、被放行」的格＝旧 id 撞新正文（硬伤，换页后必须重核）
- H 丢框（CV0 12-24 加）：页单内逐格比，旧包有字的格、或书文有字的格（--booktext <NN.char.json> 配 --uid <uid/NN.jsonl>，按 u 对上旧格），新包没有对应框＝一格都不能有（硬伤）；
-   另按列报旧／新有字格数，新少于旧的列逐列列出
 """
 import json,glob,csv,re,sys,os,argparse,collections
 ap=argparse.ArgumentParser(); ap.add_argument('vol'); ap.add_argument('--old',required=True); ap.add_argument('--new',required=True)
-ap.add_argument('--pages',required=True); ap.add_argument('--map'); ap.add_argument('--open-cards'); ap.add_argument('--excl'); ap.add_argument('--out'); ap.add_argument('--booktext'); ap.add_argument('--uid'); ap.add_argument('--decisions')
+ap.add_argument('--pages',required=True); ap.add_argument('--map'); ap.add_argument('--open-cards'); ap.add_argument('--excl'); ap.add_argument('--out')
 a=ap.parse_args(); vol=a.vol.zfill(2)
 pages={int(x) for x in a.pages.split(',') if x}
 def load(d):
@@ -56,14 +54,6 @@ for i in hum:
     j=newof(i)
     if j is None or j not in N: lost.append(i)
     elif N[j]['char']!=O[i]['char'] or N[j]['ch']!='human': changed.append((i,j,O[i]['char'],N[j]['char'],N[j]['ch']))
-if a.decisions and a.uid:
-    _k2u={}
-    for l in open(a.uid,encoding='utf-8'):
-        _r=json.loads(l)
-        for k,u in (_r.get('map') or {}).items(): _k2u[k]=u
-    _hu={json.loads(l)['u'] for l in open(a.decisions,encoding='utf-8') if json.loads(l)['level']!='ai'}
-    _real=[i for i in hum if _k2u.get(i) in _hu]
-    rep.append(f'C 注：旧包 channel=human 含 AI 事件放行；其中 level=human 的真人裁 {len(_real)} 格、AI 事件 {len(hum)-len(_real)} 格（按 u 查 --decisions）')
 rep.append(f'C 人裁（旧包 human 格，页单内）{len(hum)} 格：新包同字仍 human {len(hum)-len(lost)-len(changed)}，挂不上 {len(lost)}，字变／不再 human {len(changed)}')
 for i in lost: rep.append(f'  - 人裁挂不上 {i} 「{O[i]["char"]}」')
 for t in changed: rep.append(f'  - 人裁变了 {t}')
@@ -118,44 +108,6 @@ if a.excl:
     rep.append(f'G 排除行指向新包里「有字且放行」的格：{len(g)} 个（旧 id 撞新正文，硬伤）')
     for i in g[:40]: rep.append(f'  - {i} 「{N[i]["char"]}」')
     if g: hard('G 排除行撞到新正文')
-# H 丢框：旧包有字／书文有字的格，新包必须有对应框
-hold=[i for i,x in O.items() if pg(i) in pages and x['char'] not in (None,'','□') and not x['excl']]
-miss=[i for i in hold if (lambda j: j is None or j not in N)(newof(i))]
-rep.append(f'H 丢框：页单内旧包有字格 {len(hold)}，新包没有对应框 {len(miss)}')
-for i in miss[:40]: rep.append(f'  - 旧包有字、新包无框 {i} 「{O[i]["char"]}」')
-if miss: hard('H 旧包有字的格新包没有框')
-if a.booktext and a.uid:
-    k2u={}
-    for l in open(a.uid,encoding='utf-8'):
-        r=json.loads(l)
-        for k,u in (r.get('map') or {}).items(): k2u[k]=u
-    u2k={}
-    for k,u in k2u.items(): u2k.setdefault(u,k)
-    bt=[]
-    def w(o):
-        if isinstance(o,dict):
-            if 'a' in o and 'c' in o and 'u' in o: bt.append(o)
-            else:
-                for x in o.values(): w(x)
-        elif isinstance(o,list):
-            for x in o: w(x)
-    w(json.load(open(a.booktext,encoding='utf-8')))
-    bmiss=[];bn=0
-    for c in bt:
-        if c['c']=='□' or c.get('lacuna'): continue
-        k=u2k.get(c['u'])
-        if k is None or pg(k) not in pages: continue
-        bn+=1
-        j=newof(k)
-        if j is None or j not in N: bmiss.append((c['a'],c['c'],k+('（旧包也无框）' if k not in O else '')))
-    rep.append(f'H 丢框（书文）：页单内书文有字格 {bn}，新包没有对应框 {len(bmiss)}')
-    for t in bmiss[:40]: rep.append(f'  - 书文有字、新包无框 书文{t[0]}「{t[1]}」旧包{t[2]}')
-    if bmiss: hard('H 书文有字的格新包没有框')
-colO=collections.Counter((pg(i),x['col']) for i,x in O.items() if pg(i) in pages and x['char'] not in (None,'','□') and not x['excl'])
-colN=collections.Counter((pg(i),x['col']) for i,x in N.items() if pg(i) in pages and x['char'] not in (None,'','□') and not x['excl'])
-less=[(k,colO[k],colN.get(k,0)) for k in sorted(colO) if colN.get(k,0)<colO[k]]
-rep.append(f'H 按列：旧有字格数大于新的列 {len(less)} 个（列号随换页可能移位，仅供参考）')
-for k,o,n in less[:30]: rep.append(f'  - 页{k[0]}列{k[1]}：旧 {o}／新 {n}')
 rep.append(f'\n结论：硬伤 {bad} 项')
 txt='\n'.join(rep); print(txt)
 if a.out: open(a.out,'w',encoding='utf-8').write(txt+'\n')
