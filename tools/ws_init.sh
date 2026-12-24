@@ -1,4 +1,5 @@
 #!/bin/bash
+export GUJI_AUTO_ONLINE_LISTS=0   # manager>=0.8.125 标 main 会对有待审文件的册自动落册，必须关（GM2 12-24）
 # 用法: ws_init.sh <工作区目录> <书id> <册号...>
 export PATH=/root/.guji/runtimes/manager-0.7.38-f55bd2b2af10/bin:$PATH
 export GUJI_DATA_TOKEN=$GUJI_DATA_TOKEN_PROD GUJI_DATA_HOME=/home/user/work/dh2 GUJI_ACTOR=WYG

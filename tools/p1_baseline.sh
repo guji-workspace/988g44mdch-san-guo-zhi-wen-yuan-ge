@@ -1,4 +1,5 @@
 #!/bin/bash
+export GUJI_AUTO_ONLINE_LISTS=0   # manager>=0.8.125 标 main 会对有待审文件的册自动落册，必须关（GM2 12-24）
 # p1_baseline.sh 册… —— P1 前基线：seg audit（tail_overrun）＋ --common3（字块过高／格高离群／对位串错），结果 /home/user/work/audit_c3/<册>/
 # 要先 eval gsecrets（本脚本自己 eval，不要 bash -x）；产物包取 $PRODUCTS（缺省 /home/user/work/prod_new，须是现 main 包）。
 cd /home/user/988g44mdch-san-guo-zhi-wen-yuan-ge

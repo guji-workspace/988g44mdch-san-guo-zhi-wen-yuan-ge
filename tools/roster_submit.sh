@@ -1,4 +1,5 @@
 #!/bin/bash
+export GUJI_AUTO_ONLINE_LISTS=0   # manager>=0.8.125 标 main 会对有待审文件的册自动落册，必须关（GM2 12-24）
 # 用法: bd_submit.sh <册>   批D页开关(cell_shrink patch_line_erase + row_segment no_table_raise_guard)并入中心库 → 页级重放
 # 先 db sync；读 reports/批D检测/page_switches-sgz<册>.jsonl；roster_title_dp 不在此（需叠框对比）
 cd /home/user/988g44mdch-san-guo-zhi-wen-yuan-ge

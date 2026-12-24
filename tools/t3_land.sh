@@ -1,4 +1,5 @@
 #!/bin/bash
+export GUJI_AUTO_ONLINE_LISTS=0   # manager>=0.8.125 标 main 会对有待审文件的册自动落册，必须关（GM2 12-24）
 # 用法: t3_land.sh <册>:<轮检单号>…   T3 页级钉子落册（--no-publish）。标签取台账 roundcheck-${KIND:-T3} 行第 6 列
 cd /home/user/988g44mdch-san-guo-zhi-wen-yuan-ge
 for pair in "$@"; do
