@@ -16,7 +16,7 @@
 """
 import json,glob,csv,re,sys,os,argparse,collections
 ap=argparse.ArgumentParser(); ap.add_argument('vol'); ap.add_argument('--old',required=True); ap.add_argument('--new',required=True)
-ap.add_argument('--pages',required=True); ap.add_argument('--map'); ap.add_argument('--open-cards'); ap.add_argument('--excl'); ap.add_argument('--out'); ap.add_argument('--booktext'); ap.add_argument('--uid')
+ap.add_argument('--pages',required=True); ap.add_argument('--map'); ap.add_argument('--open-cards'); ap.add_argument('--excl'); ap.add_argument('--out'); ap.add_argument('--booktext'); ap.add_argument('--uid'); ap.add_argument('--decisions')
 a=ap.parse_args(); vol=a.vol.zfill(2)
 pages={int(x) for x in a.pages.split(',') if x}
 def load(d):
@@ -56,6 +56,14 @@ for i in hum:
     j=newof(i)
     if j is None or j not in N: lost.append(i)
     elif N[j]['char']!=O[i]['char'] or N[j]['ch']!='human': changed.append((i,j,O[i]['char'],N[j]['char'],N[j]['ch']))
+if a.decisions and a.uid:
+    _k2u={}
+    for l in open(a.uid,encoding='utf-8'):
+        _r=json.loads(l)
+        for k,u in (_r.get('map') or {}).items(): _k2u[k]=u
+    _hu={json.loads(l)['u'] for l in open(a.decisions,encoding='utf-8') if json.loads(l)['level']!='ai'}
+    _real=[i for i in hum if _k2u.get(i) in _hu]
+    rep.append(f'C 注：旧包 channel=human 含 AI 事件放行；其中 level=human 的真人裁 {len(_real)} 格、AI 事件 {len(hum)-len(_real)} 格（按 u 查 --decisions）')
 rep.append(f'C 人裁（旧包 human 格，页单内）{len(hum)} 格：新包同字仍 human {len(hum)-len(lost)-len(changed)}，挂不上 {len(lost)}，字变／不再 human {len(changed)}')
 for i in lost: rep.append(f'  - 人裁挂不上 {i} 「{O[i]["char"]}」')
 for t in changed: rep.append(f'  - 人裁变了 {t}')
