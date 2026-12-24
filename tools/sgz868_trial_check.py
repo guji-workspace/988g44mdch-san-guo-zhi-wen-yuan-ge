@@ -8,7 +8,7 @@
  B 页单内：新增格数、无对应、整页未切（对照表口径）
  C 人裁（旧包 channel=human）：配上的新格必须仍是同字、仍 channel=human（丢＝硬伤）；挂不上的逐条列出
  D 审→放：旧包未放行（待审）的格，新包对应格若放行＝逐格列（用户令退审的格不得放，这里只出清单，不自动判）
- E 待审必须仍待审：--open-cards 里 状态=open 的卡，旧格映到新格后若放行＝逐格列
+ E 待审卡每张有去向（CV0 12-24 口径）：机器卡＝新格重出／新格已放行／版心残条，否则只列单；用户令类卡必须仍待审，丢或被放行＝硬伤
  F 字变：旧包放行字与新包对应格字不同＝逐格列
  G 排除行：--excl 的行在新包里指向「有字、被放行」的格＝旧 id 撞新正文（硬伤，换页后必须重核）
 """
@@ -69,21 +69,36 @@ for i,x in O.items():
 rep.append(f'D 审→放（旧未放行、新放行）{len(dd)} 格；F 放行字变 {len(ff)} 格')
 for t in dd[:60]: rep.append(f'  - 审→放 {t}')
 for t in ff[:60]: rep.append(f'  - 字变 {t}')
-# E 待审卡随格迁移：包里的 admit 是「未叠待审卡」的状态，落册时靠开卡把格压成待审，所以验的是「卡能不能 1:1 迁到新格」
+# E 待审卡「每张旧卡有去向」（CV0 12-24 口径，取代 1:1 迁移）：
+#   机器卡：去向 ＝ 新格重出（旧格对应到新格、新格未放行）／新格已放行（映射到了、新包放行）／版心残条（旧格无对应、落在 --excl 排除行或新包 excluded）；
+#           其余「无去向」只列单，不算硬伤，换页后由本线按页重出。
+#   用户令类（卡类非机器卡，或带用户令标记：本线手挂／GM3／用户令退审）：必须仍待审＝新格存在且新包未放行，或已手挂到新格；挂不上、或新包放行 ＝ 硬伤。
 if a.open_cards:
     cards=list(csv.DictReader(open(a.open_cards,encoding='utf-8'),delimiter='\t'))
     opn=[r for r in cards if r.get('状态')=='open']
-    nomap=[];press=[]
+    exset=set()
+    if a.excl:
+        for l in open(a.excl,encoding='utf-8'): exset.add(json.loads(l)['instance_id'])
+    dest=collections.Counter(); nodest=[]; user_bad=[]; user_ok=0
     for r in opn:
-        i=r['格id']; j=newof(i)
-        if j is None or j not in N: nomap.append(r)
-        elif N[j]['admit'] and O.get(i,{}).get('admit') is False: press.append((i,j))
-    user=[r for r in nomap if r.get('卡类','')!='机器卡(管线)' or r.get('用户令标记')]
-    rep.append(f'E 旧开卡 {len(opn)} 张：新包有对应格可迁 {len(opn)-len(nomap)}，无对应格（要按页重出／挂页级卡）{len(nomap)}，其中用户令类（本线手挂／GM3／用户令退审）{len(user)}；旧未放行而新放行 {len(press)}')
-    for r in user: rep.append(f"  - 用户令类卡无对应新格 {r['格id']} {r.get('卡类')} {r.get('用户令标记')}（必须逐张重出并仍待审，不得静默丢）")
-    for t in press: rep.append(f'  - 旧待审→新放行 {t}')
-    if user: hard('E 用户令类待审卡在新包里挂不上格')
-    if press: hard('E 旧未放行的格在新包放行了')
+        i=r['格id']; j=newof(i); isuser=(r.get('卡类','')!='机器卡(管线)') or bool(r.get('用户令标记'))
+        has=j is not None and j in N
+        if isuser:
+            if not has: user_bad.append((i,'无对应新格（必须逐张手挂新格并仍待审）',r.get('卡类'),r.get('用户令标记')))
+            elif N[j]['admit'] and not N[j]['excl'] and O.get(i,{}).get('admit') is False: user_bad.append((i,'旧未放行→新格放行 '+j,r.get('卡类'),r.get('用户令标记')))  # 包里 admit 是未叠卡的状态，旧已放行的靠卡压住，卡要随格迁到新格
+            else: user_ok+=1
+            continue
+        if has:
+            if N[j]['excl']: dest['版心残条／已排除']+=1
+            elif N[j]['admit']: dest['新格已放行']+=1
+            else: dest['新格重出（仍待审）']+=1
+        elif i in exset: dest['版心残条（排除行）']+=1
+        else: nodest.append(i); dest['无去向（待按页重出）']+=1
+    nu=sum(1 for r in opn if (r.get('卡类','')!='机器卡(管线)') or r.get('用户令标记'))
+    rep.append(f'E 旧开卡 {len(opn)} 张：机器卡 {len(opn)-nu} 张去向 '+'、'.join(f'{k} {v}' for k,v in dest.items())+f'；用户令类 {nu} 张，仍待审 {user_ok}，出问题 {len(user_bad)}')
+    for t in user_bad: rep.append(f'  - 用户令类卡出问题 {t}')
+    for i in nodest[:40]: rep.append(f'  - 机器卡无去向 {i}（换页后按页重出，逐张带原因／候选／备注）')
+    if user_bad: hard('E 用户令类待审卡丢失或被放行')
 # G
 if a.excl:
     g=[]
