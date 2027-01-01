@@ -1,0 +1,25 @@
+# 三國志文淵閣本第 7 册（卷十七考證…卷二十一）：Commons 文淵閣四庫全書 0254冊.djvu 第 342–399 页，一页拆四个半叶（上下两开）。
+id: "07"
+title: 三國志 第7册
+raw_dir: data_full/07
+raw_pattern: "{page}.png"
+cv_version: "0.12.60"          # 12-30 三史统一重跑（v0.12.60，b55，@30）
+corpus: 8
+dev_set: [23, 69, 116, 162, 197, 220]
+notes: "开书体检试跑册（WYG 12-04）；页数以登记页表为准。"
+page_kinds:   # GM1-B 12-17 补声明（看图核：cover＝空白/卷题/书衣/校官职名页；roster＝目录名单页）
+  cover: [161]
+  roster_cols: {54: [8], 112: [8], 116: [8], 160: [8]}
+params:
+  border_detect:
+    vline_overrides: {11: [-0.6, 179.6, 384.6, 587.4, 791.5, 997.5, 1204.4, 1412.5, 1620.5, 1825.9], 20: [21.8, 209.8, 415.0, 620.9, 825.9, 1030.0, 1234.0, 1439.0, 1646.0, 1851.0], 105: [-0.7, 179.3, 383.1, 582.2, 786.2, 991.1, 1196.0, 1402.1, 1611.0, 1815.5]}
+    expected_cols_pages: {11: 9, 20: 9, 105: 9}
+    col_kind_pages: {11: {1: banxin}, 20: {1: banxin}, 105: {1: banxin}}
+  border_detect_gate:
+    expected_cols_pages: {11: 9, 20: 9, 105: 9}
+  column_geometry:
+    expected_cols_pages: {11: 9, 20: 9, 105: 9}
+  column_gate:
+    expected_cols_pages: {11: 9, 20: 9, 105: 9}
+  cut_gate:
+    expected_cols_pages: {11: 9, 20: 9, 105: 9}

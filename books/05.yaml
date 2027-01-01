@@ -1,0 +1,26 @@
+# 三國志文淵閣本第 5 册（卷十一考證…卷十四）：Commons 文淵閣四庫全書 0254冊.djvu 第 236–296 页，一页拆四个半叶（上下两开）。
+id: "05"
+title: 三國志 第5册
+raw_dir: data_full/05
+raw_pattern: "{page}.png"
+cv_version: "0.12.60"          # 12-30 三史统一重跑（v0.12.60，b55，@30）
+corpus: 9
+dev_set: [24, 73, 122, 170, 207, 231]
+notes: "开书体检试跑册（WYG 12-04）；页数以登记页表为准。"
+page_kinds:   # GM1-B 12-17 补声明（看图核：cover＝空白/卷题/书衣/校官职名页；roster＝目录名单页）
+  roster: [10, 152]   # 校官职名页（Agent 12-17 口径归 roster）
+  cover: [7, 9, 65, 66, 144, 151]
+  roster_cols: {8: [8]}
+params:
+  border_detect:
+    vline_overrides: {83: [-0.7, 182.6, 380.4, 585.5, 787.5, 990.4, 1194.5, 1399.7, 1608.5, 1812.0], 186: [52.0, 192.7, 399.7, 606.7, 808.1, 1012.7, 1220.4, 1420.7, 1634.3, 1800.0]}
+    expected_cols_pages: {83: 9, 186: 9}
+    col_kind_pages: {83: {1: banxin}, 186: {1: banxin}}
+  border_detect_gate:
+    expected_cols_pages: {83: 9, 186: 9}
+  column_geometry:
+    expected_cols_pages: {83: 9, 186: 9}
+  column_gate:
+    expected_cols_pages: {83: 9, 186: 9}
+  cut_gate:
+    expected_cols_pages: {83: 9, 186: 9}

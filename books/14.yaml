@@ -1,0 +1,30 @@
+# 三國志文淵閣本第 14 册（卷十五考證…卷三）：Commons 文淵閣四庫全書 0254冊.djvu 第 698–752 页，一页拆四个半叶（上下两开）。
+id: "14"
+title: 三國志 第14册
+raw_dir: data_full/14
+raw_pattern: "{page}.png"
+cv_version: "0.12.60"          # 12-30 三史统一重跑（v0.12.60，b55，@30）
+corpus: 9
+dev_set: [22, 66, 110, 154, 187, 209]
+notes: "开书体检试跑册（WYG 12-04）；页数以登记页表为准。"
+# 校官职名页（叠图确认，12-12）
+page_kinds:   # GM1-B 12-17 补声明（看图核：cover＝空白/卷题/书衣/校官职名页；roster＝目录名单页）
+  layout_off: [15, 22, 26, 30, 34, 36, 45, 75, "82-84", 86, 87, 90, 91, 96, 108, 111, 126, 153, 162, 163, 182, 190, 195, 202, 203, 207, 213, 217]   # 12-17 GM1-B 由 row_segment.layout_off_pages 转写（CV2 14871：值逐位相同、指纹不变；cv>=0.11.26）
+  cover: [5, 54, 147]
+  roster_cols: {2: [8]}
+  roster: [6, 148]
+params:
+  row_segment:
+    blank_column_bars: false
+  border_detect:
+    vline_overrides: {6: [49, 283, 488, 666, 859, 1069, 1275, 1475, 1681], 14: [-5.0, 196.7, 403.8, 606.1, 804.1, 1003.9, 1208.1, 1412.2, 1613.2, 1787.2]}
+    expected_cols_pages: {14: 9}
+    col_kind_pages: {14: {9: banxin}}
+  border_detect_gate:
+    expected_cols_pages: {14: 9}
+  column_geometry:
+    expected_cols_pages: {14: 9}
+  column_gate:
+    expected_cols_pages: {14: 9}
+  cut_gate:
+    expected_cols_pages: {14: 9}

@@ -1,0 +1,14 @@
+# 三國志文淵閣本第 18 册（卷十六考證…考證跋語）：Commons 文淵閣四庫全書 0254冊.djvu 第 901–941 页，一页拆四个半叶（上下两开）。
+id: "18"
+title: 三國志 第18册
+raw_dir: data_full/18
+raw_pattern: "{page}.png"
+cv_version: "0.12.60"          # 12-30 三史统一重跑（v0.12.60，b55，@30）
+corpus: 8
+dev_set: [16, 49, 82, 114, 139, 155]
+notes: "开书体检试跑册（WYG 12-04）；页数以登记页表为准。"
+page_kinds:   # GM1-B 12-17 补声明（看图核：cover＝空白/卷题/书衣/校官职名页；roster＝目录名单页）
+  roster: [48]   # 校官职名页（Agent 12-17 口径归 roster）
+  cover: [26, 47]
+  roster_cols: {28: [1, 8], 44: [8], 46: [8], 158: [8]}
+params:

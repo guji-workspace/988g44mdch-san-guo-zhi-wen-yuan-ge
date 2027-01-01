@@ -1,0 +1,26 @@
+# 三國志文淵閣本第 3 册（卷五考證…卷八）：Commons 文淵閣四庫全書 0254冊.djvu 第 118–172 页，一页拆四个半叶（上下两开）。
+id: "03"
+title: 三國志 第3册
+raw_dir: data_full/03
+raw_pattern: "{page}.png"
+cv_version: "0.12.60"          # 12-30 三史统一重跑（v0.12.60，b55，@30）
+corpus: 10
+dev_set: [22, 66, 110, 154, 187, 209]
+notes: "开书体检试跑册（WYG 12-04）；页数以登记页表为准。"
+page_kinds:   # GM1-B 12-17 补声明（看图核：cover＝空白/卷题/书衣/校官职名页；roster＝目录名单页）
+  roster: [6]   # 校官职名页（Agent 12-17 口径归 roster）
+  cover: [5, 104, 154, 157]
+  roster_cols: {2: [8], 158: [8], 220: [8]}
+params:
+  border_detect:
+    vline_overrides: {197: [-37.7, 167.1, 375.3, 572.1, 778.3, 984.2, 1188.0, 1394.2, 1590.0, 1769.3], 141: [-40.0, 126.3, 325.0, 530.7, 735.7, 936.3, 1138.0, 1344.7, 1554.3, 1767.9], 151: [-9.0, 192.5, 393.9, 595.6, 797.5, 998.5, 1199.2, 1407.2, 1618.5, 1794.4]}
+    expected_cols_pages: {197: 9, 141: 9, 151: 9}
+    col_kind_pages: {197: {9: banxin}, 141: {9: banxin}, 151: {9: banxin}}
+  border_detect_gate:
+    expected_cols_pages: {197: 9, 141: 9, 151: 9}
+  column_geometry:
+    expected_cols_pages: {197: 9, 141: 9, 151: 9}
+  column_gate:
+    expected_cols_pages: {197: 9, 141: 9, 151: 9}
+  cut_gate:
+    expected_cols_pages: {197: 9, 141: 9, 151: 9}

@@ -1,0 +1,25 @@
+# 三國志文淵閣本第 12 册（卷五考證…卷十）：Commons 文淵閣四庫全書 0254冊.djvu 第 598–642 页，一页拆四个半叶（上下两开）。
+id: "12"
+title: 三國志 第12册
+raw_dir: data_full/12
+raw_pattern: "{page}.png"
+cv_version: "0.12.60"          # 12-30 三史统一重跑（v0.12.60，b55，@30）
+corpus: 8
+dev_set: [18, 54, 90, 125, 153, 171]
+notes: "开书体检试跑册（WYG 12-04）；页数以登记页表为准。"
+page_kinds:   # GM1-B 12-17 补声明（看图核：cover＝空白/卷题/书衣/校官职名页；roster＝目录名单页）
+  cover: [139]
+  roster_cols: {2: [8], 40: [8], 68: [8], 72: [8], 106: [8], 138: [8]}
+params:
+  border_detect:
+    vline_overrides: {48: [-51.3, 156.2, 365.2, 573.1, 777.2, 988.1, 1195.2, 1401.3, 1614.0, 1791.0], 47: [-40.0, 157.3, 360.4, 567.3, 770.6, 976.3, 1182.6, 1388.3, 1599.6, 1774.5]}
+    expected_cols_pages: {48: 9, 47: 9}
+    col_kind_pages: {48: {9: banxin}, 47: {9: banxin}}
+  border_detect_gate:
+    expected_cols_pages: {48: 9, 47: 9}
+  column_geometry:
+    expected_cols_pages: {48: 9, 47: 9}
+  column_gate:
+    expected_cols_pages: {48: 9, 47: 9}
+  cut_gate:
+    expected_cols_pages: {48: 9, 47: 9}

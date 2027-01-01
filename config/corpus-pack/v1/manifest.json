@@ -1,0 +1,20 @@
+{
+ "corpus_version": 1,
+ "created": "2026-12-04",
+ "built_with": {
+  "cv_version": "0.10.31",
+  "cv_commit": ""
+ },
+ "note": "",
+ "base": 37,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/sgz_wyg_daizhige.txt",
+   "size": 2344604,
+   "sha256": "b2cde12fca3fd038a13cf90a0f33e3d2b3afca6500abea4156433ed4b4b35eb1",
+   "store": "r2"
+  }
+ ]
+}

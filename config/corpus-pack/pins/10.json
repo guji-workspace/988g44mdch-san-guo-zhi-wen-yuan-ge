@@ -1,0 +1,77 @@
+{
+ "rows": [
+  {
+   "n": 1,
+   "global": 37,
+   "book": 1,
+   "vol": null,
+   "date": "2026-12-07",
+   "note": "迁移：原 corpus: 1",
+   "legacy_token": true
+  },
+  {
+   "n": 2,
+   "global": 38,
+   "book": 1,
+   "vol": null,
+   "date": "2026-12-07",
+   "note": "统一钉 b38+书库v1（12-07）"
+  },
+  {
+   "n": 3,
+   "global": 39,
+   "book": 1,
+   "vol": null,
+   "date": "2026-12-11",
+   "note": ""
+  },
+  {
+   "n": 4,
+   "global": 40,
+   "book": 1,
+   "vol": null,
+   "date": "2026-12-11",
+   "note": ""
+  },
+  {
+   "n": 5,
+   "global": 41,
+   "book": 1,
+   "vol": null,
+   "date": "2026-12-15",
+   "note": ""
+  },
+  {
+   "n": 6,
+   "global": 42,
+   "book": 1,
+   "vol": null,
+   "date": "2026-12-15",
+   "note": ""
+  },
+  {
+   "n": 7,
+   "global": 44,
+   "book": 1,
+   "vol": null,
+   "date": "2026-12-23",
+   "note": ""
+  },
+  {
+   "n": 8,
+   "global": 51,
+   "book": 1,
+   "vol": null,
+   "date": "2026-12-28",
+   "note": "三国志 按页换（cv v0.12.48，语料总号51；用户12-28批只换问题页）"
+  },
+  {
+   "n": 9,
+   "global": 55,
+   "book": 1,
+   "vol": null,
+   "date": "2026-12-30",
+   "note": "三史统一重跑：对版 b55（cv v0.12.60）"
+  }
+ ]
+}

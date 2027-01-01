@@ -1,0 +1,27 @@
+# 三國志文淵閣本第 10 册（卷二十八考證…卷三十考證）：Commons 文淵閣四庫全書 0254冊.djvu 第 507–551 页，一页拆四个半叶（上下两开）。
+id: "10"
+title: 三國志 第10册
+raw_dir: data_full/10
+raw_pattern: "{page}.png"
+cv_version: "0.12.60"          # 12-30 三史统一重跑（v0.12.60，b55，@30）
+corpus: 9
+dev_set: [18, 54, 90, 125, 153, 171]
+notes: "开书体检试跑册（WYG 12-04）；页数以登记页表为准。"
+# 卷首题名页（题名/作者/注者/人名目录，行长参差，12-14 声明 roster）
+page_kinds:   # GM1-B 12-17 补声明（看图核：cover＝空白/卷题/书衣/校官职名页；roster＝目录名单页）
+  cover: [13, 89]
+  roster_cols: {2: [8], 12: [8], 84: [8]}
+  roster: [14, 91]
+params:
+  border_detect:
+    vline_overrides: {128: [-1.6, 211.0, 410.9, 613.9, 813.8, 1012.8, 1216.7, 1418.9, 1622.6, 1825.2]}
+    expected_cols_pages: {128: 9}
+    col_kind_pages: {128: {1: banxin}}
+  border_detect_gate:
+    expected_cols_pages: {128: 9}
+  column_geometry:
+    expected_cols_pages: {128: 9}
+  column_gate:
+    expected_cols_pages: {128: 9}
+  cut_gate:
+    expected_cols_pages: {128: 9}

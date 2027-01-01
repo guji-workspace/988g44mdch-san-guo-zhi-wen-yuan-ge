@@ -1,0 +1,25 @@
+# 三國志文淵閣本第 17 册（卷十二考證…卷十六）：Commons 文淵閣四庫全書 0254冊.djvu 第 856–900 页，一页拆四个半叶（上下两开）。
+id: "17"
+title: 三國志 第17册
+raw_dir: data_full/17
+raw_pattern: "{page}.png"
+cv_version: "0.12.60"          # 12-30 三史统一重跑（v0.12.60，b55，@30）
+corpus: 8
+dev_set: [18, 54, 90, 125, 153, 171]
+notes: "开书体检试跑册（WYG 12-04）；页数以登记页表为准。"
+page_kinds:   # GM1-B 12-17 补声明（看图核：cover＝空白/卷题/书衣/校官职名页；roster＝目录名单页）
+  roster: [62]   # 校官职名页（Agent 12-17 口径归 roster）
+  cover: [2, 8, 56, 60, 61, 94, 144]
+params:
+  border_detect:
+    vline_overrides: {159: [-21.7, 177.6, 374.6, 567.0, 766.0, 962.4, 1162.0, 1365.3, 1566.0, 1771.0]}
+    expected_cols_pages: {159: 9}
+    col_kind_pages: {159: {9: banxin}}
+  border_detect_gate:
+    expected_cols_pages: {159: 9}
+  column_geometry:
+    expected_cols_pages: {159: 9}
+  column_gate:
+    expected_cols_pages: {159: 9}
+  cut_gate:
+    expected_cols_pages: {159: 9}

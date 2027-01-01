@@ -1,0 +1,19 @@
+# 三國志（欽定四庫全書文淵閣本）：全部册共用。半叶八行、每行 21 字（殆知阁 geom：cap 21、ncol 8），大字正文夹双行小注。版式同史記、汉书。
+book_id: 988g44mdch
+book_title: 三國志（欽定四庫全書文淵閣本）
+volume_width: 2          # 预计 18 册 → 2 位
+src_w: 1600               # 国内书影宽（文渊阁整套 1600，用户 11-26 定）
+cos_iou_min: 0.87         # 同汉书：小注密，1600 宽 IoU 偏低但摆位分 ≥0.98
+groups: {config: wenyuange@30, glyph: [wyg]}   # 文渊阁组共用配置；12-15 升 @19（组共用 pair_clf_wyg 放开终判，用户令），书层原 stages.pair（final:false、config/groups/pair_clf.json）已删；@16→@19 含 v17–v18 组键，要 cv ≥0.11.4
+page_switches: page_switches.jsonl   # P1 12-21：页开关表收进书层（各册不再单声明）
+references:
+  - file: sgz_wyg_daizhige.txt
+    quality: best
+    label: 殆知阁文渊阁光盘版（0254（不含三國史辨誤、三國志補注、諸史然疑））
+    line_is_column: true
+    form: column
+params:
+  row_segment:
+    layout_prior: corpus/daizhige/layout_slots.jsonl
+    roster_em: 118   # 职名列每列字数（14 册原各自写同值 118，12-30 上移；汉书 135，各书不同）
+    roster_title_anchor: 三國志|魏志|蜀志|吳志

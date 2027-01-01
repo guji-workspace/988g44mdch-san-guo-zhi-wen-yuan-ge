@@ -1,0 +1,16 @@
+# 三國志文淵閣本第 9 册（卷二十五考證…卷二十八）：Commons 文淵閣四庫全書 0254冊.djvu 第 459–506 页，一页拆四个半叶（上下两开）。
+id: "09"
+title: 三國志 第9册
+raw_dir: data_full/09
+raw_pattern: "{page}.png"
+cv_version: "0.12.60"          # 12-30 三史统一重跑（v0.12.60，b55，@30）
+corpus: 8
+dev_set: [19, 57, 96, 134, 163, 182]
+notes: "开书体检试跑册（WYG 12-04）；页数以登记页表为准。"
+params:
+  border_detect:
+    vline_overrides: {157: [213, 419, 622, 825, 1030, 1230, 1432, 1635, 1787]}   # 12-12：p157 考證页最右列被误探线 277 劈开，去掉 277 并成一列（叠图确认）
+page_kinds:   # GM1-B 12-17 补声明（看图核：cover＝空白/卷题/书衣/校官职名页；roster＝目录名单页）
+  roster: [6]   # 校官职名页（Agent 12-17 口径归 roster）
+  cover: [5]
+  roster_cols: {4: [8]}

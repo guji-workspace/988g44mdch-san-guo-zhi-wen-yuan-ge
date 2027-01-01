@@ -1,0 +1,26 @@
+# 三國志文淵閣本第 2 册（卷二考證…卷五）：Commons 文淵閣四庫全書 0254冊.djvu 第 68–117 页，一页拆四个半叶（上下两开）。
+id: "02"
+title: 三國志 第2册
+raw_dir: data_full/02
+raw_pattern: "{page}.png"
+cv_version: "0.12.60"          # 12-30 三史统一重跑（v0.12.60，b55，@30）
+corpus: 8
+dev_set: [20, 60, 100, 140, 170, 190]
+notes: "开书体检试跑册（WYG 12-04）；页数以登记页表为准。"
+# 校官职名页／卷端题署短列页（页闸探出列数<8，叠图确认；按职名页分支，不定字数）
+page_kinds:   # GM1-B 12-17 补声明（看图核：cover＝空白/卷题/书衣/校官职名页；roster＝目录名单页）
+  cover: [62, 67, 166]
+  roster: [68, 158]
+params:
+  border_detect:
+    vline_overrides: {60: [59, 262, 463, 665, 865, 1064, 1263, 1466, 1676], 77: [-50.0, 154.5, 356.4, 559.3, 760.5, 964.4, 1170.4, 1376.5, 1581.4, 1791.3]} # 12-07：页闸漏右缘一条界行（右上原点），叠图确认 8 列
+    expected_cols_pages: {77: 9}
+    col_kind_pages: {77: {9: banxin}}
+  border_detect_gate:
+    expected_cols_pages: {77: 9}
+  column_geometry:
+    expected_cols_pages: {77: 9}
+  column_gate:
+    expected_cols_pages: {77: 9}
+  cut_gate:
+    expected_cols_pages: {77: 9}
