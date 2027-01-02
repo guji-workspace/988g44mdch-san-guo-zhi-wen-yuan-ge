@@ -845,7 +845,6 @@
 {"added_at": "2026-12-14T23:27:22+00:00", "char": "主", "edition_tag": "988g44mdch", "instance_id": "v2:04:67:2:6", "role": "seed"}
 {"added_at": "2026-12-14T23:28:07+00:00", "char": "主", "edition_tag": "988g44mdch", "instance_id": "v2:05:138:6:8b", "role": "seed"}
 {"added_at": "2026-12-14T23:28:07+00:00", "char": "主", "edition_tag": "988g44mdch", "instance_id": "v2:05:213:2:21a", "role": "seed"}
-{"added_at": "2026-12-15T11:17:51+00:00", "char": "主", "edition_tag": "988g44mdch", "instance_id": "v2:06:107:2:5", "role": "seed"}
 {"added_at": "2026-12-14T23:28:50+00:00", "char": "主", "edition_tag": "988g44mdch", "instance_id": "v2:06:21:1:20", "role": "seed"}
 {"added_at": "2026-12-14T23:28:50+00:00", "char": "主", "edition_tag": "988g44mdch", "instance_id": "v2:06:45:3:19", "role": "seed"}
 {"added_at": "2026-12-14T23:29:25+00:00", "char": "主", "edition_tag": "988g44mdch", "instance_id": "v2:07:74:2:13b", "role": "seed"}
@@ -856,10 +855,6 @@
 {"added_at": "2026-12-14T23:30:51+00:00", "char": "主", "edition_tag": "988g44mdch", "instance_id": "v2:09:123:8:14b", "role": "seed"}
 {"added_at": "2026-12-14T23:31:29+00:00", "char": "主", "edition_tag": "988g44mdch", "instance_id": "v2:10:61:3:2b", "role": "seed"}
 {"added_at": "2026-12-14T23:31:29+00:00", "char": "主", "edition_tag": "988g44mdch", "instance_id": "v2:10:72:6:7a", "role": "seed"}
-{"added_at": "2026-12-15T11:17:52+00:00", "char": "主", "edition_tag": "988g44mdch", "instance_id": "v2:11:174:5:12", "role": "seed"}
-{"added_at": "2026-12-15T11:17:52+00:00", "char": "主", "edition_tag": "988g44mdch", "instance_id": "v2:16:214:5:13", "role": "seed"}
-{"added_at": "2026-12-15T11:17:53+00:00", "char": "主", "edition_tag": "988g44mdch", "instance_id": "v2:17:175:5:21a", "role": "seed"}
-{"added_at": "2026-12-15T11:17:53+00:00", "char": "主", "edition_tag": "988g44mdch", "instance_id": "v2:17:53:1:14", "role": "seed"}
 {"added_at": "2026-12-14T23:25:08+00:00", "char": "乂", "edition_tag": "988g44mdch", "instance_id": "v2:01:189:4:9", "role": "seed"}
 {"added_at": "2026-12-14T23:25:08+00:00", "char": "乂", "edition_tag": "988g44mdch", "instance_id": "v2:01:27:5:8", "role": "seed"}
 {"added_at": "2026-12-14T23:25:56+00:00", "char": "乂", "edition_tag": "988g44mdch", "instance_id": "v2:02:35:1:1b", "role": "seed"}
@@ -10534,7 +10529,6 @@
 {"added_at": "2026-12-14T23:28:57+00:00", "char": "太", "edition_tag": "988g44mdch", "instance_id": "v2:06:41:5:11b", "role": "seed"}
 {"added_at": "2026-12-14T23:29:33+00:00", "char": "太", "edition_tag": "988g44mdch", "instance_id": "v2:07:22:5:21", "role": "seed"}
 {"added_at": "2026-12-14T23:29:33+00:00", "char": "太", "edition_tag": "988g44mdch", "instance_id": "v2:07:72:2:13b", "role": "seed"}
-{"added_at": "2026-12-15T11:17:14+00:00", "char": "太", "edition_tag": "988g44mdch", "instance_id": "v2:08:13:8:5", "role": "seed"}
 {"added_at": "2026-12-14T23:30:17+00:00", "char": "太", "edition_tag": "988g44mdch", "instance_id": "v2:08:37:6:9b", "role": "seed"}
 {"added_at": "2026-12-14T23:30:17+00:00", "char": "太", "edition_tag": "988g44mdch", "instance_id": "v2:08:45:1:21", "role": "seed"}
 {"added_at": "2026-12-15T11:17:15+00:00", "char": "太", "edition_tag": "988g44mdch", "instance_id": "v2:08:57:7:12", "role": "seed"}
@@ -10549,8 +10543,6 @@
 {"added_at": "2026-12-15T11:17:21+00:00", "char": "太", "edition_tag": "988g44mdch", "instance_id": "v2:13:35:4:5", "role": "seed"}
 {"added_at": "2026-12-15T11:17:21+00:00", "char": "太", "edition_tag": "988g44mdch", "instance_id": "v2:13:53:3:12", "role": "seed"}
 {"added_at": "2026-12-15T11:17:21+00:00", "char": "太", "edition_tag": "988g44mdch", "instance_id": "v2:13:5:4:5", "role": "seed"}
-{"added_at": "2026-12-19T22:38:23+00:00", "char": "太", "edition_tag": "988g44mdch", "instance_id": "v2:14:107:8:20", "role": "seed"}
-{"added_at": "2026-12-15T11:17:23+00:00", "char": "太", "edition_tag": "988g44mdch", "instance_id": "v2:14:134:1:21", "role": "seed"}
 {"added_at": "2026-12-15T11:17:23+00:00", "char": "太", "edition_tag": "988g44mdch", "instance_id": "v2:14:169:6:3a", "role": "seed"}
 {"added_at": "2026-12-15T11:17:22+00:00", "char": "太", "edition_tag": "988g44mdch", "instance_id": "v2:14:55:4:5", "role": "seed"}
 {"added_at": "2026-12-15T11:17:24+00:00", "char": "太", "edition_tag": "988g44mdch", "instance_id": "v2:15:11:4:5", "role": "seed"}
@@ -12123,7 +12115,6 @@
 {"added_at": "2026-12-14T23:28:16+00:00", "char": "宇", "edition_tag": "988g44mdch", "instance_id": "v2:05:132:4:19", "role": "seed"}
 {"added_at": "2026-12-14T23:28:16+00:00", "char": "宇", "edition_tag": "988g44mdch", "instance_id": "v2:05:238:2:18", "role": "seed"}
 {"added_at": "2026-12-14T23:29:35+00:00", "char": "宇", "edition_tag": "988g44mdch", "instance_id": "v2:07:117:6:12b", "role": "seed"}
-{"added_at": "2026-12-14T23:29:35+00:00", "char": "宇", "edition_tag": "988g44mdch", "instance_id": "v2:07:73:1:16b", "role": "seed"}
 {"added_at": "2026-12-14T23:30:59+00:00", "char": "宇", "edition_tag": "988g44mdch", "instance_id": "v2:09:114:5:14b", "role": "seed"}
 {"added_at": "2026-12-14T23:31:37+00:00", "char": "宇", "edition_tag": "988g44mdch", "instance_id": "v2:10:56:8:4", "role": "seed"}
 {"added_at": "2026-12-14T23:32:13+00:00", "char": "宇", "edition_tag": "988g44mdch", "instance_id": "v2:11:175:4:1b", "role": "seed"}
@@ -16418,7 +16409,6 @@
 {"added_at": "2026-12-14T23:32:50+00:00", "char": "徧", "edition_tag": "988g44mdch", "instance_id": "v2:13:55:6:18", "role": "seed"}
 {"added_at": "2026-12-14T23:33:07+00:00", "char": "徧", "edition_tag": "988g44mdch", "instance_id": "v2:14:172:2:3", "role": "seed"}
 {"added_at": "2026-12-14T23:33:07+00:00", "char": "徧", "edition_tag": "988g44mdch", "instance_id": "v2:14:213:6:8a", "role": "seed"}
-{"added_at": "2026-12-15T11:17:44+00:00", "char": "徧", "edition_tag": "988g44mdch", "instance_id": "v2:16:63:4:18", "role": "seed"}
 {"added_at": "2026-12-14T23:26:49+00:00", "char": "徨", "edition_tag": "988g44mdch", "instance_id": "v2:03:62:1:5b", "role": "seed"}
 {"added_at": "2026-12-14T23:25:21+00:00", "char": "復", "edition_tag": "988g44mdch", "instance_id": "v2:01:221:8:18", "role": "seed"}
 {"added_at": "2026-12-14T23:25:21+00:00", "char": "復", "edition_tag": "988g44mdch", "instance_id": "v2:01:55:8:18a", "role": "seed"}
@@ -19222,7 +19212,6 @@
 {"added_at": "2026-12-14T23:27:38+00:00", "char": "户", "edition_tag": "988g44mdch", "instance_id": "v2:04:197:5:8", "role": "seed"}
 {"added_at": "2026-12-14T23:28:22+00:00", "char": "户", "edition_tag": "988g44mdch", "instance_id": "v2:05:117:5:16", "role": "seed"}
 {"added_at": "2026-12-14T23:28:22+00:00", "char": "户", "edition_tag": "988g44mdch", "instance_id": "v2:05:122:5:3", "role": "seed"}
-{"added_at": "2026-12-19T22:38:35+00:00", "char": "户", "edition_tag": "988g44mdch", "instance_id": "v2:06:112:6:19", "role": "seed"}
 {"added_at": "2026-12-14T23:29:03+00:00", "char": "户", "edition_tag": "988g44mdch", "instance_id": "v2:06:151:5:14", "role": "seed"}
 {"added_at": "2026-12-14T23:29:03+00:00", "char": "户", "edition_tag": "988g44mdch", "instance_id": "v2:06:55:3:19", "role": "seed"}
 {"added_at": "2026-12-14T23:29:41+00:00", "char": "户", "edition_tag": "988g44mdch", "instance_id": "v2:07:120:2:17", "role": "seed"}
@@ -47760,7 +47749,6 @@
 {"added_at": "2026-12-14T23:29:20+00:00", "char": "遺", "edition_tag": "988g44mdch", "instance_id": "v2:06:22:4:10", "role": "seed"}
 {"added_at": "2026-12-14T23:30:04+00:00", "char": "遺", "edition_tag": "988g44mdch", "instance_id": "v2:07:105:2:5a", "role": "seed"}
 {"added_at": "2026-12-14T23:30:04+00:00", "char": "遺", "edition_tag": "988g44mdch", "instance_id": "v2:07:147:2:8", "role": "seed"}
-{"added_at": "2026-12-15T11:15:14+00:00", "char": "遺", "edition_tag": "988g44mdch", "instance_id": "v2:07:190:7:16", "role": "seed"}
 {"added_at": "2026-12-15T11:15:15+00:00", "char": "遺", "edition_tag": "988g44mdch", "instance_id": "v2:07:214:7:16b", "role": "seed"}
 {"added_at": "2026-12-15T11:15:15+00:00", "char": "遺", "edition_tag": "988g44mdch", "instance_id": "v2:07:216:3:7b", "role": "seed"}
 {"added_at": "2026-12-14T23:30:46+00:00", "char": "遺", "edition_tag": "988g44mdch", "instance_id": "v2:08:130:6:16b", "role": "seed"}

@@ -91,3 +91,15 @@
 {"at": "2026-12-25T12:54:35+00:00", "char": "爲", "instance_id": "v2:16:9:4:16", "reason": null}
 {"at": "2026-12-17T02:38:18+00:00", "char": "箧", "instance_id": "v2:18:133:1:5", "reason": null}
 {"at": "2026-12-17T02:38:18+00:00", "char": "弹", "instance_id": "v2:18:51:7:18b", "reason": null}
+{"at": "2027-01-02T04:25:17+00:00", "char": "主", "instance_id": "v2:06:107:2:5", "reason": "只退样本 cv3-badlabel-20270101"}
+{"at": "2027-01-02T04:25:17+00:00", "char": "户", "instance_id": "v2:06:112:6:19", "reason": "只退样本 cv3-badlabel-20270101"}
+{"at": "2027-01-02T04:25:17+00:00", "char": "遺", "instance_id": "v2:07:190:7:16", "reason": "只退样本 cv3-badlabel-20270101"}
+{"at": "2027-01-02T04:25:17+00:00", "char": "宇", "instance_id": "v2:07:73:1:16b", "reason": "只退样本 cv3-badlabel-20270101"}
+{"at": "2027-01-02T04:25:17+00:00", "char": "太", "instance_id": "v2:08:13:8:5", "reason": "只退样本 cv3-badlabel-20270101"}
+{"at": "2027-01-02T04:25:17+00:00", "char": "主", "instance_id": "v2:11:174:5:12", "reason": "只退样本 cv3-badlabel-20270101"}
+{"at": "2027-01-02T04:25:17+00:00", "char": "太", "instance_id": "v2:14:107:8:20", "reason": "只退样本 cv3-badlabel-20270101"}
+{"at": "2027-01-02T04:25:17+00:00", "char": "太", "instance_id": "v2:14:134:1:21", "reason": "只退样本 cv3-badlabel-20270101"}
+{"at": "2027-01-02T04:25:17+00:00", "char": "主", "instance_id": "v2:16:214:5:13", "reason": "只退样本 cv3-badlabel-20270101"}
+{"at": "2027-01-02T04:25:17+00:00", "char": "徧", "instance_id": "v2:16:63:4:18", "reason": "只退样本 cv3-badlabel-20270101"}
+{"at": "2027-01-02T04:25:17+00:00", "char": "主", "instance_id": "v2:17:175:5:21a", "reason": "只退样本 cv3-badlabel-20270101"}
+{"at": "2027-01-02T04:25:17+00:00", "char": "主", "instance_id": "v2:17:53:1:14", "reason": "只退样本 cv3-badlabel-20270101"}
