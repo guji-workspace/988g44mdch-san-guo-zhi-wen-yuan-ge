@@ -1850,7 +1850,7 @@
 {"char": "斃", "edition_tag": "988g44mdch", "ids": null, "n_confirmed": 14, "semantic": "斃", "status": "stable", "unicode_cp": 25987, "updated_at": "2026-12-14T23:33:09+00:00"}
 {"char": "斄", "edition_tag": "988g44mdch", "ids": null, "n_confirmed": 1, "semantic": "斄", "status": "sparse", "unicode_cp": 25988, "updated_at": "2026-12-14T23:26:54+00:00"}
 {"char": "斆", "edition_tag": "988g44mdch", "ids": null, "n_confirmed": 4, "semantic": "斆", "status": "stable", "unicode_cp": 25990, "updated_at": "2026-12-14T23:33:48+00:00"}
-{"char": "文", "edition_tag": "988g44mdch", "ids": null, "n_confirmed": 22, "semantic": "文", "status": "stable", "unicode_cp": 25991, "updated_at": "2026-12-19T22:38:20+00:00"}
+{"char": "文", "edition_tag": "988g44mdch", "ids": null, "n_confirmed": 21, "semantic": "文", "status": "stable", "unicode_cp": 25991, "updated_at": "2026-12-19T22:38:20+00:00"}
 {"char": "斌", "edition_tag": "988g44mdch", "ids": null, "n_confirmed": 5, "semantic": "斌", "status": "stable", "unicode_cp": 25996, "updated_at": "2026-12-14T23:29:04+00:00"}
 {"char": "斐", "edition_tag": "988g44mdch", "ids": null, "n_confirmed": 19, "semantic": "斐", "status": "stable", "unicode_cp": 26000, "updated_at": "2026-12-14T23:33:58+00:00"}
 {"char": "斖", "edition_tag": "988g44mdch", "ids": null, "n_confirmed": 2, "semantic": "斖", "status": "sparse", "unicode_cp": 26006, "updated_at": "2026-12-14T23:32:52+00:00"}
